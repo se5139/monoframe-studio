@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 체험 — 크리에이터 스폰서·PPL 적정 단가 1분 계산기 · Monoframe Studio</title>
+<meta name="description" content="플랫폼·팔로워·평균 조회수·참여율·니치, 다섯 개만 넣으면 전용 영상 단가와 PPL 단가 범위, Starter/Growth/Pro 패키지 참고가가 바로 나옵니다. 가입 없이 브라우저에서만 동작하는 무료 스폰서 단가 계산기.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monoframe Studio">
+<meta property="og:title" content="Free demo — creator sponsorship &amp; PPL rate calculator">
+<meta property="og:description" content="Five inputs — platform, followers, average views, engagement, niche — and you get a dedicated-video rate, a PPL range and three package references. Runs offline in your browser. No signup.">
+<meta property="og:url" content="https://se5139.github.io/monoframe-studio/demo-rate.html">
+<link rel="canonical" href="https://se5139.github.io/monoframe-studio/demo-rate.html">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://se5139.github.io/monoframe-studio/demo-rate.html",
+      "url": "https://se5139.github.io/monoframe-studio/demo-rate.html",
+      "name": "크리에이터 스폰서·PPL 적정 단가 1분 계산기 — 무료 체험 (Monoframe Studio)",
+      "inLanguage": "ko",
+      "isPartOf": {"@id": "https://se5139.github.io/monoframe-studio/#website"},
+      "description": "A free, offline sponsorship rate calculator for creators: platform CPM, niche factor and engagement factor produce a dedicated-video rate, a PPL range and three package reference prices."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Monoframe Studio", "item": "https://se5139.github.io/monoframe-studio/"},
+        {"@type": "ListItem", "position": 2, "name": "Free demo — creator sponsorship rate calculator", "item": "https://se5139.github.io/monoframe-studio/demo-rate.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does this calculator send my numbers anywhere?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The page makes zero external requests. All arithmetic runs in your browser and nothing is stored after you close the tab."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is the rate this calculator shows the price I should charge?",
+          "acceptedAnswer": {"@type": "Answer", "text": "It is a negotiation starting point, not a market price. The rate is arithmetic on five published assumptions (platform CPM, niche factor, engagement factor, views and followers). Actual offers depend on audience country, brand fit, usage rights and exclusivity."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between this free demo and Creator Rate OS 2027?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The free demo returns one dedicated-video rate, one PPL range and three package references. The paid offline app adds a printable rate card, advertiser-side ROI maths (CPM, CPA, break-even), deal comparison, contract clause checklist and A4 quote sheets in Korean and English."}
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "Creator Rate OS 2027",
+      "description": "Offline HTML app: sponsorship rate card, three-tier packages, advertiser ROI maths, deal comparison and A4 quote sheets in Korean and English. One file, zero external requests.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "12.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/creator-rate-os-2027"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Monoframe Studio All-in-One Business OS Bundle 2027",
+      "description": "One HTML launcher file embedding seven offline business apps for a one-person studio.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0a0a0b; --ink-2:#111113; --line:#26262a; --line-soft:#1b1b1f;
+    --paper:#f2efe7; --muted:#a9a49a; --muted-2:#7d7971;
+    --brass:#c9b48b; --sage:#93b0a2; --clay:#d79a90; --max:1060px;
+    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Apple SD Gothic Neo","Batang","바탕",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","Yu Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--paper);text-decoration:none}
+  a:hover{color:var(--brass)}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.site{border-bottom:1px solid var(--line-soft);background:var(--ink)}
+  .bar{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);letter-spacing:.14em;font-size:.8rem;
+    text-transform:uppercase}
+  .brand .mark{width:26px;height:26px;border:1px solid var(--brass);display:grid;place-items:center;
+    font-family:var(--serif);font-size:.7rem;color:var(--brass)}
+  .back{margin-left:auto;font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+  .langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px}
+  .langs button{appearance:none;background:transparent;border:0;color:var(--muted);font:inherit;font-size:.72rem;
+    letter-spacing:.08em;padding:.32rem .6rem;border-radius:999px;cursor:pointer}
+  .langs button[aria-pressed="true"]{background:var(--paper);color:#111}
+  .kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);
+    display:flex;align-items:center;gap:.7rem;margin:0 0 1rem}
+  .kicker::after{content:"";height:1px;background:var(--line);flex:1;max-width:120px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.12;margin:0}
+  h1{font-size:clamp(1.9rem,4.6vw,3rem)}
+  h2{font-size:clamp(1.24rem,2.3vw,1.6rem)}
+  h3{font-size:1rem;letter-spacing:0;font-family:var(--sans);font-weight:600}
+  p{margin:0}
+  .lead{color:var(--muted);font-size:1.02rem;max-width:64ch;margin-top:1rem}
+  main{padding:3.2rem 0 4rem}
+  .calc{display:grid;grid-template-columns:1.02fr .98fr;gap:26px;margin-top:2.4rem;align-items:start}
+  @media (max-width:900px){.calc{grid-template-columns:1fr}}
+  .card{background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+  .card h2{margin-bottom:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:560px){.fields{grid-template-columns:1fr}}
+  .fields > div{display:flex;flex-direction:column;min-width:0}
+  .fields > div > input,.fields > div > select{margin-top:auto}
+  label{display:block;font-size:.78rem;color:var(--muted);letter-spacing:.02em;margin-bottom:.35rem}
+  label .hint{display:block;color:var(--muted-2);font-size:.7rem;margin-top:.15rem}
+  input,select{width:100%;background:#0d0d0f;border:1px solid var(--line);color:var(--paper);border-radius:6px;
+    padding:.55rem .65rem;font:inherit;font-size:.95rem;font-variant-numeric:tabular-nums;min-width:0}
+  input:focus,select:focus{border-color:var(--brass);outline:none}
+  .full{grid-column:1/-1}
+  .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:1.1rem}
+  .btn{display:inline-block;background:var(--brass);color:#15130f;border-radius:999px;padding:.62rem 1.15rem;
+    font-size:.85rem;font-weight:600;letter-spacing:.02em;border:1px solid var(--brass)}
+  .btn:hover{color:#15130f;filter:brightness(1.06)}
+  .btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .btn.ghost:hover{color:var(--paper);border-color:var(--muted-2)}
+  .out .big{font-family:var(--serif);font-size:clamp(1.9rem,4.4vw,2.5rem);line-height:1.1;color:var(--paper);
+    font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:1.1rem}
+  .tile{border:1px solid var(--line-soft);border-radius:8px;padding:.65rem .75rem;min-width:0}
+  .tile b{display:block;font-family:var(--mono);font-size:.95rem;font-weight:500;font-variant-numeric:tabular-nums;
+    overflow-wrap:anywhere}
+  .tile span{font-size:.7rem;color:var(--muted)}
+  .pk{margin-top:1.2rem;border-top:1px solid var(--line-soft);padding-top:.9rem}
+  .pk h3{color:var(--paper);margin-bottom:.55rem}
+  .pkrow{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:baseline;
+    border:1px solid var(--line-soft);border-radius:8px;padding:.6rem .75rem;margin-bottom:.5rem;min-width:0}
+  .pkrow .nm{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;color:var(--brass);text-transform:uppercase}
+  .pkrow .pkn{font-family:var(--mono);font-size:.92rem;font-variant-numeric:tabular-nums;color:var(--paper);
+    text-align:right;overflow-wrap:anywhere}
+  .pkrow .pkd{grid-column:1/-1;font-size:.74rem;color:var(--muted-2)}
+  .note{font-size:.74rem;color:var(--muted-2);margin-top:.9rem;max-width:62ch}
+  .how{margin-top:2.7rem}
+  .how ol{padding-left:1.2rem;color:var(--muted);font-size:.9rem;max-width:72ch}
+  .how li{margin:.35rem 0}
+  .how b{color:var(--paper);font-weight:600}
+  .how code{font-family:var(--mono);font-size:.8rem;color:#cfc9bd;background:#0d0d0f;border:1px solid #202024;
+    border-radius:4px;padding:.05rem .3rem;overflow-wrap:anywhere}
+  .checks{margin-top:2.7rem}
+  .checks ol{padding-left:1.2rem;color:var(--muted);font-size:.9rem;max-width:72ch}
+  .checks li{margin:.4rem 0}
+  .checks b{color:var(--paper);font-weight:600}
+  .ctas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2.4rem}
+  @media (max-width:760px){.ctas{grid-template-columns:1fr}}
+  .cta{border:1px solid var(--line);border-radius:10px;padding:20px;background:var(--ink-2);display:flex;
+    flex-direction:column;gap:10px;min-width:0}
+  .cta h3{font-family:var(--serif);font-size:1.02rem;font-weight:400;color:var(--paper)}
+  .cta p{color:var(--muted);font-size:.84rem}
+  .cta .price{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;color:var(--brass)}
+  .cta .btn{align-self:flex-start;margin-top:auto}
+  footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted-2);font-size:.78rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  .en{display:none}
+  html[lang="en"] .en{display:inline}
+  html[lang="en"] .ko{display:none}
+  label .hint.en{display:none}
+  html[lang="en"] label .hint.ko{display:none}
+  html[lang="en"] label .hint.en{display:block}
+  @media print{body{background:#fff;color:#000}.langs,.btnrow,.cta .btn{display:none}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark">MF</span> Monoframe Studio</a>
+    <span class="back"><a href="index.html"><span class="ko">← 랜딩으로</span><span class="en">← Back to landing</span></a></span>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker"><span class="ko">무료 체험 · 가입 없음 · 오프라인</span><span class="en">Free demo · no signup · offline</span></p>
+  <h1><span class="ko">이 영상, 얼마에 팔아야 할까요?<br>1분이면 범위가 나옵니다.</span><span class="en">What should this video cost a sponsor?<br>A minute will give you the range.</span></h1>
+  <p class="lead"><span class="ko">플랫폼·팔로워·평균 조회수·참여율·니치, 다섯 개만 넣으면 전용 영상 단가와 PPL 삽입 단가 범위, Starter/Growth/Pro 패키지 참고가가 바로 계산됩니다. 브라우저에서만 동작하고 아무것도 전송하지 않습니다.</span><span class="en">Platform, followers, average views, engagement and niche — five inputs and you get a dedicated-video rate, a PPL range and Starter/Growth/Pro package references. Runs only in your browser; nothing is sent anywhere.</span></p>
+
+  <div class="calc">
+    <form class="card" id="rateForm" novalidate aria-label="Rate inputs">
+      <h2><span class="ko">다섯 개 입력</span><span class="en">The five inputs</span></h2>
+      <div class="fields">
+        <div class="full">
+          <label for="platform"><span class="ko">① 플랫폼</span><span class="en">① Platform</span><span class="hint ko">기준 CPM이 다릅니다</span><span class="hint en">Each platform has its own base CPM</span></label>
+          <select id="platform">
+            <option value="youtube" selected>YouTube — 롱폼</option>
+            <option value="instagram">Instagram — 릴스·피드</option>
+            <option value="tiktok">TikTok — 숏폼</option>
+          </select>
+        </div>
+        <div>
+          <label for="followers"><span class="ko">② 팔로워·구독자</span><span class="en">② Followers / subscribers</span></label>
+          <input id="followers" type="number" min="0" step="100" value="20000" inputmode="numeric">
+        </div>
+        <div>
+          <label for="views"><span class="ko">③ 평균 조회수</span><span class="en">③ Average views</span><span class="hint ko">최근 10편 평균</span><span class="hint en">average of the last ten</span></label>
+          <input id="views" type="number" min="0" step="100" value="8000" inputmode="numeric">
+        </div>
+        <div>
+          <label for="er"><span class="ko">④ 참여율 (%)</span><span class="en">④ Engagement (%)</span><span class="hint ko">(좋아요+댓글+저장)/조회수</span><span class="hint en">(likes+comments+saves)/views</span></label>
+          <input id="er" type="number" min="0" max="30" step="0.1" value="3.5" inputmode="decimal">
+        </div>
+        <div>
+          <label for="niche"><span class="ko">⑤ 니치</span><span class="en">⑤ Niche</span></label>
+          <select id="niche">
+            <option value="life" selected>라이프·일상</option>
+            <option value="beauty">뷰티·패션</option>
+            <option value="tech">테크·IT</option>
+            <option value="game">게임</option>
+            <option value="finance">금융·재테크</option>
+            <option value="edu">교육·키즈</option>
+            <option value="health">건강·운동</option>
+            <option value="food">푸드·요리</option>
+            <option value="travel">여행</option>
+            <option value="b2b">B2B·비즈니스</option>
+          </select>
+        </div>
+        <div class="full">
+          <label for="cur"><span class="ko">표시 통화</span><span class="en">Currency</span><span class="hint ko">1 USD = 1,350원 고정 가정</span><span class="hint en">fixed at 1 USD = 1,350 KRW</span></label>
+          <select id="cur">
+            <option value="KRW" selected>KRW — 원</option>
+            <option value="USD">USD — $</option>
+          </select>
+        </div>
+      </div>
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="resetBtn"><span class="ko">기본값으로</span><span class="en">Reset to defaults</span></button>
+      </div>
+      <p class="note"><span class="ko">※ 광고 단가를 실제로 받아 본 적이 없다면 ③ 평균 조회수는 ‘최근 10편의 중간값’이 가장 안전합니다. 최고 조회수 영상 하나로 계산하면 협상에서 바로 무너집니다.</span><span class="en">If you have never sold a placement, use the median of your last ten videos for average views. One viral video as the basis collapses at the first counter-offer.</span></p>
+    </form>
+
+    <div class="card out" aria-live="polite">
+      <h2><span class="ko">참고 단가</span><span class="en">Reference rate</span></h2>
+      <p class="big" id="rateValue">—</p>
+      <p class="note" style="margin-top:.2rem"><span class="ko">전용 영상 1편 기준 (단독 편 · 브랜드 단독 노출)</span><span class="en">One dedicated video (brand-exclusive episode)</span></p>
+      <div class="tiles">
+        <div class="tile"><b id="pplRange">—</b><span class="ko">PPL 삽입 단가 범위</span><span class="en">PPL / integrated range</span></div>
+        <div class="tile"><b id="effCpm">—</b><span class="ko">광고주 환산 CPM</span><span class="en">Advertiser-side CPM</span></div>
+        <div class="tile"><b id="viewFloor">—</b><span class="ko">조회수 기준값</span><span class="en">Views-based value</span></div>
+        <div class="tile"><b id="followerFloor">—</b><span class="ko">팔로워 기준값</span><span class="en">Follower-based value</span></div>
+      </div>
+      <div class="pk">
+        <h3><span class="ko">패키지 참고가</span><span class="en">Package references</span></h3>
+        <div class="pkrow">
+          <span class="nm">Starter</span><span class="pkn" id="pkStarter">—</span>
+          <span class="pkd"><span class="ko">전용 영상 1편 + 숏폼 1편 (전용가 × 1.0)</span><span class="en">1 dedicated video + 1 short (× 1.0)</span></span>
+        </div>
+        <div class="pkrow">
+          <span class="nm">Growth</span><span class="pkn" id="pkGrowth">—</span>
+          <span class="pkd"><span class="ko">전용 1편 + 숏폼 3편 + 커뮤니티 1회 (× 1.9)</span><span class="en">1 dedicated + 3 shorts + 1 community post (× 1.9)</span></span>
+        </div>
+        <div class="pkrow">
+          <span class="nm">Pro</span><span class="pkn" id="pkPro">—</span>
+          <span class="pkd"><span class="ko">전용 2편 + 숏폼 6편 + 30일 2차 사용 (× 3.4)</span><span class="en">2 dedicated + 6 shorts + 30-day usage rights (× 3.4)</span></span>
+        </div>
+      </div>
+      <p class="note" id="assumeNote"></p>
+      <p class="note"><span class="ko">※ 이 숫자는 공개된 다섯 개 가정에 대한 산수이며 시세가 아닙니다. 실제 오퍼는 시청자 국가·브랜드 적합도·사용 범위·독점 조항에 따라 달라집니다. 수익이나 계약을 보장하지 않습니다.</span><span class="en">This is arithmetic on five published assumptions, not a market price. Real offers depend on audience country, brand fit, usage rights and exclusivity. No income or contract is guaranteed.</span></p>
+    </div>
+  </div>
+
+  <section class="how" aria-labelledby="how-h">
+    <p class="kicker"><span class="ko">산출 근거</span><span class="en">How the number is built</span></p>
+    <h2 id="how-h"><span class="ko">숨은 계수 없이, 여섯 줄</span><span class="en">Six lines, no hidden coefficients</span></h2>
+    <ol>
+      <li><span class="ko"><b>플랫폼 기준 CPM</b> — 1,000회 조회당 협상 시작값: YouTube 15,000원 · Instagram 10,000원 · TikTok 7,000원.</span><span class="en"><b>Platform base CPM</b> — starting value per 1,000 views: YouTube 15,000 KRW, Instagram 10,000, TikTok 7,000.</span></li>
+      <li><span class="ko"><b>니치 계수</b> — 금융·재테크 1.6 · B2B·비즈니스 1.45 · 테크·IT 1.25 · 교육·키즈 1.15 · 건강·운동 1.05 · 뷰티·패션·여행 1.0 · 푸드·요리 0.95 · 게임 0.9 · 라이프·일상 0.85.</span><span class="en"><b>Niche factor</b> — finance 1.6, B2B 1.45, tech 1.25, education 1.15, health 1.05, beauty/fashion/travel 1.0, food 0.95, gaming 0.9, lifestyle 0.85.</span></li>
+      <li><span class="ko"><b>참여율 계수</b> — 3%를 1.0으로 두고 1%p마다 0.15씩 (0.7~1.6 범위로 제한).</span><span class="en"><b>Engagement factor</b> — 3% counts as 1.0, then 0.15 per percentage point, clamped to 0.7–1.6.</span></li>
+      <li><span class="ko"><b>조회수 기준값</b> = <code>평균 조회수 ÷ 1,000 × 기준 CPM × 니치 계수 × 참여율 계수</code></span><span class="en"><b>Views-based value</b> = <code>average views ÷ 1,000 × base CPM × niche × engagement</code></span></li>
+      <li><span class="ko"><b>팔로워 기준값</b> = <code>팔로워 × 5원</code> — 조회수가 아직 낮은 계정의 하한선입니다.</span><span class="en"><b>Follower-based value</b> = <code>followers × 5 KRW</code> — the floor for accounts whose views are still small.</span></li>
+      <li><span class="ko"><b>전용 영상 단가</b> = 두 값 중 큰 쪽. PPL 삽입은 전용가의 45~70%, 패키지는 1.0× · 1.9× · 3.4×.</span><span class="en"><b>Dedicated rate</b> = the larger of the two. PPL is 45–70% of it; packages are 1.0×, 1.9× and 3.4×.</span></li>
+    </ol>
+  </section>
+
+  <section class="checks" aria-labelledby="checks-h">
+    <p class="kicker"><span class="ko">계약 전 확인</span><span class="en">Before you sign</span></p>
+    <h2 id="checks-h"><span class="ko">단가보다 먼저 정할 여섯 가지</span><span class="en">Six things to settle before the price</span></h2>
+    <ol>
+      <li><span class="ko"><b>사용 범위·기간</b> — 내 채널 게시만인지, 브랜드가 광고 소재로 2차 사용하는지(30일·90일·무기한). 2차 사용은 별도 단가입니다.</span><span class="en"><b>Usage scope and term</b> — channel-only, or the brand reusing it as paid media (30, 90 days, perpetual). Reuse is priced separately.</span></li>
+      <li><span class="ko"><b>수정 횟수</b> — 기본 2회, 이후 회당 추가 비용. 시나리오 단계에서 고정하지 않으면 무한 수정이 됩니다.</span><span class="en"><b>Revisions</b> — two included, each further round priced. Fix this at the script stage or revisions never end.</span></li>
+      <li><span class="ko"><b>광고 표기</b> — 대가를 받은 사실을 영상과 설명란에 명시합니다(공정위 추천·보증 심사지침). 브랜드가 표기를 빼자고 하면 그 요청은 거절 대상입니다.</span><span class="en"><b>Disclosure</b> — the paid relationship is stated on screen and in the description. If the brand asks you to hide it, that is a reason to decline.</span></li>
+      <li><span class="ko"><b>결제 조건</b> — 선금 50% / 게시 후 7일 내 잔금, 세금계산서 또는 원천징수 여부를 계약 전에 적습니다.</span><span class="en"><b>Payment terms</b> — 50% up front, balance within seven days of publishing; invoice or withholding stated before signing.</span></li>
+      <li><span class="ko"><b>성과 보장 없음</b> — 조회수·전환 보장은 하지 않습니다. 보장을 요구하면 그 리스크는 단가에 얹습니다.</span><span class="en"><b>No performance guarantee</b> — you do not guarantee views or conversions. If they want one, the risk is priced into the rate.</span></li>
+      <li><span class="ko"><b>독점 조항</b> — 경쟁사 광고 금지 기간(보통 30일)과 그 대가를 따로 적습니다. 공짜 독점이 가장 흔한 손실입니다.</span><span class="en"><b>Exclusivity</b> — how long competitors are barred (usually 30 days) and what it pays. Free exclusivity is the most common loss.</span></li>
+    </ol>
+  </section>
+
+  <div class="ctas">
+    <div class="cta">
+      <h3>Creator Rate OS 2027</h3>
+      <p><span class="ko">인쇄 가능한 단가 카드, 광고주 측 ROI(CPM·CPA·손익분기), 딜 비교표, 계약 조항 체크리스트, A4 견적서 — 오프라인 HTML 앱 하나.</span><span class="en">Printable rate card, advertiser-side ROI (CPM, CPA, break-even), deal comparison, contract clause checklist and A4 quote sheets — one offline HTML app.</span></p>
+      <span class="price">USD 12 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/creator-rate-os-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=rate_calc" target="_blank" rel="noopener"><span class="ko">전체판 보기 ↗</span><span class="en">See the full app ↗</span></a>
+    </div>
+    <div class="cta">
+      <h3>All-in-One Business OS Bundle 2027</h3>
+      <p><span class="ko">이 계산기의 상위 계산(단가 카드·광고주 ROI)까지 포함해 오프라인 앱 7종을 런처 파일 하나로 묶었습니다. 견적·인보이스·SOP·지표·클라이언트 포털.</span><span class="en">Seven offline apps in one launcher file, including the full rate card and advertiser ROI maths. Quotes, invoices, SOPs, metrics and a client portal.</span></p>
+      <span class="price">USD 49 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=rate_calc" target="_blank" rel="noopener"><span class="ko">번들 보기 ↗</span><span class="en">See the bundle ↗</span></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Monoframe Studio · <a href="index.html">se5139.github.io/monoframe-studio</a></span>
+    <span>snsk5139@gmail.com</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var el = function(id){ return document.getElementById(id); };
+  var CPM = { youtube:15000, instagram:10000, tiktok:7000 };
+  var NICHE = { life:0.85, beauty:1.0, tech:1.25, game:0.9, finance:1.6,
+                edu:1.15, health:1.05, food:0.95, travel:1.0, b2b:1.45 };
+  var PER_FOLLOWER = 5;
+  var USD_KRW = 1350;
+  var DEFAULTS = { platform:'youtube', followers:20000, views:8000, er:3.5, niche:'life', cur:'KRW' };
+  var ids = ['platform','followers','views','er','niche','cur'];
+
+  function num(id){ var v = parseFloat(el(id).value); return isFinite(v) ? v : 0; }
+  function clamp(v,a,b){ return Math.min(b, Math.max(a, v)); }
+  function isEn(){ return document.documentElement.lang === 'en'; }
+
+  function nice(x){
+    if (x <= 0) return 0;
+    var u = x >= 1e7 ? 1e6 : x >= 1e6 ? 1e5 : x >= 1e5 ? 1e4 : x >= 1e4 ? 1e3 : 100;
+    return Math.round(x/u) * u;
+  }
+  function money(v){
+    var cur = el('cur').value;
+    if (cur === 'USD'){
+      var raw = v / USD_KRW;
+      var u = raw >= 10000 ? 500 : raw >= 1000 ? 100 : raw >= 100 ? 10 : 1;
+      var usd = Math.round(raw / u) * u;
+      try{
+        return new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(usd);
+      }catch(e){ return '$' + usd; }
+    }
+    try{
+      return new Intl.NumberFormat('ko-KR',{style:'currency',currency:'KRW',maximumFractionDigits:0}).format(v);
+    }catch(e){ return v + ' KRW'; }
+  }
+  function pct(v){ return Math.round(v*100) + '%'; }
+
+  function calc(){
+    var followers = Math.max(0, num('followers'));
+    var views = Math.max(0, num('views'));
+    var er = clamp(num('er'), 0, 30);
+    var cpm = (CPM[el('platform').value] || 15000) * (NICHE[el('niche').value] || 1);
+    var eng = clamp(0.55 + 0.15 * er, 0.7, 1.6);
+
+    var viewBased = (views / 1000) * cpm * eng;
+    var followerBased = followers * PER_FOLLOWER;
+    var rate = Math.max(viewBased, followerBased);
+    var en = isEn();
+
+    el('rateValue').textContent = rate > 0 ? money(nice(rate)) : '—';
+    el('pplRange').textContent = rate > 0
+      ? money(nice(rate * 0.45)) + ' – ' + money(nice(rate * 0.70))
+      : '—';
+    el('effCpm').textContent = (rate > 0 && views > 0) ? money(nice(rate / (views / 1000))) : '—';
+    el('viewFloor').textContent = viewBased > 0 ? money(nice(viewBased)) : '—';
+    el('followerFloor').textContent = followerBased > 0 ? money(nice(followerBased)) : '—';
+    el('pkStarter').textContent = rate > 0 ? money(nice(rate * 1.0)) : '—';
+    el('pkGrowth').textContent = rate > 0 ? money(nice(rate * 1.9)) : '—';
+    el('pkPro').textContent = rate > 0 ? money(nice(rate * 3.4)) : '—';
+
+    var basis, detail;
+    if (rate <= 0){
+      basis = en ? 'Enter followers and average views to see a rate.' : '팔로워와 평균 조회수를 넣으면 단가가 계산됩니다.';
+      detail = '';
+    } else if (followerBased >= viewBased){
+      basis = en ? 'The follower floor is the deciding value.' : '팔로워 하한선이 기준값입니다.';
+      detail = en
+        ? 'Views are still low relative to the audience, so a buyer will argue from the follower floor. Raise the average views first.'
+        : '팔로워에 비해 조회수가 낮아, 광고주는 팔로워 하한선을 근거로 깎으려 할 것입니다. 평균 조회수를 먼저 올리는 편이 단가에 직접 이득입니다.';
+    } else {
+      basis = en ? 'Average views decide the value.' : '평균 조회수가 기준값입니다.';
+      detail = en
+        ? 'Engagement factor ' + eng.toFixed(2) + ' and niche factor ' + (NICHE[el('niche').value] || 1).toFixed(2) + ' are applied to the platform CPM.'
+        : '참여율 계수 ' + eng.toFixed(2) + ', 니치 계수 ' + (NICHE[el('niche').value] || 1).toFixed(2) + '를 플랫폼 CPM에 적용했습니다.';
+    }
+    el('assumeNote').textContent = basis + ' ' + detail;
+  }
+
+  ids.forEach(function(id){
+    el(id).addEventListener('input', calc);
+    el(id).addEventListener('change', calc);
+  });
+
+  el('resetBtn').addEventListener('click', function(){
+    el('platform').value = DEFAULTS.platform;
+    el('followers').value = DEFAULTS.followers;
+    el('views').value = DEFAULTS.views;
+    el('er').value = DEFAULTS.er;
+    el('niche').value = DEFAULTS.niche;
+    el('cur').value = isEn() ? 'USD' : DEFAULTS.cur;
+    calc();
+  });
+
+  document.querySelectorAll('.langs button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var l = b.getAttribute('data-lang');
+      document.documentElement.lang = l;
+      document.querySelectorAll('.langs button').forEach(function(x){
+        x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+      });
+      el('cur').value = (l === 'en') ? 'USD' : 'KRW';
+      calc();
+    });
+  });
+
+  calc();
+})();
+</script>
+</body>
+</html>

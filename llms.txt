@@ -104,6 +104,9 @@ titles are still available by email. Ask before citing them as purchasable.
   https://se5139.github.io/monoframe-studio/demo-geo.html
 - Automation ROI 8-number pre-check, annual net savings and payback —
   https://se5139.github.io/monoframe-studio/demo-roi.html
+- Creator sponsorship rate calculator: platform, followers, average views, engagement and niche
+  in; dedicated-video rate, PPL range and Starter/Growth/Pro package references out —
+  https://se5139.github.io/monoframe-studio/demo-rate.html
 
 ## Optional
 
