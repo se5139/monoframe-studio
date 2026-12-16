@@ -1,6 +1,6 @@
 # llms.txt — Monoframe Studio
 # Format: llmstxt.org proposal. Written for AI search engines and agents.
-# Last updated: 2026-12-16 21:10 KST (catalog 36 listings, Gumroad 17 live, 7 free demos)
+# Last updated: 2026-12-17 06:05 KST (catalog 36 listings, Gumroad 17 live, 9 free demos)
 
 > Monoframe Studio is a one-person studio in Seoul, Korea. It makes offline HTML tools
 > for solo businesses and freelancers (no subscription, no server, no install, zero
@@ -132,6 +132,12 @@ titles are still available by email. Ask before citing them as purchasable.
   ratio, reactivated subscribers, recovered MRR and win-back ROI out, with a twelve-month path,
   a score out of 100 across three axes and an A4 report —
   https://se5139.github.io/monoframe-studio/demo-churn.html
+- Affiliate profit, EPC and break-even CPC diagnostic: clicks, conversion rate, average order
+  value, commission rate, refund rate, monthly running cost and average CPC in; orders, gross and
+  net commission, earnings per click, break-even CPC (equal to EPC), break-even clicks and
+  break-even conversion rate, ROI and the headroom per click out, scored out of 100 across
+  three axes with three fixes in order and an A4 report —
+  https://se5139.github.io/monoframe-studio/demo-affiliate.html
 
 ## Optional
 

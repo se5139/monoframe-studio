@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 체험 — 제휴 수익·EPC·손익분기 CPC 1분 진단 · Monoframe Studio</title>
+<meta name="description" content="클릭수·전환율·평균 주문금액·수수료율·반품률·운영비를 넣으면 클릭당 수익(EPC), 손익분기 CPC, 손익분기 클릭수와 전환율, ROI가 바로 나옵니다. 세 축 100점 진단과 고칠 순서 3가지, A4 리포트까지. 가입 없이 브라우저에서만 동작합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monoframe Studio">
+<meta property="og:title" content="Free demo — affiliate ROI, EPC and break-even CPC">
+<meta property="og:description" content="Clicks, conversion rate, average order value, commission rate, refunds and running cost: the page returns earnings per click, break-even CPC, the click count and conversion rate you need to break even, and ROI — scored out of 100 with three fixes and an A4 report. Runs offline in your browser.">
+<meta property="og:url" content="https://se5139.github.io/monoframe-studio/demo-affiliate.html">
+<link rel="canonical" href="https://se5139.github.io/monoframe-studio/demo-affiliate.html">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://se5139.github.io/monoframe-studio/demo-affiliate.html",
+      "url": "https://se5139.github.io/monoframe-studio/demo-affiliate.html",
+      "name": "제휴 수익·EPC·손익분기 CPC 1분 진단 — 무료 체험 (Monoframe Studio)",
+      "inLanguage": "ko",
+      "isPartOf": {"@id": "https://se5139.github.io/monoframe-studio/#website"},
+      "description": "A free affiliate-profit diagnostic: clicks, conversion rate, average order value, commission rate, refund rate and running cost produce earnings per click, break-even CPC, break-even clicks and break-even conversion rate, and ROI, scored out of 100 with an A4 report."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Monoframe Studio", "item": "https://se5139.github.io/monoframe-studio/"},
+        {"@type": "ListItem", "position": 2, "name": "Free demo — affiliate ROI, EPC and break-even CPC", "item": "https://se5139.github.io/monoframe-studio/demo-affiliate.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does this calculator send my numbers anywhere?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The page makes zero external requests. All arithmetic runs in your browser and nothing is stored after you close the tab."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is EPC the same as CPC?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. EPC is what one click earns you after refunds; break-even CPC is the most you may pay for a click, which is the same figure read as a ceiling. If your real CPC is above it, paid traffic loses money on every click."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between this free demo and the paid apps?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The free demo scores one affiliate scenario out of 100 and returns three fixes. The AI Automation & Workflow ROI OS 2027 ($12) compares process-level savings, ROI, payback and priority for automation work, and the All-in-One Business OS Bundle 2027 ($49) packs seven offline apps into one launcher file with Korean, English and Japanese reports."}
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "AI Automation & Workflow ROI OS 2027",
+      "description": "Offline HTML app: process-level time and cost savings, ROI, payback period, priority matrix and an A4 business case in Korean, English and Japanese.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "12.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/ai-automation-roi-os-2027"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Monoframe Studio All-in-One Business OS Bundle 2027",
+      "description": "One HTML launcher file embedding seven offline business apps for a one-person studio.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0a0a0b; --ink-2:#111113; --line:#26262a; --line-soft:#1b1b1f;
+    --paper:#f2efe7; --muted:#a9a49a; --muted-2:#7d7971;
+    --brass:#c9b48b; --sage:#93b0a2; --clay:#d79a90; --max:1060px;
+    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Apple SD Gothic Neo","Batang","바탕",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","Yu Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--paper);text-decoration:none}
+  a:hover{color:var(--brass)}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.site{border-bottom:1px solid var(--line-soft);background:var(--ink)}
+  .bar{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);letter-spacing:.14em;font-size:.8rem;
+    text-transform:uppercase}
+  .brand .mark{width:26px;height:26px;border:1px solid var(--brass);display:grid;place-items:center;
+    font-family:var(--serif);font-size:.7rem;color:var(--brass)}
+  .back{margin-left:auto;font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+  .langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px}
+  .langs button{appearance:none;background:transparent;border:0;color:var(--muted);font:inherit;font-size:.72rem;
+    letter-spacing:.08em;padding:.32rem .6rem;border-radius:999px;cursor:pointer}
+  .langs button[aria-pressed="true"]{background:var(--paper);color:#111}
+  .kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);
+    display:flex;align-items:center;gap:.7rem;margin:0 0 1rem}
+  .kicker::after{content:"";height:1px;background:var(--line);flex:1;max-width:120px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.12;margin:0}
+  h1{font-size:clamp(1.9rem,4.6vw,3rem)}
+  h2{font-size:clamp(1.24rem,2.3vw,1.6rem)}
+  h3{font-size:1rem;letter-spacing:0;font-family:var(--sans);font-weight:600}
+  p{margin:0}
+  .lead{color:var(--muted);font-size:1.02rem;max-width:66ch;margin-top:1rem}
+  main{padding:3.2rem 0 4rem}
+  .calc{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;margin-top:2.4rem;align-items:start}
+  @media (max-width:900px){.calc{grid-template-columns:1fr}}
+  .card{background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+  .card.out{position:sticky;top:16px}
+  @media (max-width:900px){.card.out{position:static}}
+  .card h2{margin-bottom:.9rem}
+  .note{font-size:.74rem;color:var(--muted-2);margin-top:.9rem;max-width:62ch}
+  .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:1.1rem}
+  .btn{display:inline-block;background:var(--brass);color:#15130f;border-radius:999px;padding:.62rem 1.15rem;
+    font-size:.85rem;font-weight:600;letter-spacing:.02em;border:1px solid var(--brass);cursor:pointer;font-family:inherit}
+  .btn:hover{color:#15130f;filter:brightness(1.06)}
+  .btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .btn.ghost:hover{color:var(--paper);border-color:var(--muted-2)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:.2rem}
+  @media (max-width:600px){.row{grid-template-columns:1fr}}
+  label{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted-2);margin-bottom:.35rem}
+  input[type="number"]{width:100%;font:inherit;font-size:.92rem;color:var(--paper);background:#0d0d0f;
+    border:1px solid var(--line);border-radius:8px;padding:.55rem .65rem;min-width:0;
+    font-variant-numeric:tabular-nums}
+  input[type="number"]:focus{border-color:var(--brass);outline:none}
+  .unit{position:relative;display:block}
+  .unit input{padding-left:1.6rem}
+  .unit::before{content:"₩";position:absolute;left:.62rem;top:50%;transform:translateY(-50%);
+    font-size:.86rem;color:var(--muted-2);pointer-events:none}
+  html[lang="en"] .unit::before{content:"$"}
+  .field{margin-top:1rem;min-width:0}
+  .sub-h{margin:1.5rem 0 .2rem;padding-top:1.15rem;border-top:1px solid var(--line-soft);
+    font-family:var(--serif);font-size:1.02rem;font-weight:400;display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+  .sub-h span.hint{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--muted-2);text-transform:uppercase}
+  .out .big{font-family:var(--serif);font-size:clamp(2.4rem,6vw,3.4rem);line-height:1;color:var(--paper);
+    font-variant-numeric:tabular-nums}
+  .out .big small{font-size:.32em;color:var(--muted-2);font-family:var(--mono);letter-spacing:.06em}
+  .grade{display:inline-block;margin:.7rem 0 .2rem;padding:.28rem .7rem;border-radius:999px;font-size:.78rem;
+    border:1px solid var(--sage);color:var(--sage)}
+  .grade.warn{border-color:var(--brass);color:var(--brass)}
+  .grade.bad{border-color:#b8695e;color:var(--clay)}
+  .axes{margin-top:1.1rem;display:grid;gap:8px}
+  .ax{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:.76rem;min-width:0}
+  .ax .n{color:var(--muted);overflow-wrap:anywhere}
+  .ax .v{font-family:var(--mono);color:var(--paper);font-variant-numeric:tabular-nums}
+  .abar{grid-column:1/-1;height:4px;background:#1b1b1f;border-radius:999px;overflow:hidden}
+  .abar i{display:block;height:100%;width:0;background:var(--brass);border-radius:999px;transition:width .18s ease}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:1.15rem;
+    border-top:1px solid var(--line-soft);padding-top:1rem}
+  .tile{border:1px solid var(--line-soft);border-radius:8px;padding:.55rem .6rem;min-width:0}
+  .tile b{display:block;font-family:var(--mono);font-size:.9rem;font-weight:500;font-variant-numeric:tabular-nums;
+    overflow-wrap:anywhere}
+  .tile span{font-size:.68rem;color:var(--muted-2)}
+  .verdict{margin-top:.9rem;font-size:.82rem;color:var(--brass)}
+  .verdict b{color:var(--paper);font-weight:600}
+  .pres{margin-top:1.4rem;border-top:1px solid var(--line-soft);padding-top:1rem}
+  .pres h3{margin-bottom:.5rem}
+  .pres ol{padding-left:1.1rem;margin:0;color:var(--muted);font-size:.82rem}
+  .pres li{margin:.5rem 0;overflow-wrap:anywhere}
+  .pres li b{color:var(--paper);font-weight:600}
+  section.scale{margin-top:2.4rem}
+  .tbl-wrap{margin-top:1rem;border:1px solid var(--line);border-radius:10px;overflow-x:auto;background:var(--ink-2)}
+  .report{margin-top:2.7rem;background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:24px}
+  .report .rhead{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;
+    border-bottom:1px solid var(--line);padding-bottom:14px}
+  .report .rhead h2{font-family:var(--serif);font-size:1.15rem}
+  .report .rhead .rn{font-size:.76rem;color:var(--muted-2);font-family:var(--mono);letter-spacing:.06em}
+  .report .rbig{display:flex;align-items:baseline;gap:12px}
+  .report .rbig b{font-family:var(--serif);font-size:2.1rem;font-weight:400;font-variant-numeric:tabular-nums}
+  .report .rbig span{font-family:var(--mono);font-size:.72rem;color:var(--muted-2)}
+  .report h3{margin:1.4rem 0 .5rem;font-family:var(--serif);font-weight:400;font-size:1rem}
+  table{width:100%;border-collapse:collapse;font-size:.8rem;table-layout:fixed}
+  th,td{text-align:left;padding:.42rem .5rem;border-bottom:1px solid var(--line-soft);vertical-align:top;
+    overflow-wrap:anywhere}
+  th{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);
+    font-weight:500}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .st{font-family:var(--mono);font-size:.72rem}
+  .rlist{padding-left:1.1rem;margin:0;font-size:.82rem;color:var(--muted)}
+  .rlist li{margin:.4rem 0;overflow-wrap:anywhere}
+  .rlist li b{color:var(--paper)}
+  .how{margin-top:2.7rem}
+  .how ol{padding-left:1.2rem;color:var(--muted);font-size:.9rem;max-width:74ch}
+  .how li{margin:.35rem 0}
+  .how b{color:var(--paper);font-weight:600}
+  .how code{font-family:var(--mono);font-size:.8rem;color:#cfc9bd;background:#0d0d0f;border:1px solid #202024;
+    border-radius:4px;padding:.05rem .3rem;overflow-wrap:anywhere}
+  .ctas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2.4rem}
+  @media (max-width:760px){.ctas{grid-template-columns:1fr}}
+  .cta{border:1px solid var(--line);border-radius:10px;padding:20px;background:var(--ink-2);display:flex;
+    flex-direction:column;gap:10px;min-width:0}
+  .cta h3{font-family:var(--serif);font-size:1.02rem;font-weight:400;color:var(--paper)}
+  .cta p{color:var(--muted);font-size:.84rem}
+  .cta .price{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;color:var(--brass)}
+  .cta .btn{align-self:flex-start;margin-top:auto}
+  footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted-2);font-size:.78rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  .en{display:none}
+  html[lang="en"] .en{display:inline}
+  html[lang="en"] .ko{display:none}
+  @page{size:A4;margin:11mm}
+  @media print{
+    body{background:#fff;color:#000;font-size:9.4pt;line-height:1.36}
+    .noprint,header.site,footer,.ctas,.how,section.scale{display:none!important}
+    main{padding:0}
+    .wrap{max-width:none;padding:0}
+    .report{background:#fff;border:0;border-radius:0;padding:0;margin:0}
+    .report .rhead{border-bottom:1px solid #444;padding-bottom:6px}
+    h1,h2,h3,.report .rhead h2,.report .rbig b{color:#000}
+    .report .rbig span,.report .rhead .rn,th{color:#333}
+    th,td{border-bottom:1px solid #bbb}
+    .rlist{color:#000}
+    a{color:#000;text-decoration:none}
+    tr{page-break-inside:avoid}
+    .report h3{margin:.55rem 0 .22rem;font-size:10.2pt}
+    .report .rbig b{font-size:18pt}
+    .rlist{font-size:8.6pt}
+    .rlist li{margin:.14rem 0}
+    th,td{padding:.16rem .34rem;font-size:8.2pt}
+    .note{font-size:7.2pt;margin-top:.35rem}
+  }
+</style>
+</head>
+<body>
+<header class="site noprint">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark">MF</span> Monoframe Studio</a>
+    <span class="back"><a href="index.html"><span class="ko">← 랜딩으로</span><span class="en">← Back to landing</span></a></span>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker noprint"><span class="ko">무료 체험 · 가입 없음 · 저장 없음</span><span class="en">Free demo · no signup · nothing saved</span></p>
+  <h1 class="noprint"><span class="ko">제휴 수익, 클릭당 얼마 남나요?<br>1분이면 EPC와 손익분기 CPC가 나옵니다.</span><span class="en">What does one affiliate click earn you?<br>A minute gives you EPC and break-even CPC.</span></h1>
+  <p class="lead noprint"><span class="ko">클릭수·전환율·평균 주문금액·수수료율·반품률·운영비, 여섯 개만 넣으면 <b>클릭당 수익(EPC)</b>·<b>손익분기 CPC</b>·<b>손익분기 클릭수와 전환율</b>·<b>ROI</b>가 바로 나옵니다. 세 축 100점 진단과 고칠 순서 3가지, A4 리포트까지. 브라우저에서만 계산하고 어디에도 전송하지 않습니다.</span><span class="en">Clicks, conversion rate, average order value, commission rate, refunds and running cost — six inputs and you get earnings per click, break-even CPC, the clicks and conversion rate you need to break even, and ROI, scored across three axes with three fixes in order and an A4 report. Computed in your browser only; nothing is sent anywhere.</span></p>
+
+  <div class="calc">
+    <form class="card noprint" id="affForm" novalidate aria-label="Affiliate profit diagnostic">
+      <h2><span class="ko">숫자 넣기</span><span class="en">Your numbers</span></h2>
+
+      <p class="sub-h"><span class="ko">트래픽과 주문</span><span class="en">Traffic and orders</span></p>
+      <div class="row">
+        <div class="field" style="margin-top:.2rem">
+          <label for="clicks"><span class="ko">① 월 클릭수</span><span class="en">① Clicks per month</span></label>
+          <input id="clicks" type="number" min="0" step="100" value="4000" inputmode="numeric">
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="cvr"><span class="ko">② 제휴 전환율 (%)</span><span class="en">② Conversion rate (%)</span></label>
+          <input id="cvr" type="number" min="0" max="100" step="0.1" value="1.8" inputmode="decimal">
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="aov"><span class="ko">③ 평균 주문금액</span><span class="en">③ Average order value</span></label>
+          <span class="unit"><input id="aov" type="number" min="0" step="100" value="68000" inputmode="decimal" aria-label="평균 주문금액"></span>
+        </div>
+        <div class="field">
+          <label for="rate"><span class="ko">④ 제휴 수수료율 (%)</span><span class="en">④ Commission rate (%)</span></label>
+          <input id="rate" type="number" min="0" max="100" step="0.1" value="8" inputmode="decimal">
+        </div>
+      </div>
+      <p class="note" style="margin-top:.6rem"><span class="ko">수수료율은 상품·플랫폼마다 다릅니다. 계약서나 정산서에 찍힌 실제 요율을 넣으세요.</span><span class="en">Commission rates differ by product and platform. Use the rate printed on your contract or payout statement.</span></p>
+
+      <p class="sub-h"><span class="ko">비용과 리스크</span><span class="en">Cost and risk</span></p>
+      <div class="row">
+        <div class="field" style="margin-top:.2rem">
+          <label for="refund"><span class="ko">⑤ 반품·취소율 (%)</span><span class="en">⑤ Refund rate (%)</span></label>
+          <input id="refund" type="number" min="0" max="100" step="0.5" value="6" inputmode="decimal">
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="cost"><span class="ko">⑥ 월 운영비</span><span class="en">⑥ Monthly running cost</span></label>
+          <span class="unit"><input id="cost" type="number" min="0" step="1000" value="120000" inputmode="decimal" aria-label="월 운영비"></span>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="cpc"><span class="ko">⑦ 평균 클릭당 비용 (CPC)</span><span class="en">⑦ Average cost per click</span></label>
+          <span class="unit"><input id="cpc" type="number" min="0" step="10" value="90" inputmode="decimal" aria-label="평균 클릭당 비용"></span>
+        </div>
+      </div>
+      <p class="note" style="margin-top:.5rem"><span class="ko">⑦은 유료 트래픽을 쓸 때만 넣으세요. 0이면 유기 트래픽만으로 계산합니다.</span><span class="en">Enter ⑦ only if you buy traffic. Zero means organic traffic only.</span></p>
+
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="resetBtn"><span class="ko">전체 초기화</span><span class="en">Clear all</span></button>
+      </div>
+      <noscript><p class="note">이 페이지의 계산은 자바스크립트로 동작합니다. 스크립트를 켜면 결과가 나옵니다. / The calculation needs JavaScript.</p></noscript>
+      <p class="note"><span class="ko">※ 예시값: 월 4,000클릭 · 전환 1.8% · 객단가 68,000원 · 수수료 8% · 반품 6% · 운영비 120,000원 · CPC 90원.</span><span class="en">Sample: 4,000 clicks a month, 1.8% conversion, a 68,000 KRW order value, 8% commission, 6% refunds, 120,000 KRW running cost and a 90 KRW cost per click.</span></p>
+    </form>
+
+    <div class="card out noprint" aria-live="polite">
+      <h2><span class="ko">진단 점수</span><span class="en">Score</span></h2>
+      <p class="big"><span id="score">0</span> <small>/ 100</small></p>
+      <span class="grade" id="grade">—</span>
+      <div class="axes" id="axes">
+        <div class="ax"><span class="n"><span class="ko">수익성</span><span class="en">Profitability</span></span><span class="v" id="axv0">0 / 40</span><span class="abar"><i></i></span></div>
+        <div class="ax"><span class="n"><span class="ko">클릭 효율</span><span class="en">Click efficiency</span></span><span class="v" id="axv1">0 / 35</span><span class="abar"><i></i></span></div>
+        <div class="ax"><span class="n"><span class="ko">비용·반품</span><span class="en">Cost and refunds</span></span><span class="v" id="axv2">0 / 25</span><span class="abar"><i></i></span></div>
+      </div>
+      <div class="tiles">
+        <div class="tile"><b id="kOrders">—</b><span class="ko">월 주문수</span><span class="en">Orders / month</span></div>
+        <div class="tile"><b id="kGross">—</b><span class="ko">월 총 수수료</span><span class="en">Gross commission</span></div>
+        <div class="tile"><b id="kNet">—</b><span class="ko">월 순수수료 수익</span><span class="en">Net commission</span></div>
+        <div class="tile"><b id="kEpc">—</b><span class="ko">클릭당 수익 (EPC)</span><span class="en">Earnings per click</span></div>
+        <div class="tile"><b id="kProfit">—</b><span class="ko">월 순이익</span><span class="en">Profit / month</span></div>
+        <div class="tile"><b id="kRoi">—</b><span class="ko">ROI</span><span class="en">ROI</span></div>
+        <div class="tile"><b id="kBeClicks">—</b><span class="ko">손익분기 클릭수</span><span class="en">Break-even clicks</span></div>
+        <div class="tile"><b id="kBeCvr">—</b><span class="ko">손익분기 전환율</span><span class="en">Break-even CVR</span></div>
+      </div>
+      <p class="verdict" id="verdict"></p>
+      <div class="pres">
+        <h3><span class="ko">고칠 순서 3가지</span><span class="en">Three fixes, in order</span></h3>
+        <ol id="presList"></ol>
+      </div>
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="printBtn"><span class="ko">A4로 인쇄·PDF 저장</span><span class="en">Print or save as A4 PDF</span></button>
+      </div>
+    </div>
+  </div>
+
+  <section class="scale noprint" id="scaleSec" aria-labelledby="scale-h">
+    <p class="kicker"><span class="ko">클릭을 늘리면</span><span class="en">If clicks scale</span></p>
+    <h2 id="scale-h"><span class="ko">같은 전환율·수수료율이면 클릭에 비례합니다</span><span class="en">At the same rates, it scales with clicks</span></h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th><span class="ko">월 클릭</span><span class="en">Clicks / month</span></th>
+            <th class="num"><span class="ko">월 순수수료</span><span class="en">Net / month</span></th>
+            <th class="num"><span class="ko">연 환산</span><span class="en">Year</span></th>
+          </tr>
+        </thead>
+        <tbody id="scaleBody"></tbody>
+      </table>
+    </div>
+    <p class="note"><span class="ko">※ 전환율·객단가·수수료율·반품률이 그대로라고 가정한 단순 비례값입니다. 운영비는 늘리지 않았습니다. 실제로는 클릭이 늘면 전환율이 떨어지는 구간이 먼저 옵니다.</span><span class="en">A straight-line projection assuming conversion, order value, commission and refunds stay flat, with running cost unchanged. In practice conversion tends to fall before clicks triple.</span></p>
+  </section>
+
+  <section class="report" id="report" aria-labelledby="rep-h">
+    <div class="rhead">
+      <div>
+        <p class="kicker" style="margin-bottom:.4rem"><span class="ko">진단 리포트</span><span class="en">Diagnostic report</span></p>
+        <h2 id="rep-h"><span class="ko">제휴 수익 · EPC · 손익분기 CPC 진단</span><span class="en">Affiliate profit, EPC and break-even CPC</span></h2>
+        <p class="rn">Monoframe Studio · demo-affiliate</p>
+      </div>
+      <div class="rbig"><b id="repScore">0</b><span>/ 100 · <span id="repGrade">—</span></span></div>
+    </div>
+
+    <h3><span class="ko">핵심 숫자</span><span class="en">Key numbers</span></h3>
+    <table>
+      <tbody id="repKpi"></tbody>
+    </table>
+
+    <h3><span class="ko">세 축 점수</span><span class="en">Three axes</span></h3>
+    <table>
+      <thead>
+        <tr>
+          <th><span class="ko">축</span><span class="en">Axis</span></th>
+          <th class="num"><span class="ko">점수</span><span class="en">Score</span></th>
+          <th><span class="ko">지금 값</span><span class="en">Current</span></th>
+          <th><span class="ko">만점 기준</span><span class="en">Full marks when</span></th>
+        </tr>
+      </thead>
+      <tbody id="repAxes"></tbody>
+    </table>
+
+    <h3><span class="ko">고칠 순서</span><span class="en">Fixes, in order</span></h3>
+    <ol class="rlist" id="repPres"></ol>
+
+    <p class="note"><span class="ko">가정: 클릭·전환율·객단가·수수료율·반품률·운영비·CPC는 모두 입력값이며 실제 수익을 보장하지 않습니다. 세금·플랫폼 정산 수수료·최소 지급액은 빼고 계산했습니다. 이 리포트는 브라우저에서만 계산되었고 서버로 전송된 값은 없습니다.</span><span class="en">Assumptions: every figure is your input and no revenue is guaranteed. Tax, platform payout fees and minimum payment thresholds are left out. This report was computed in the browser only; nothing was sent to a server.</span></p>
+  </section>
+
+  <section class="how noprint" aria-labelledby="how-h">
+    <p class="kicker"><span class="ko">이렇게 계산합니다</span><span class="en">How it is calculated</span></p>
+    <h2 id="how-h"><span class="ko">세 축, 여섯 줄</span><span class="en">Three axes, six lines</span></h2>
+    <ol>
+      <li><span class="ko"><b>주문수</b> = <code>클릭 × 전환율</code> · <b>총 수수료</b> = <code>주문수 × 객단가 × 수수료율</code></span><span class="en"><b>Orders</b> = <code>clicks × conversion rate</code> · <b>gross commission</b> = <code>orders × order value × commission rate</code></span></li>
+      <li><span class="ko"><b>순수수료</b> = <code>총 수수료 × (1 − 반품률)</code> · <b>EPC</b> = <code>순수수료 ÷ 클릭</code></span><span class="en"><b>Net commission</b> = <code>gross × (1 − refund rate)</code> · <b>EPC</b> = <code>net ÷ clicks</code></span></li>
+      <li><span class="ko"><b>손익분기 CPC</b> = <code>EPC</code>. 클릭을 이 값보다 비싸게 사면 그 클릭은 적자입니다.</span><span class="en"><b>Break-even CPC</b> = <code>EPC</code>. Buy a click for more than this and that click loses money.</span></li>
+      <li><span class="ko"><b>ROI</b> = <code>(순수수료 − 운영비) ÷ 운영비</code> · <b>손익분기 클릭수</b> = <code>운영비 ÷ EPC</code> · <b>손익분기 전환율</b> = <code>운영비 ÷ (클릭 × 객단가 × 수수료율 × (1 − 반품률))</code></span><span class="en"><b>ROI</b> = <code>(net − cost) ÷ cost</code> · <b>break-even clicks</b> = <code>cost ÷ EPC</code> · <b>break-even conversion</b> = <code>cost ÷ (clicks × order value × rate × (1 − refunds))</code></span></li>
+      <li><span class="ko"><b>수익성 축(40)</b> = <code>ROI ÷ 5</code>(상한 40) · <b>클릭 효율 축(35)</b> = <code>(EPC ÷ 객단가) ÷ 0.25% × 35</code>(상한 35)</span><span class="en"><b>Profitability (40)</b> = <code>ROI ÷ 5</code>, capped · <b>click efficiency (35)</b> = <code>(EPC ÷ order value) ÷ 0.25% × 35</code>, capped</span></li>
+      <li><span class="ko"><b>비용·반품 축(25)</b> = 비용 여력 15점(운영비가 순수수료의 25% 이하면 만점) + 반품 안전 10점(5% 이하면 만점, 15% 초과면 0). 총점 85 A · 70 B · 50 C. <b>저장은 없습니다.</b></span><span class="en"><b>Cost and refunds (25)</b> = 15 for cost headroom (full when running cost is 25% or less of net) + 10 for refund safety (full at 5% or less, zero above 15). Total: A from 85, B from 70, C from 50. <b>Nothing is stored.</b></span></li>
+    </ol>
+  </section>
+
+  <div class="ctas noprint">
+    <div class="cta">
+      <h3>AI Automation &amp; Workflow ROI OS 2027</h3>
+      <p><span class="ko">제휴 콘텐츠 제작·리서치를 자동화했을 때 줄어드는 시간과 회수 기간을 프로세스 단위로 계산하는 오프라인 앱(한/영/일). 절감액·ROI·회수 기간·우선순위 매트릭스와 A4 비즈니스 케이스.</span><span class="en">An offline app that turns automation of research and content work into process-level savings, ROI, payback and a priority matrix, with an A4 business case (KR/EN/JP).</span></p>
+      <span class="price">USD 12 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/ai-automation-roi-os-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=affiliate_diag" target="_blank" rel="noopener"><span class="ko">전체판 보기 ↗</span><span class="en">See the full app ↗</span></a>
+    </div>
+    <div class="cta">
+      <h3>All-in-One Business OS Bundle 2027</h3>
+      <p><span class="ko">이 진단의 상위 계산까지 포함해 오프라인 앱 7종을 런처 파일 하나로 묶었습니다. 인보이스·쇼츠·핸드오프·런치 오딧·구독 지표·클라이언트 포털·AI ROI.</span><span class="en">Seven offline apps in one launcher file, including the deeper maths behind this page: invoices, shorts, handoff, launch audit, subscription metrics, client portal and AI ROI.</span></p>
+      <span class="price">USD 49 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=affiliate_diag" target="_blank" rel="noopener"><span class="ko">번들 보기 ↗</span><span class="en">See the bundle ↗</span></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Monoframe Studio · <a href="index.html">se5139.github.io/monoframe-studio</a></span>
+    <span>snsk5139@gmail.com</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var el = function(id){ return document.getElementById(id); };
+  var doc = document.documentElement;
+  var USD_KRW = 1350;
+  var BASE = { clicks:4000, cvr:1.8, aov:68000, rate:8, refund:6, cost:120000, cpc:90 };
+  var FIELDS = ['aov','cost','cpc'];
+  var cur = 'KRW';
+  var TITLES = {
+    ko: '무료 체험 — 제휴 수익·EPC·손익분기 CPC 1분 진단 · Monoframe Studio',
+    en: 'Free demo — affiliate ROI, EPC and break-even CPC check · Monoframe Studio'
+  };
+  var AXES = [
+    { key:'a1', ko:'수익성', en:'Profitability', max:40 },
+    { key:'a2', ko:'클릭 효율', en:'Click efficiency', max:35 },
+    { key:'a3', ko:'비용·반품', en:'Cost and refunds', max:25 }
+  ];
+
+  function isEn(){ return doc.lang === 'en'; }
+  function L(ko, en){ return isEn() ? en : ko; }
+  function num(id){ var v = parseFloat(el(id).value); return isFinite(v) ? v : 0; }
+  function r5(x){ return Math.floor(x + 0.5); }
+  function clamp(v, a, b){ return Math.min(b, Math.max(a, v)); }
+  function fmt(n, d){ return n.toLocaleString('en-US', { minimumFractionDigits:d, maximumFractionDigits:d }); }
+  function moneyBig(v){
+    if (cur === 'KRW'){ var r = Math.round(v / 10) * 10; return (r < 0 ? '−' : '') + '₩' + fmt(Math.abs(r), 0); }
+    var u = Math.round(v * 100) / 100;
+    return (u < 0 ? '−' : '') + '$' + fmt(Math.abs(u), 2);
+  }
+  function moneyUnit(v){
+    if (cur === 'KRW') return (v < 0 ? '−' : '') + '₩' + fmt(Math.round(Math.abs(v)), 0);
+    var u = Math.round(v * 1000) / 1000;
+    var d = Math.abs(u) < 1 ? 3 : 2;
+    return (u < 0 ? '−' : '') + '$' + fmt(Math.abs(u), d);
+  }
+  function pct(v, d){ if (!isFinite(v)) return '—'; return (v < 0 ? '−' : '') + Math.abs(v).toFixed(d) + '%'; }
+  function intf(v){ if (!isFinite(v)) return '—'; return fmt(r5(v), 0); }
+
+  function calc(){
+    var clicks = Math.max(0, num('clicks'));
+    var cvr = clamp(num('cvr'), 0, 100);
+    var aov = Math.max(0, num('aov'));
+    var rate = clamp(num('rate'), 0, 100);
+    var refund = clamp(num('refund'), 0, 100);
+    var cost = Math.max(0, num('cost'));
+    var cpc = Math.max(0, num('cpc'));
+
+    var orders = clicks * cvr / 100;
+    var gross = orders * aov * rate / 100;
+    var net = gross * (1 - refund / 100);
+    var epc = clicks > 0 ? net / clicks : 0;
+    var profit = net - cost;
+    var roi = cost > 0 ? profit / cost * 100 : NaN;
+    var beClicks = epc > 0 ? cost / epc : NaN;
+    var epcPct = aov > 0 ? epc / aov * 100 : 0;
+    var beCvr = (clicks > 0 && aov > 0 && rate > 0) ? cost / (clicks * aov * rate / 100 * (1 - refund / 100)) * 100 : NaN;
+    var costRatio = net > 0 ? cost / net * 100 : NaN;
+    var gap = epc - cpc;
+
+    var s1 = cost <= 0 ? (net > 0 ? 40 : 0) : clamp(r5(roi / 5), 0, 40);
+    var s2 = clamp(r5(epcPct / 0.25 * 35), 0, 35);
+    var s3a = net > 0 ? Math.min(15, Math.max(0, r5((1 - cost / net) / 0.75 * 15))) : 0;
+    var s3b = net > 0 ? (refund <= 5 ? 10 : (refund <= 15 ? Math.max(0, r5(10 - (refund - 5) * 0.6)) : 0)) : 0;
+    var s3 = s3a + s3b;
+    var total = s1 + s2 + s3;
+    var scores = { a1:s1, a2:s2, a3:s3 };
+
+    var grade = total >= 85 ? L('A등급 — 구조가 단단합니다','Grade A — solid structure')
+              : total >= 70 ? L('B등급 — 한 축이 발목을 잡습니다','Grade B — one axis is holding it back')
+              : total >= 50 ? L('C등급 — 비용 구조부터 손봐야 합니다','Grade C — start with the cost structure')
+              : L('D등급 — 지금 구조로는 클릭이 비쌉니다','Grade D — clicks are too expensive here');
+
+    el('score').textContent = total;
+    var g = el('grade');
+    g.textContent = grade;
+    g.className = 'grade' + (total >= 70 ? '' : (total >= 50 ? ' warn' : ' bad'));
+    el('axv0').textContent = s1 + ' / 40';
+    el('axv1').textContent = s2 + ' / 35';
+    el('axv2').textContent = s3 + ' / 25';
+    var bars = document.querySelectorAll('.abar i');
+    if (bars.length === 3){
+      bars[0].style.width = (s1 / 40 * 100) + '%';
+      bars[1].style.width = (s2 / 35 * 100) + '%';
+      bars[2].style.width = (s3 / 25 * 100) + '%';
+    }
+
+    var empty = clicks <= 0 || aov <= 0 || rate <= 0;
+    el('kOrders').textContent = empty ? '—' : intf(orders) + L('건','');
+    el('kGross').textContent = empty ? '—' : moneyBig(gross);
+    el('kNet').textContent = empty ? '—' : moneyBig(net);
+    el('kEpc').textContent = empty ? '—' : moneyUnit(epc);
+    el('kProfit').textContent = empty ? '—' : moneyBig(profit);
+    el('kRoi').textContent = isFinite(roi) && !empty ? pct(roi, 1) : '—';
+    el('kBeClicks').textContent = isFinite(beClicks) && !empty ? intf(beClicks) : '—';
+    el('kBeCvr').textContent = isFinite(beCvr) && !empty ? pct(beCvr, 2) : '—';
+
+    // 고칠 순서: 축 비율이 낮은 순
+    var ratios = AXES.map(function(a){ return { key:a.key, r:scores[a.key] / a.max }; });
+    var order = ratios.slice().sort(function(x, y){ return x.r - y.r; });
+    var texts = { a1:fixProfit(), a2:fixClicks(), a3:fixCost() };
+    var weakest = order[0].key;
+    var weakAxis = AXES.filter(function(a){ return a.key === weakest; })[0];
+
+    var vtext = empty
+      ? L('클릭수·객단가·수수료율을 넣으면 진단이 시작됩니다.','Add clicks, order value and commission rate to start.')
+      : L('가장 약한 축은 <b>' + weakAxis.ko + '</b> (' + scores[weakest] + ' / ' + weakAxis.max + ')입니다. ',
+          'The weakest axis is <b>' + weakAxis.en + '</b> (' + scores[weakest] + ' / ' + weakAxis.max + '). ')
+        + (isFinite(gap) && cpc > 0
+            ? L('지금 CPC ' + moneyUnit(cpc) + ' 대비 클릭당 여유는 ' + moneyUnit(gap) + '입니다.',
+                'Against a ' + moneyUnit(cpc) + ' CPC you have ' + moneyUnit(gap) + ' of headroom per click.')
+            : L('유료 클릭을 사지 않는다면 EPC가 그대로 클릭당 한도입니다.',
+                'With no paid clicks, EPC is your ceiling per click.'));
+    el('verdict').innerHTML = vtext;
+
+    var ol = el('presList');
+    var rep = el('repPres');
+    ol.innerHTML = ''; rep.innerHTML = '';
+    order.forEach(function(o){
+      var a = AXES.filter(function(x){ return x.key === o.key; })[0];
+      var name = L(a.ko, a.en);
+      var li = document.createElement('li');
+      li.innerHTML = '<b>' + name + '</b> — ' + texts[o.key];
+      ol.appendChild(li);
+      var li2 = document.createElement('li');
+      li2.innerHTML = '<b>' + name + '</b> — ' + texts[o.key];
+      rep.appendChild(li2);
+    });
+
+    // 확장 표
+    var body = el('scaleBody');
+    body.innerHTML = '';
+    [1, 3, 10].forEach(function(m){
+      var tr = document.createElement('tr');
+      var c1 = document.createElement('td');
+      c1.textContent = intf(clicks * m);
+      var c2 = document.createElement('td'); c2.className = 'num';
+      c2.textContent = empty ? '—' : moneyBig(net * m);
+      var c3 = document.createElement('td'); c3.className = 'num';
+      c3.textContent = empty ? '—' : moneyBig(net * m * 12);
+      tr.appendChild(c1); tr.appendChild(c2); tr.appendChild(c3);
+      body.appendChild(tr);
+    });
+
+    // 리포트
+    el('repScore').textContent = total;
+    el('repGrade').textContent = grade;
+    var rows = [
+      [L('월 주문수','Orders / month'), empty ? '—' : intf(orders) + L('건',''), L('클릭 × 전환율','clicks × conversion')],
+      [L('월 순수수료 수익','Net commission / month'), empty ? '—' : moneyBig(net), L('주문 × 객단가 × 수수료율 × (1 − 반품률)','orders × order value × rate × (1 − refunds)')],
+      [L('클릭당 수익 (EPC)','Earnings per click'), empty ? '—' : moneyUnit(epc), L('순수수료 ÷ 클릭','net ÷ clicks')],
+      [L('손익분기 CPC','Break-even CPC'), empty ? '—' : moneyUnit(epc), L('= EPC. 이보다 비싼 클릭은 적자','= EPC; a dearer click loses money')],
+      [L('월 순이익','Profit / month'), empty ? '—' : moneyBig(profit), L('순수수료 − 운영비','net − running cost')],
+      [L('ROI','ROI'), isFinite(roi) && !empty ? pct(roi, 1) : '—', L('순이익 ÷ 운영비','profit ÷ running cost')],
+      [L('손익분기 클릭수','Break-even clicks'), isFinite(beClicks) && !empty ? intf(beClicks) : '—', L('운영비 ÷ EPC','cost ÷ EPC')],
+      [L('손익분기 전환율','Break-even conversion'), isFinite(beCvr) && !empty ? pct(beCvr, 2) : '—', L('운영비 ÷ (클릭 × 객단가 × 수수료율 × (1 − 반품률))','cost ÷ (clicks × order value × rate × (1 − refunds))')],
+      [L('CPC 여유','Headroom per click'), empty ? '—' : moneyUnit(gap), L('EPC − 평균 CPC','EPC − average CPC')]
+    ];
+    var kpi = el('repKpi');
+    kpi.innerHTML = '';
+    rows.forEach(function(r){
+      var tr = document.createElement('tr');
+      var th = document.createElement('td'); th.textContent = r[0];
+      var td1 = document.createElement('td'); td1.className = 'num'; td1.textContent = r[1];
+      var td2 = document.createElement('td'); td2.textContent = r[2];
+      tr.appendChild(th); tr.appendChild(td1); tr.appendChild(td2);
+      kpi.appendChild(tr);
+    });
+
+    var axes = el('repAxes');
+    axes.innerHTML = '';
+    [
+      [L('수익성','Profitability'), s1 + ' / 40', L('ROI ','ROI ') + (isFinite(roi) ? pct(roi, 1) : '—'), L('ROI 200% 이상','ROI of 200% or more')],
+      [L('클릭 효율','Click efficiency'), s2 + ' / 35', L('EPC ','EPC ') + (empty ? '—' : moneyUnit(epc)) + L(' · 객단가의 ',' · ') + pct(epcPct, 3), L('EPC가 객단가의 0.25% 이상','EPC at 0.25% of order value or more')],
+      [L('비용·반품','Cost and refunds'), s3 + ' / 25', L('비용 비중 ','Cost share ') + (isFinite(costRatio) ? pct(costRatio, 1) : '—') + L(' · 반품 ',' · refunds ') + pct(refund, 1), L('비용 25% 이하 · 반품 5% 이하','Cost 25% or less, refunds 5% or less')]
+    ].forEach(function(r){
+      var tr = document.createElement('tr');
+      r.forEach(function(cell, i){
+        var td = document.createElement('td');
+        if (i === 1) td.className = 'num';
+        td.textContent = cell;
+        tr.appendChild(td);
+      });
+      axes.appendChild(tr);
+    });
+
+    function fixProfit(){
+      if (!isFinite(roi)) return L('운영비가 0이면 ROI를 계산할 수 없습니다. 월 운영비를 넣으면 손익분기 클릭수가 나옵니다.','With no running cost there is no ROI. Add a monthly cost to get the break-even click count.');
+      if (net <= 0) return L('순수수료가 0입니다. 전환율·객단가·수수료율 중 하나가 0인지 먼저 확인하세요.','Net commission is zero. Check whether conversion, order value or commission rate is zero.');
+      if (roi < 100) return L('월 운영비 ' + moneyBig(cost) + '가 순수수료의 ' + pct(costRatio, 1) + '입니다. 비용을 ' + moneyBig(cost * 0.6) + ' 이하로 낮추면 ROI가 ' + pct((net - cost * 0.6) / (cost * 0.6) * 100, 1) + '로 올라갑니다. 손익분기 클릭수는 ' + intf(beClicks) + '입니다.','Your ' + moneyBig(cost) + ' monthly cost is ' + pct(costRatio, 1) + ' of net commission. Cutting it to ' + moneyBig(cost * 0.6) + ' lifts ROI to ' + pct((net - cost * 0.6) / (cost * 0.6) * 100, 1) + '. Break-even sits at ' + intf(beClicks) + ' clicks.');
+      return L('ROI ' + pct(roi, 1) + '입니다. 손익분기 클릭수 ' + intf(beClicks) + '보다 지금 ' + intf(clicks) + '클릭이 ' + (beClicks > 0 ? (clicks / beClicks).toFixed(1) : '—') + '배 — 비용을 ' + moneyBig(cost * 2) + '까지 늘려도 흑자입니다.','ROI is ' + pct(roi, 1) + '. At ' + intf(clicks) + ' clicks you are ' + (beClicks > 0 ? (clicks / beClicks).toFixed(1) : '—') + '× the ' + intf(beClicks) + '-click break-even, so you can double cost to ' + moneyBig(cost * 2) + ' and stay in profit.');
+    }
+    function fixClicks(){
+      if (net <= 0) return L('클릭당 수익이 0입니다. 전환율이 0인지, 수수료율이 0인지 먼저 확인하세요.','Earnings per click are zero. Check whether conversion or commission rate is zero.');
+      var rt = Math.min(50, Math.round((rate + 2) * 10) / 10);
+      if (rt <= rate) return L('수수료율이 이미 상한(50%)입니다. 객단가를 올리는 쪽이 남았습니다 — 같은 클릭에서 객단가 ' + moneyBig(aov * 1.25) + '면 EPC가 ' + moneyUnit(epc * 1.25) + '가 됩니다.','The commission rate is already at the 50% ceiling. Raise order value instead: at ' + moneyBig(aov * 1.25) + ' the same clicks earn ' + moneyUnit(epc * 1.25) + ' per click.');
+      return L('EPC가 ' + moneyUnit(epc) + '로 객단가의 ' + pct(epcPct, 3) + '입니다. 수수료율 ' + pct(rate, 1) + '를 ' + pct(rt, 1) + '로 올리면 같은 클릭·같은 전환율에서 월 순수수료가 ' + moneyBig(net) + ' → ' + moneyBig(net * rt / rate) + '가 됩니다.','EPC is ' + moneyUnit(epc) + ', which is ' + pct(epcPct, 3) + ' of order value. Lifting commission from ' + pct(rate, 1) + ' to ' + pct(rt, 1) + ' takes monthly net from ' + moneyBig(net) + ' to ' + moneyBig(net * rt / rate) + ' on the same clicks.');
+    }
+    function fixCost(){
+      if (net <= 0) return L('순수수료가 0이면 비용·반품 축을 계산할 수 없습니다. 먼저 전환율과 수수료율을 확인하세요.','With no net commission this axis cannot be scored. Check conversion and commission first.');
+      var lower = gross * Math.max(0, 1 - (refund - 3) / 100);
+      var costPart = costRatio > 25
+        ? L(' 운영비가 순수수료의 ' + pct(costRatio, 1) + '입니다 — 25% 아래로 내리면 이 축이 만점입니다.',' Running cost is ' + pct(costRatio, 1) + ' of net; under 25% this axis is full marks.')
+        : L(' 운영비 비중은 ' + pct(costRatio, 1) + '로 이미 25% 아래입니다.',' Cost share is ' + pct(costRatio, 1) + ', already under 25%.');
+      return L('반품·취소율 ' + pct(refund, 1) + '가 월 ' + moneyBig(gross - net) + '을 깎고 있습니다. 3%p 낮추면 순수수료가 ' + moneyBig(lower) + '로 늘어납니다.','Refunds at ' + pct(refund, 1) + ' cut ' + moneyBig(gross - net) + ' a month. Three points lower takes net to ' + moneyBig(lower) + '.') + costPart;
+    }
+  }
+
+  function convert(from, to){
+    var f = (from === 'KRW' && to === 'USD') ? (1 / USD_KRW) : USD_KRW;
+    FIELDS.forEach(function(id){
+      var v = parseFloat(el(id).value);
+      if (!isFinite(v)) v = 0;
+      var nv = v * f;
+      el(id).value = (to === 'USD') ? (Math.round(nv * 100) / 100) : Math.round(nv);
+    });
+    cur = to;
+  }
+
+  ['clicks','cvr','aov','rate','refund','cost','cpc'].forEach(function(id){
+    el(id).addEventListener('input', calc);
+    el(id).addEventListener('change', calc);
+  });
+
+  el('resetBtn').addEventListener('click', function(){
+    var f = (cur === 'USD') ? (1 / USD_KRW) : 1;
+    ['clicks','cvr','rate','refund'].forEach(function(id){ el(id).value = BASE[id]; });
+    FIELDS.forEach(function(id){
+      var v = BASE[id] * f;
+      el(id).value = (cur === 'USD') ? (Math.round(v * 100) / 100) : Math.round(v);
+    });
+    calc();
+  });
+
+  el('printBtn').addEventListener('click', function(){ window.print(); });
+
+  var btns = document.querySelectorAll('.langs button');
+  for (var i = 0; i < btns.length; i++){
+    btns[i].addEventListener('click', function(){
+      var lg = this.getAttribute('data-lang');
+      doc.lang = lg;
+      document.title = TITLES[lg] || TITLES.ko;
+      for (var k = 0; k < btns.length; k++){
+        btns[k].setAttribute('aria-pressed', btns[k] === this ? 'true' : 'false');
+      }
+      var target = (lg === 'en') ? 'USD' : 'KRW';
+      if (target !== cur) convert(cur, target);
+      calc();
+    });
+  }
+
+  calc();
+})();
+</script>
+</body>
+</html>
