@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 체험 — 출시 전 12문항 자가진단 · Monoframe Studio</title>
+<meta name="description" content="상품 페이지를 내놓기 전에 볼 6개 영역 12문항. 미흡·부분·충족으로 답하면 가중 100점 점수와 등급, 다시 손댈 순서 5가지, A4 인쇄용 감사 리포트가 바로 나옵니다. 가입 없이 브라우저에서만 동작합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monoframe Studio">
+<meta property="og:title" content="Free demo — a 12-item pre-launch audit for a product page">
+<meta property="og:description" content="Six areas, twelve items, weighted out of 100. Answer missing / partial / done and get a score, a grade, the top five fixes in order and an A4 audit report. Runs offline in your browser. No signup.">
+<meta property="og:url" content="https://se5139.github.io/monoframe-studio/demo-launch.html">
+<link rel="canonical" href="https://se5139.github.io/monoframe-studio/demo-launch.html">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://se5139.github.io/monoframe-studio/demo-launch.html",
+      "url": "https://se5139.github.io/monoframe-studio/demo-launch.html",
+      "name": "출시 전 12문항 자가진단 — 무료 체험 (Monoframe Studio)",
+      "inLanguage": "ko",
+      "isPartOf": {"@id": "https://se5139.github.io/monoframe-studio/#website"},
+      "description": "A free pre-launch self-audit for a product page: twelve weighted items across SEO, AI search, conversion, mobile, trust and payment, scored out of 100 with a top-five fix list and an A4 report."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Monoframe Studio", "item": "https://se5139.github.io/monoframe-studio/"},
+        {"@type": "ListItem", "position": 2, "name": "Free demo — pre-launch 12-item audit", "item": "https://se5139.github.io/monoframe-studio/demo-launch.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are my answers sent anywhere?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The page makes zero external requests, keeps no cookies and writes nothing to storage. Reloading the page clears every answer."}
+        },
+        {
+          "@type": "Question",
+          "name": "How is the 100-point score calculated?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Each item carries a weight of 2 or 3. Done counts full weight, partial counts half, missing counts zero. The earned weight is divided by the total weight and multiplied by 100."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between this free demo and Launch Audit OS 2027?",
+          "acceptedAnswer": {"@type": "Answer", "text": "This demo publishes twelve items and one score. The paid app carries the full 60 items across six areas with three-level answers, an area scorecard with weight share, a complete improvement backlog beyond the top five, a 90-day plan template, and JSON/CSV export in Korean, English and Japanese."}
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "Launch Audit OS 2027",
+      "description": "Offline HTML app: 60-item launch readiness audit across SEO, AI search, conversion, mobile, trust and payment, weighted score, top-five priority actions and an A4 report in Korean, English and Japanese.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "12.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/launch-audit-os-2027"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Monoframe Studio All-in-One Business OS Bundle 2027",
+      "description": "One HTML launcher file embedding seven offline business apps for a one-person studio.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0a0a0b; --ink-2:#111113; --line:#26262a; --line-soft:#1b1b1f;
+    --paper:#f2efe7; --muted:#a9a49a; --muted-2:#7d7971;
+    --brass:#c9b48b; --sage:#93b0a2; --clay:#d79a90; --max:1060px;
+    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Apple SD Gothic Neo","Batang","바탕",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","Yu Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--paper);text-decoration:none}
+  a:hover{color:var(--brass)}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.site{border-bottom:1px solid var(--line-soft);background:var(--ink)}
+  .bar{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);letter-spacing:.14em;font-size:.8rem;
+    text-transform:uppercase}
+  .brand .mark{width:26px;height:26px;border:1px solid var(--brass);display:grid;place-items:center;
+    font-family:var(--serif);font-size:.7rem;color:var(--brass)}
+  .back{margin-left:auto;font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+  .langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px}
+  .langs button{appearance:none;background:transparent;border:0;color:var(--muted);font:inherit;font-size:.72rem;
+    letter-spacing:.08em;padding:.32rem .6rem;border-radius:999px;cursor:pointer}
+  .langs button[aria-pressed="true"]{background:var(--paper);color:#111}
+  .kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);
+    display:flex;align-items:center;gap:.7rem;margin:0 0 1rem}
+  .kicker::after{content:"";height:1px;background:var(--line);flex:1;max-width:120px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.12;margin:0}
+  h1{font-size:clamp(1.9rem,4.6vw,3rem)}
+  h2{font-size:clamp(1.24rem,2.3vw,1.6rem)}
+  h3{font-size:1rem;letter-spacing:0;font-family:var(--sans);font-weight:600}
+  p{margin:0}
+  .lead{color:var(--muted);font-size:1.02rem;max-width:64ch;margin-top:1rem}
+  main{padding:3.2rem 0 4rem}
+  .calc{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;margin-top:2.4rem;align-items:start}
+  @media (max-width:900px){.calc{grid-template-columns:1fr}}
+  .card{background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+  .card.out{position:sticky;top:16px}
+  @media (max-width:900px){.card.out{position:static}}
+  .card h2{margin-bottom:.9rem}
+  .note{font-size:.74rem;color:var(--muted-2);margin-top:.9rem;max-width:62ch}
+  .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:1.1rem}
+  .btn{display:inline-block;background:var(--brass);color:#15130f;border-radius:999px;padding:.62rem 1.15rem;
+    font-size:.85rem;font-weight:600;letter-spacing:.02em;border:1px solid var(--brass);cursor:pointer;font-family:inherit}
+  .btn:hover{color:#15130f;filter:brightness(1.06)}
+  .btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .btn.ghost:hover{color:var(--paper);border-color:var(--muted-2)}
+  /* quiz */
+  .axis{margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid var(--line-soft)}
+  .axis:first-of-type{border-top:0;padding-top:.2rem}
+  .axis > h3{display:flex;align-items:baseline;gap:.55rem;font-family:var(--serif);font-weight:400;font-size:1.02rem}
+  .axis > h3 .tag{font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;color:var(--brass)}
+  .axis > h3 .wsum{margin-left:auto;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;color:var(--muted-2)}
+  .item{padding:.85rem 0 .1rem;border-bottom:1px dashed var(--line-soft);min-width:0}
+  .item:last-child{border-bottom:0}
+  .item .txt{font-size:.93rem;color:var(--paper);display:flex;gap:.5rem}
+  .item .txt .no{font-family:var(--mono);font-size:.75rem;color:var(--muted-2);padding-top:.15rem}
+  .seg{display:flex;gap:8px;margin:.55rem 0 .85rem;flex-wrap:wrap}
+  .seg button{appearance:none;font:inherit;font-size:.78rem;letter-spacing:.02em;padding:.34rem .78rem;border-radius:999px;
+    border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;min-height:34px}
+  .seg button:hover{border-color:var(--muted-2);color:var(--paper)}
+  .seg button[aria-pressed="true"][data-v="0"]{background:var(--clay);border-color:var(--clay);color:#1a0f0d;font-weight:600}
+  .seg button[aria-pressed="true"][data-v="1"]{background:var(--brass);border-color:var(--brass);color:#15130f;font-weight:600}
+  .seg button[aria-pressed="true"][data-v="2"]{background:var(--sage);border-color:var(--sage);color:#0b1512;font-weight:600}
+  /* result */
+  .out .big{font-family:var(--serif);font-size:clamp(2.4rem,6vw,3.4rem);line-height:1;color:var(--paper);
+    font-variant-numeric:tabular-nums}
+  .out .big small{font-size:.32em;color:var(--muted-2);font-family:var(--mono);letter-spacing:.06em}
+  .grade{display:inline-block;margin:.7rem 0 .2rem;padding:.28rem .7rem;border-radius:999px;font-size:.78rem;
+    border:1px solid var(--sage);color:var(--sage)}
+  .grade.warn{border-color:var(--brass);color:var(--brass)}
+  .grade.bad{border-color:#b8695e;color:var(--clay)}
+  .prog{font-size:.76rem;color:var(--muted-2);margin-top:.3rem;font-variant-numeric:tabular-nums}
+  .axes{margin-top:1.1rem;display:grid;gap:8px}
+  .ax{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:.76rem;min-width:0}
+  .ax .n{color:var(--muted);overflow-wrap:anywhere}
+  .ax .v{font-family:var(--mono);color:var(--paper);font-variant-numeric:tabular-nums}
+  .abar{grid-column:1/-1;height:4px;background:#1b1b1f;border-radius:999px;overflow:hidden}
+  .abar i{display:block;height:100%;width:0;background:var(--brass);border-radius:999px;transition:width .18s ease}
+  .pres{margin-top:1.4rem;border-top:1px solid var(--line-soft);padding-top:1rem}
+  .pres h3{margin-bottom:.5rem}
+  .pres ol{padding-left:1.1rem;margin:0;color:var(--muted);font-size:.82rem}
+  .pres li{margin:.5rem 0}
+  .pres li b{color:var(--paper);font-weight:600}
+  .pres li .fx{display:block;color:var(--muted-2);font-size:.78rem;margin-top:.15rem}
+  .advice{font-size:.78rem;color:var(--brass);margin-top:1rem}
+  /* report */
+  .report{margin-top:2.7rem;background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:24px}
+  .report .rhead{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;
+    border-bottom:1px solid var(--line);padding-bottom:14px}
+  .report .rhead .rt{font-family:var(--serif);font-size:1.15rem}
+  .report .rhead .rn{font-size:.76rem;color:var(--muted-2);font-family:var(--mono);letter-spacing:.06em}
+  .report .rbig{display:flex;align-items:baseline;gap:12px}
+  .report .rbig b{font-family:var(--serif);font-size:2.1rem;font-weight:400;font-variant-numeric:tabular-nums}
+  .report .rbig span{font-family:var(--mono);font-size:.72rem;color:var(--muted-2)}
+  .report h3{margin:1.5rem 0 .5rem;font-family:var(--serif);font-weight:400;font-size:1rem}
+  table{width:100%;border-collapse:collapse;font-size:.8rem;table-layout:fixed}
+  th,td{text-align:left;padding:.42rem .5rem;border-bottom:1px solid var(--line-soft);vertical-align:top;
+    overflow-wrap:anywhere}
+  th{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);
+    font-weight:500}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .st{font-family:var(--mono);font-size:.72rem}
+  .st.s2{color:var(--sage)}
+  .st.s1{color:var(--brass)}
+  .st.s0{color:var(--clay)}
+  .rlist{padding-left:1.1rem;margin:0;font-size:.82rem;color:var(--muted)}
+  .rlist li{margin:.4rem 0}
+  .how{margin-top:2.7rem}
+  .how ol{padding-left:1.2rem;color:var(--muted);font-size:.9rem;max-width:72ch}
+  .how li{margin:.35rem 0}
+  .how b{color:var(--paper);font-weight:600}
+  .how code{font-family:var(--mono);font-size:.8rem;color:#cfc9bd;background:#0d0d0f;border:1px solid #202024;
+    border-radius:4px;padding:.05rem .3rem;overflow-wrap:anywhere}
+  .ctas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2.4rem}
+  @media (max-width:760px){.ctas{grid-template-columns:1fr}}
+  .cta{border:1px solid var(--line);border-radius:10px;padding:20px;background:var(--ink-2);display:flex;
+    flex-direction:column;gap:10px;min-width:0}
+  .cta h3{font-family:var(--serif);font-size:1.02rem;font-weight:400;color:var(--paper)}
+  .cta p{color:var(--muted);font-size:.84rem}
+  .cta .price{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;color:var(--brass)}
+  .cta .btn{align-self:flex-start;margin-top:auto}
+  footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted-2);font-size:.78rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  /* language */
+  .en{display:none}
+  html[lang="en"] .en{display:inline}
+  html[lang="en"] .ko{display:none}
+  @page{size:A4;margin:11mm}
+  @media print{
+    body{background:#fff;color:#000;font-size:9.6pt;line-height:1.38}
+    .noprint,header.site,footer,.ctas,.how{display:none!important}
+    main{padding:0}
+    .wrap{max-width:none;padding:0}
+    .report{background:#fff;border:0;border-radius:0;padding:0;margin:0}
+    .report .rhead{border-bottom:1px solid #444}
+    h1,h2,h3,.report .rt,.report .rbig b{color:#000}
+    .report .rn,.report .rbig span,th,.st{color:#333}
+    th,td{border-bottom:1px solid #bbb}
+    .rlist{color:#000}
+    .st,.st.s2,.st.s1,.st.s0{color:#000;font-weight:600}
+    .abar{display:none}
+    a{color:#000;text-decoration:none}
+    tr{page-break-inside:avoid}
+    .report h3{margin:.8rem 0 .3rem;font-size:10.5pt}
+    .report .rhead{padding-bottom:8px}
+    .report .rbig b{font-size:20pt}
+    .rlist{font-size:9pt}
+    .rlist li{margin:.2rem 0}
+    th,td{padding:.22rem .4rem}
+    .note{font-size:7.6pt;margin-top:.5rem}
+  }
+</style>
+</head>
+<body>
+<header class="site noprint">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark">MF</span> Monoframe Studio</a>
+    <span class="back"><a href="index.html"><span class="ko">← 랜딩으로</span><span class="en">← Back to landing</span></a></span>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker noprint"><span class="ko">무료 체험 · 가입 없음 · 저장 없음</span><span class="en">Free demo · no signup · nothing saved</span></p>
+  <h1 class="noprint"><span class="ko">내놓기 전에,<br>빠진 곳부터 봅니다.</span><span class="en">Before you ship it,<br>see what is missing.</span></h1>
+  <p class="lead noprint"><span class="ko">상품 페이지·스토어 등록·디지털 파일을 내놓기 전에 볼 6개 영역 12문항입니다. 문항마다 미흡·부분·충족 중 하나로 답하면 가중 100점 점수와 등급, 다시 손댈 순서 5가지, A4로 인쇄할 감사 리포트가 바로 나옵니다. 답은 브라우저 안에서만 계산되고 어디에도 저장되지 않습니다.</span><span class="en">Twelve items across six areas, for the moment before you publish a product page, a store listing or a digital file. Answer missing, partial or done for each item and you get a weighted score out of 100, a grade, the five fixes to take next and an A4 audit report. Everything is computed in your browser and nothing is stored.</span></p>
+
+  <div class="calc">
+    <form class="card noprint" id="auditForm" novalidate aria-label="Twelve-item pre-launch audit">
+      <h2><span class="ko">12문항</span><span class="en">The twelve items</span></h2>
+      <p class="note" style="margin-top:.2rem"><span class="ko">확인하지 않았으면 ‘미흡’으로 두세요. 애매하면 ‘부분’입니다. 확인하는 일 자체가 첫 번째 작업입니다.</span><span class="en">Leave it at missing if you have not checked. If you are unsure, choose partial. Checking is the first task.</span></p>
+
+      <div class="axis" role="group" aria-labelledby="ax1">
+        <h3 id="ax1"><span class="tag">01</span><span class="ko">검색(SEO)</span><span class="en">Search (SEO)</span><span class="wsum" id="w1">—</span></h3>
+        <div class="item" data-id="L1" data-w="3">
+          <p class="txt"><span class="no">1</span><span><span class="ko">제목 태그에 검색어와 혜택이 함께 들어 있다.</span><span class="en">The title tag carries both the search phrase and the benefit.</span></span></p>
+          <div class="seg" data-q="L1"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+        <div class="item" data-id="L2" data-w="2">
+          <p class="txt"><span class="no">2</span><span><span class="ko">한 페이지에 H1은 하나이고, 소제목으로 구조가 잡혀 있다.</span><span class="en">One H1 per page, with the rest of the structure built from subheads.</span></span></p>
+          <div class="seg" data-q="L2"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+      </div>
+
+      <div class="axis" role="group" aria-labelledby="ax2">
+        <h3 id="ax2"><span class="tag">02</span><span class="ko">AI 검색(GEO)</span><span class="en">AI search (GEO)</span><span class="wsum" id="w2">—</span></h3>
+        <div class="item" data-id="L3" data-w="3">
+          <p class="txt"><span class="no">3</span><span><span class="ko">첫 화면 세 문장 안에 “누구를 위한 무엇”이 적혀 있다.</span><span class="en">The first screen says who it is for and what it is, within three sentences.</span></span></p>
+          <div class="seg" data-q="L3"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+        <div class="item" data-id="L4" data-w="2">
+          <p class="txt"><span class="no">4</span><span><span class="ko">질문·답 3개 이상과 구조화 데이터(JSON-LD)가 있다.</span><span class="en">At least three question-and-answer pairs, plus structured data (JSON-LD).</span></span></p>
+          <div class="seg" data-q="L4"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+      </div>
+
+      <div class="axis" role="group" aria-labelledby="ax3">
+        <h3 id="ax3"><span class="tag">03</span><span class="ko">전환(CRO)</span><span class="en">Conversion (CRO)</span><span class="wsum" id="w3">—</span></h3>
+        <div class="item" data-id="L5" data-w="3">
+          <p class="txt"><span class="no">5</span><span><span class="ko">주요 버튼이 하나로 정해져 있고 첫 화면 안에 보인다.</span><span class="en">One primary button, decided, visible on the first screen.</span></span></p>
+          <div class="seg" data-q="L5"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+        <div class="item" data-id="L6" data-w="2">
+          <p class="txt"><span class="no">6</span><span><span class="ko">가격과 포함 항목이 스크롤 없이 보인다.</span><span class="en">Price and what is included are visible without scrolling.</span></span></p>
+          <div class="seg" data-q="L6"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+      </div>
+
+      <div class="axis" role="group" aria-labelledby="ax4">
+        <h3 id="ax4"><span class="tag">04</span><span class="ko">모바일</span><span class="en">Mobile</span><span class="wsum" id="w4">—</span></h3>
+        <div class="item" data-id="L7" data-w="2">
+          <p class="txt"><span class="no">7</span><span><span class="ko">폭 375px에서 가로 스크롤이 없다.</span><span class="en">No horizontal scroll at 375px wide.</span></span></p>
+          <div class="seg" data-q="L7"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+        <div class="item" data-id="L8" data-w="2">
+          <p class="txt"><span class="no">8</span><span><span class="ko">본문 글자 16px 이상, 누르는 영역 44px 이상.</span><span class="en">Body text at 16px or more, tap targets at 44px or more.</span></span></p>
+          <div class="seg" data-q="L8"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+      </div>
+
+      <div class="axis" role="group" aria-labelledby="ax5">
+        <h3 id="ax5"><span class="tag">05</span><span class="ko">신뢰</span><span class="en">Trust</span><span class="wsum" id="w5">—</span></h3>
+        <div class="item" data-id="L9" data-w="3">
+          <p class="txt"><span class="no">9</span><span><span class="ko">판매자 이름·연락처·환불 규정이 페이지 안에 있다.</span><span class="en">Seller name, contact and refund terms are on the page itself.</span></span></p>
+          <div class="seg" data-q="L9"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+        <div class="item" data-id="L10" data-w="2">
+          <p class="txt"><span class="no">10</span><span><span class="ko">화면 캡처·후기 같은 실제 증거가 하나 이상 있다.</span><span class="en">At least one piece of real evidence — a screenshot, a review.</span></span></p>
+          <div class="seg" data-q="L10"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+      </div>
+
+      <div class="axis" role="group" aria-labelledby="ax6">
+        <h3 id="ax6"><span class="tag">06</span><span class="ko">결제</span><span class="en">Payment</span><span class="wsum" id="w6">—</span></h3>
+        <div class="item" data-id="L11" data-w="2">
+          <p class="txt"><span class="no">11</span><span><span class="ko">결제 수단과 표시 통화가 가격 옆에 적혀 있다.</span><span class="en">Payment methods and the display currency sit next to the price.</span></span></p>
+          <div class="seg" data-q="L11"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+        <div class="item" data-id="L12" data-w="2">
+          <p class="txt"><span class="no">12</span><span><span class="ko">결제 후 바로 받는 것과 문의 창구가 적혀 있다.</span><span class="en">What arrives right after payment, and where to ask, are written down.</span></span></p>
+          <div class="seg" data-q="L12"><button type="button" data-v="0" aria-pressed="false"><span class="ko">미흡</span><span class="en">Missing</span></button><button type="button" data-v="1" aria-pressed="false"><span class="ko">부분</span><span class="en">Partial</span></button><button type="button" data-v="2" aria-pressed="false"><span class="ko">충족</span><span class="en">Done</span></button></div>
+        </div>
+      </div>
+
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="sampleBtn"><span class="ko">예시 답안 채우기</span><span class="en">Fill a sample</span></button>
+        <button class="btn ghost" type="button" id="resetBtn"><span class="ko">전체 초기화</span><span class="en">Clear all</span></button>
+      </div>
+      <noscript><p class="note">이 페이지의 점수는 자바스크립트로 계산됩니다. 스크립트를 켜면 결과가 나옵니다. / The score needs JavaScript.</p></noscript>
+      <p class="note"><span class="ko">※ 항목 가중치는 2 또는 3입니다. 충족은 가중치 전부, 부분은 절반, 미흡은 0으로 계산합니다.</span><span class="en">Weights are 2 or 3 per item. Done earns the full weight, partial earns half, missing earns zero.</span></p>
+    </form>
+
+    <div class="card out noprint" aria-live="polite">
+      <h2><span class="ko">점수</span><span class="en">Score</span></h2>
+      <p class="big"><span id="score">0</span> <small>/ 100</small></p>
+      <span class="grade" id="grade">—</span>
+      <p class="prog" id="prog"></p>
+      <div class="axes" id="axes">
+        <div class="ax" data-axis="seo"><span class="n"><span class="ko">검색(SEO)</span><span class="en">Search (SEO)</span></span><span class="v" id="axv0">0 / 0</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-axis="geo"><span class="n"><span class="ko">AI 검색(GEO)</span><span class="en">AI search (GEO)</span></span><span class="v" id="axv1">0 / 0</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-axis="cro"><span class="n"><span class="ko">전환(CRO)</span><span class="en">Conversion (CRO)</span></span><span class="v" id="axv2">0 / 0</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-axis="mobile"><span class="n"><span class="ko">모바일</span><span class="en">Mobile</span></span><span class="v" id="axv3">0 / 0</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-axis="trust"><span class="n"><span class="ko">신뢰</span><span class="en">Trust</span></span><span class="v" id="axv4">0 / 0</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-axis="payment"><span class="n"><span class="ko">결제</span><span class="en">Payment</span></span><span class="v" id="axv5">0 / 0</span><span class="abar"><i></i></span></div>
+      </div>
+      <p class="advice" id="advice"></p>
+      <div class="pres">
+        <h3><span class="ko">다시 손댈 순서 5가지</span><span class="en">Five fixes, in order</span></h3>
+        <ol id="topList"></ol>
+      </div>
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="printBtn"><span class="ko">A4로 인쇄·PDF 저장</span><span class="en">Print or save as A4 PDF</span></button>
+      </div>
+    </div>
+  </div>
+
+  <section class="report" id="report" aria-labelledby="rep-h">
+    <div class="rhead">
+      <div>
+        <p class="kicker" style="margin-bottom:.4rem"><span class="ko">감사 리포트</span><span class="en">Audit report</span></p>
+        <h2 id="rep-h"><span class="ko">출시 전 12문항 자가진단</span><span class="en">Pre-launch audit, twelve items</span></h2>
+        <p class="rn">Monoframe Studio · demo-launch</p>
+      </div>
+      <div class="rbig"><b id="repScore">0</b><span>/ 100 · <span id="repGrade">—</span></span></div>
+    </div>
+
+    <h3><span class="ko">영역별 점수</span><span class="en">Score by area</span></h3>
+    <table>
+      <thead>
+        <tr><th style="width:36%"><span class="ko">영역</span><span class="en">Area</span></th><th class="num" style="width:20%"><span class="ko">점수</span><span class="en">Score</span></th><th class="num" style="width:24%"><span class="ko">획득 / 만점</span><span class="en">Earned / max</span></th><th class="num" style="width:20%"><span class="ko">가중 비중</span><span class="en">Weight share</span></th></tr>
+      </thead>
+      <tbody id="repAreas"></tbody>
+    </table>
+
+    <h3><span class="ko">우선순위 5가지</span><span class="en">Top five priorities</span></h3>
+    <ol id="repTop" class="rlist"></ol>
+
+    <h3><span class="ko">12문항 결과</span><span class="en">All twelve results</span></h3>
+    <table>
+      <thead>
+        <tr><th style="width:22%"><span class="ko">영역</span><span class="en">Area</span></th><th><span class="ko">항목</span><span class="en">Item</span></th><th class="num" style="width:14%"><span class="ko">답</span><span class="en">Answer</span></th><th class="num" style="width:12%"><span class="ko">가중</span><span class="en">Weight</span></th></tr>
+      </thead>
+      <tbody id="repItems"></tbody>
+    </table>
+    <p class="note"><span class="ko">※ 이 리포트는 입력한 답에 대한 집계입니다. 매출·전환율·검색 노출을 보장하지 않습니다. 인쇄 대화상자에서 ‘PDF로 저장’을 고르면 A4 한 장으로 떨어집니다.</span><span class="en">This report sums the answers you entered. It does not guarantee revenue, conversion or ranking. Choose “Save as PDF” in the print dialog to get a single A4 page.</span></p>
+  </section>
+
+  <section class="how noprint" aria-labelledby="how-h">
+    <p class="kicker"><span class="ko">점수를 읽는 법</span><span class="en">How to read the number</span></p>
+    <h2 id="how-h"><span class="ko">점수보다 순서를 보세요</span><span class="en">Read the order, not the number</span></h2>
+    <ol>
+      <li><span class="ko"><b>가중 100점</b> = <code>획득 가중치 합 ÷ 전체 가중치 합 × 100</code>. 충족 2, 부분 1, 미흡 0으로 환산한 뒤 항목 가중치(2 또는 3)를 곱합니다.</span><span class="en"><b>Weighted score</b> = <code>earned weight ÷ total weight × 100</code>, where done counts 2, partial 1, missing 0, multiplied by each item's weight (2 or 3).</span></li>
+      <li><span class="ko"><b>등급</b> — 85점 이상 A(내놓아도 되는 상태), 70점 이상 B(치명적 구멍은 없음), 50점 이상 C(손볼 곳이 여럿), 50점 미만 D(내놓기 전에 멈춤).</span><span class="en"><b>Grade</b> — A from 85 (ready to ship), B from 70 (no fatal gap), C from 50 (several fixes), D under 50 (stop before shipping).</span></li>
+      <li><span class="ko"><b>우선순위 5가지</b>는 잃은 가중치가 큰 순서로, 먼저 영역마다 하나씩 고르고 남는 자리를 채웁니다. 같은 영역이 두 번 나오지 않게 했습니다.</span><span class="en"><b>The five fixes</b> are ordered by lost weight, taking one per area first and then filling the rest, so no area repeats.</span></li>
+      <li><span class="ko"><b>12문항은 60문항의 다섯 번째 1/5입니다.</b> 영역마다 2문항만 공개했습니다. 60문항 전체·영역 가중 비중표·개선 백로그·90일 계획 서식은 유료 앱에 있습니다.</span><span class="en"><b>These twelve are one fifth of sixty.</b> Two items per area are public here; the full sixty, the weight-share table, the improvement backlog and the 90-day plan template are in the paid app.</span></li>
+    </ol>
+  </section>
+
+  <div class="ctas noprint">
+    <article class="cta">
+      <h3>Launch Audit OS 2027</h3>
+      <p><span class="ko">60문항(6영역×10) · 미흡·부분·충족 3단계 · 가중 100점과 등급 A~D · 영역별 가중 비중표 · 우선순위 5건과 전체 백로그 · A4 감사 리포트 인쇄 · JSON 백업·CSV 내보내기. 오프라인 HTML 1개, 한국어·영어·일본어 가이드.</span><span class="en">Sixty items (six areas × ten), three-level answers, weighted score with grade A–D, area weight-share table, top five plus the full backlog, A4 report printing, JSON backup and CSV export — one offline HTML file with KR/EN/JP guides.</span></p>
+      <span class="price">USD 12 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/launch-audit-os-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=launch_audit" target="_blank" rel="noopener"><span class="ko">전체판 보기 ↗</span><span class="en">See the full app ↗</span></a>
+    </article>
+    <article class="cta">
+      <h3>All-in-One Business OS Bundle 2027</h3>
+      <p><span class="ko">이 감사 앱을 포함해 오프라인 앱 7종을 런처 파일 하나로 묶었습니다. 런치 오딧·인보이스·쇼츠·핸드오프·구독 지표·클라이언트 포털·AI ROI.</span><span class="en">Seven offline apps in one launcher file, this audit included: launch audit, invoices, shorts, handoff, subscription metrics, client portal and AI ROI.</span></p>
+      <span class="price">USD 49 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=launch_audit" target="_blank" rel="noopener"><span class="ko">번들 보기 ↗</span><span class="en">See the bundle ↗</span></a>
+    </article>
+  </div>
+</main>
+
+<footer class="noprint">
+  <div class="wrap">
+    <span>Monoframe Studio · <a href="index.html">se5139.github.io/monoframe-studio</a></span>
+    <span>snsk5139@gmail.com</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var doc = document.documentElement;
+  var $ = function(id){ return document.getElementById(id); };
+
+  var AREAS = [
+    {id:"seo",     ko:"검색(SEO)",   en:"Search (SEO)"},
+    {id:"geo",     ko:"AI 검색(GEO)", en:"AI search (GEO)"},
+    {id:"cro",     ko:"전환(CRO)",   en:"Conversion (CRO)"},
+    {id:"mobile",  ko:"모바일",       en:"Mobile"},
+    {id:"trust",   ko:"신뢰",         en:"Trust"},
+    {id:"payment", ko:"결제",         en:"Payment"}
+  ];
+
+  var ITEMS = [
+    {id:"L1",  area:"seo", w:3,
+     fix:{ko:"제목을 ‘검색어 + 결과’ 형태로 다시 씁니다. 예: 출시 전 12문항 자가진단 | Monoframe.",
+          en:"Rewrite the title as “search phrase + outcome”. Example: Pre-launch 12-item audit | Monoframe."}},
+    {id:"L2",  area:"seo", w:2,
+     fix:{ko:"H1을 하나로 줄이고 섹션마다 H2를 답니다. H1에 핵심 검색어를 넣습니다.",
+          en:"Reduce to one H1 and give every section an H2. Put the main search phrase in the H1."}},
+    {id:"L3",  area:"geo", w:3,
+     fix:{ko:"첫 문단에 대상·결과·형태를 한 문장씩 넣습니다. AI 검색은 이 문장을 인용 후보로 씁니다.",
+          en:"Give the first paragraph one sentence each for audience, outcome and format; answer engines quote it."}},
+    {id:"L4",  area:"geo", w:2,
+     fix:{ko:"가격·환불·사용법 질문 3개를 본문에 만들고 FAQPage 구조화 데이터를 붙입니다.",
+          en:"Write three question-and-answer pairs on price, refunds and how to use it, then add FAQPage structured data."}},
+    {id:"L5",  area:"cro", w:3,
+     fix:{ko:"버튼을 ‘구매하기’ 하나로 줄이고 첫 화면 안에 넣습니다. 나머지는 글자 링크로 낮춥니다.",
+          en:"Cut to one “Buy” button inside the first screen and demote the rest to text links."}},
+    {id:"L6",  area:"cro", w:2,
+     fix:{ko:"가격·구성·전달 방식을 한 카드로 묶어 첫 화면 아래에 붙입니다.",
+          en:"Put price, contents and delivery in one card directly under the first screen."}},
+    {id:"L7",  area:"mobile", w:2,
+     fix:{ko:"표·이미지에 max-width:100%를 걸고 긴 코드·URL은 줄바꿈되게 합니다.",
+          en:"Set max-width:100% on tables and images, and let long code or URLs wrap."}},
+    {id:"L8",  area:"mobile", w:2,
+     fix:{ko:"본문을 16px로 올리고 버튼 높이를 44px 이상으로 키웁니다.",
+          en:"Raise body text to 16px and button height to 44px or more."}},
+    {id:"L9",  area:"trust", w:3,
+     fix:{ko:"판매자명, 답장 시간, 환불 조건을 한 블록으로 묶어 페이지 하단에 둡니다.",
+          en:"Put seller name, reply time and refund terms in one block at the foot of the page."}},
+    {id:"L10", area:"trust", w:2,
+     fix:{ko:"실제 화면 캡처와 구매자 후기를 하나 이상 붙입니다. 없는 후기는 만들지 않습니다.",
+          en:"Add at least one real screenshot and one real buyer comment. Never invent reviews."}},
+    {id:"L11", area:"payment", w:2,
+     fix:{ko:"카드·간편결제 여부와 표시 통화를 가격 바로 옆에 적습니다.",
+          en:"State card and local payment options and the display currency beside the price."}},
+    {id:"L12", area:"payment", w:2,
+     fix:{ko:"결제 후 받는 파일·링크와 문의 이메일을 결제 버튼 아래에 적습니다.",
+          en:"Under the buy button, say what file or link arrives and which email to write to."}}
+  ];
+
+  var LABEL = {
+    ko:["미흡","부분","충족"],
+    en:["Missing","Partial","Done"]
+  };
+
+  var state = {};
+  var TOTAL_W = ITEMS.reduce(function(a,it){ return a + it.w; }, 0);
+
+  function isEn(){ return doc.lang === "en"; }
+  function L(ko, en){ return isEn() ? en : ko; }
+  function itemById(id){
+    for (var i=0;i<ITEMS.length;i++){ if (ITEMS[i].id === id) return ITEMS[i]; }
+    return null;
+  }
+  function areaById(id){
+    for (var i=0;i<AREAS.length;i++){ if (AREAS[i].id === id) return AREAS[i]; }
+    return null;
+  }
+  function qText(id){
+    var node = document.querySelector('.item[data-id="' + id + '"] .txt span:last-child');
+    return node ? node.innerText.trim() : id;
+  }
+  function gradeOf(score){
+    if (score >= 85) return {letter:"A", cls:""};
+    if (score >= 70) return {letter:"B", cls:""};
+    if (score >= 50) return {letter:"C", cls:"warn"};
+    return {letter:"D", cls:"bad"};
+  }
+  function weighted(){
+    var earned = 0, answered = 0;
+    ITEMS.forEach(function(it){
+      var s = state[it.id];
+      if (s === 0 || s === 1 || s === 2){
+        answered++;
+        earned += it.w * (s / 2);
+      }
+    });
+    return {earned: earned, answered: answered};
+  }
+  function scoreNow(){
+    var w = weighted();
+    return Math.round(w.earned / TOTAL_W * 100);
+  }
+
+  function topFixes(){
+    var pool = [];
+    ITEMS.forEach(function(it){
+      var s = (state[it.id] === 0 || state[it.id] === 1 || state[it.id] === 2) ? state[it.id] : 0;
+      var lost = it.w - it.w * (s / 2);
+      if (lost > 0) pool.push({it: it, lost: lost, s: s});
+    });
+    pool.sort(function(a, b){
+      if (b.lost !== a.lost) return b.lost - a.lost;
+      var ai = AREAS.map(function(x){return x.id;}).indexOf(a.it.area);
+      var bi = AREAS.map(function(x){return x.id;}).indexOf(b.it.area);
+      if (ai !== bi) return ai - bi;
+      return b.it.w - a.it.w;
+    });
+    var picked = [], usedAreas = {};
+    pool.forEach(function(p){
+      if (picked.length < 5 && !usedAreas[p.it.area]){
+        usedAreas[p.it.area] = true;
+        picked.push(p);
+      }
+    });
+    pool.forEach(function(p){
+      if (picked.length < 5 && picked.indexOf(p) === -1) picked.push(p);
+    });
+    return picked.slice(0, 5);
+  }
+
+  function render(){
+    var w = weighted();
+    var score = Math.round(w.earned / TOTAL_W * 100);
+    var g = gradeOf(score);
+    var en = isEn();
+
+    $("score").textContent = String(score);
+    var gr = $("grade");
+    gr.className = "grade " + (w.answered === 0 ? "" : g.cls);
+    gr.textContent = w.answered === 0 ? "—" : L(g.letter + "등급", "Grade " + g.letter);
+    $("repScore").textContent = String(score);
+    $("repGrade").textContent = w.answered === 0 ? "—" : L(g.letter + "등급", "Grade " + g.letter);
+    $("prog").textContent = L(
+      ITEMS.length + "문항 중 " + w.answered + "문항 답함 · 전체 가중치 " + TOTAL_W,
+      w.answered + " of " + ITEMS.length + " answered · total weight " + TOTAL_W
+    );
+
+    // area bars + table
+    var repAreas = $("repAreas");
+    repAreas.textContent = "";
+    AREAS.forEach(function(a, idx){
+      var max = 0, got = 0;
+      ITEMS.forEach(function(it){
+        if (it.area !== a.id) return;
+        max += it.w;
+        var s = (state[it.id] === 0 || state[it.id] === 1 || state[it.id] === 2) ? state[it.id] : 0;
+        got += it.w * (s / 2);
+      });
+      var pct = max > 0 ? Math.round(got / max * 100) : 0;
+      $("axv" + idx).textContent = got.toFixed(1).replace(/\.0$/, "") + " / " + max;
+      var bar = document.querySelector('.ax:nth-child(' + (idx + 1) + ') .abar i');
+      if (bar) bar.style.width = pct + "%";
+
+      var tr = document.createElement("tr");
+      var td1 = document.createElement("td");
+      td1.textContent = en ? a.en : a.ko;
+      var td2 = document.createElement("td");
+      td2.className = "num";
+      td2.textContent = String(pct);
+      var td3 = document.createElement("td");
+      td3.className = "num";
+      td3.textContent = got.toFixed(1).replace(/\.0$/, "") + " / " + max;
+      var td4 = document.createElement("td");
+      td4.className = "num";
+      td4.textContent = Math.round(max / TOTAL_W * 100) + "%";
+      tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tr.appendChild(td4);
+      repAreas.appendChild(tr);
+
+      var wt = $("w" + (idx + 1));
+      if (wt) wt.textContent = L("가중 " + max, "weight " + max);
+    });
+
+    // top five
+    var picks = w.answered === 0 ? [] : topFixes();
+    var list = $("topList"), repTop = $("repTop");
+    list.textContent = "";
+    repTop.textContent = "";
+    if (w.answered === 0){
+      var li0 = document.createElement("li");
+      li0.textContent = L("아직 답한 항목이 없습니다. 12문항에 답하면 순서가 나옵니다.",
+                          "Nothing answered yet. Answer the twelve items to get the order.");
+      list.appendChild(li0);
+    } else if (picks.length === 0){
+      var liP = document.createElement("li");
+      liP.textContent = L("잃은 가중치가 없습니다. 12문항이 모두 충족입니다.",
+                          "Nothing left to fix: all twelve items are done.");
+      list.appendChild(liP);
+      var liP2 = document.createElement("li");
+      liP2.textContent = L("다음은 유료 앱의 60문항으로 나머지 48문항을 확인하는 순서입니다.",
+                           "Next: run the remaining 48 items in the paid app.");
+      repTop.appendChild(liP2);
+    } else {
+      picks.forEach(function(p, i){
+        var a = areaById(p.it.area);
+        var li = document.createElement("li");
+        var b = document.createElement("b");
+        b.textContent = L(a.ko, a.en) + " · " + p.it.id;
+        li.appendChild(b);
+        li.appendChild(document.createTextNode(" " + qText(p.it.id)));
+        var fx = document.createElement("span");
+        fx.className = "fx";
+        fx.textContent = "→ " + (isEn() ? p.it.fix.en : p.it.fix.ko);
+        li.appendChild(fx);
+        list.appendChild(li);
+
+        var r = document.createElement("li");
+        r.textContent = L(a.ko, a.en) + " — " + qText(p.it.id) + " " +
+          L("(잃은 가중치 " + (p.lost % 1 === 0 ? p.lost : p.lost.toFixed(1)).toString() + ")",
+            "(lost weight " + (p.lost % 1 === 0 ? p.lost : p.lost.toFixed(1)).toString() + ")");
+        repTop.appendChild(r);
+      });
+    }
+
+    if (repTop.childNodes.length === 0){
+      var rEmpty = document.createElement("li");
+      rEmpty.textContent = L("아직 답한 항목이 없습니다.", "Nothing answered yet.");
+      repTop.appendChild(rEmpty);
+    }
+
+    // advice
+    var adv = "";
+    if (w.answered === 0){
+      adv = L("답을 하나씩 고르면 점수와 순서가 바로 바뀝니다.", "Pick answers and the score and order update immediately.");
+    } else if (score >= 85){
+      adv = L("내놓아도 되는 상태입니다. 남은 손질은 유료 앱의 60문항으로 확인하세요.",
+              "Ready to ship. Use the 60-item app for the remaining polish.");
+    } else if (score >= 70){
+      adv = L("치명적인 구멍은 없습니다. 아래 5가지 순서대로 고치면 85점 선에 닿습니다.",
+              "No fatal gap. Work the five fixes in order to reach the 85 line.");
+    } else if (score >= 50){
+      adv = L("손볼 곳이 여럿입니다. 가중치가 큰 항목부터 처리하세요.",
+              "Several fixes needed. Start with the heaviest items.");
+    } else {
+      adv = L("내놓기 전에 멈추세요. 아래 순서대로 고치고 다시 채점하세요.",
+              "Stop before shipping. Fix in the order below, then score again.");
+    }
+    $("advice").textContent = adv;
+
+    // item table
+    var tb = $("repItems");
+    tb.textContent = "";
+    ITEMS.forEach(function(it){
+      var a = areaById(it.area);
+      var s = (state[it.id] === 0 || state[it.id] === 1 || state[it.id] === 2) ? state[it.id] : null;
+      var tr = document.createElement("tr");
+      var td1 = document.createElement("td");
+      td1.textContent = en ? a.en : a.ko;
+      var td2 = document.createElement("td");
+      td2.textContent = qText(it.id);
+      var td3 = document.createElement("td");
+      td3.className = "num st" + (s === null ? "" : " s" + s);
+      td3.textContent = s === null ? "—" : (en ? LABEL.en[s] : LABEL.ko[s]);
+      var td4 = document.createElement("td");
+      td4.className = "num";
+      td4.textContent = String(it.w);
+      tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tr.appendChild(td4);
+      tb.appendChild(tr);
+    });
+  }
+
+  // answer buttons
+  document.querySelectorAll(".seg").forEach(function(seg){
+    var id = seg.getAttribute("data-q");
+    seg.querySelectorAll("button").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var v = parseInt(btn.getAttribute("data-v"), 10);
+        state[id] = v;
+        seg.querySelectorAll("button").forEach(function(x){
+          x.setAttribute("aria-pressed", x === btn ? "true" : "false");
+        });
+        render();
+      });
+    });
+  });
+
+  var SAMPLE = {L1:2, L2:1, L3:2, L4:0, L5:2, L6:1, L7:2, L8:2, L9:1, L10:0, L11:2, L12:1};
+
+  function setAll(map){
+    document.querySelectorAll(".seg").forEach(function(seg){
+      var id = seg.getAttribute("data-q");
+      var v = (map && Object.prototype.hasOwnProperty.call(map, id)) ? map[id] : null;
+      seg.querySelectorAll("button").forEach(function(btn){
+        var bv = parseInt(btn.getAttribute("data-v"), 10);
+        btn.setAttribute("aria-pressed", v === bv ? "true" : "false");
+      });
+      if (v === null) { delete state[id]; } else { state[id] = v; }
+    });
+    render();
+  }
+
+  $("sampleBtn").addEventListener("click", function(){ setAll(SAMPLE); });
+  $("resetBtn").addEventListener("click", function(){ state = {}; setAll(null); });
+  $("printBtn").addEventListener("click", function(){ window.print(); });
+
+  document.querySelectorAll(".langs button").forEach(function(b){
+    b.addEventListener("click", function(){
+      doc.lang = b.getAttribute("data-lang");
+      document.querySelectorAll(".langs button").forEach(function(x){
+        x.setAttribute("aria-pressed", x === b ? "true" : "false");
+      });
+      render();
+    });
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

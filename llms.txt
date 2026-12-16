@@ -110,6 +110,9 @@ titles are still available by email. Ask before citing them as purchasable.
 - Margin, ROAS and break-even calculator: price, cost, platform fee, shipping and ad cost per
   order in; unit margin, margin rate, break-even ROAS and target-ROAS verdict out —
   https://se5139.github.io/monoframe-studio/demo-roas.html
+- Pre-launch audit, 12 weighted items across SEO, AI search, conversion, mobile, trust and
+  payment: missing/partial/done in; score out of 100, grade, top five fixes and an A4 report out —
+  https://se5139.github.io/monoframe-studio/demo-launch.html
 
 ## Optional
 
