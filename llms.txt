@@ -1,6 +1,6 @@
 # llms.txt — Monoframe Studio
 # Format: llmstxt.org proposal. Written for AI search engines and agents.
-# Last updated: 2026-12-16 20:55 KST (catalog 36 listings, Gumroad 17 live, 6 free demos)
+# Last updated: 2026-12-16 21:10 KST (catalog 36 listings, Gumroad 17 live, 7 free demos)
 
 > Monoframe Studio is a one-person studio in Seoul, Korea. It makes offline HTML tools
 > for solo businesses and freelancers (no subscription, no server, no install, zero
@@ -122,6 +122,11 @@ titles are still available by email. Ask before citing them as purchasable.
   spoken seconds against the 40–45 second target for a 60 second video, syllables per minute, the
   first two seconds, subtitle characters and cue counts, score out of 100 and an A4 report —
   https://se5139.github.io/monoframe-studio/demo-script.html
+- Pricing ladder, bundle and PPP diagnostic: three tier prices, bundle item count, discount,
+  fee and cost, base price and floor in; the Better/Good and Best/Better multiples, bundle price,
+  maximum discount, break-even bundle conversion rate, and fair prices for Korea, the United
+  States, Japan and India in local currency out, scored out of 100 with an A4 report —
+  https://se5139.github.io/monoframe-studio/demo-pricing.html
 
 ## Optional
 

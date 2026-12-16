@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 체험 — 3단 가격 사다리·번들·PPP 1분 진단 · Monoframe Studio</title>
+<meta name="description" content="Good·Better·Best 세 가격과 번들 할인, 기준가만 넣으면 가격 사다리 배수, 번들 손익분기 전환율, 한국·미국·일본·인도 PPP 적정가를 한 화면에서 계산해 100점으로 진단합니다. 가입 없이 브라우저에서만 동작하고 A4 리포트로 인쇄됩니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monoframe Studio">
+<meta property="og:title" content="Free demo — a one-minute pricing ladder, bundle and PPP diagnostic">
+<meta property="og:description" content="Enter three tier prices, one bundle and a base price: the page returns the ladder multiples, the bundle break-even conversion rate, and fair prices for Korea, the United States, Japan and India with a score out of 100 and an A4 report. Runs offline in your browser.">
+<meta property="og:url" content="https://se5139.github.io/monoframe-studio/demo-pricing.html">
+<link rel="canonical" href="https://se5139.github.io/monoframe-studio/demo-pricing.html">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://se5139.github.io/monoframe-studio/demo-pricing.html",
+      "url": "https://se5139.github.io/monoframe-studio/demo-pricing.html",
+      "name": "3단 가격 사다리·번들·PPP 1분 진단 — 무료 체험 (Monoframe Studio)",
+      "inLanguage": "ko",
+      "isPartOf": {"@id": "https://se5139.github.io/monoframe-studio/#website"},
+      "description": "A free diagnostic for a three-tier price ladder: Good, Better and Best multiples, bundle discount headroom and break-even conversion rate, and purchasing-power fair prices for Korea, the United States, Japan and India, scored out of 100 with an A4 report."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Monoframe Studio", "item": "https://se5139.github.io/monoframe-studio/"},
+        {"@type": "ListItem", "position": 2, "name": "Free demo — pricing ladder, bundle and PPP diagnostic", "item": "https://se5139.github.io/monoframe-studio/demo-pricing.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is my pricing data sent anywhere?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The page makes zero external requests, sets no cookies and writes nothing to storage. Reloading clears every number you typed."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is a healthy price ladder?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The demo treats Better at 1.7 to 2.2 times Good and Best at 1.7 to 2.2 times Better as the balanced band, with 1.5 to 2.5 as the outer limit. Below that the three plans look like one product at three prices; above it the top plan stops being considered."}
+        },
+        {
+          "@type": "Question",
+          "name": "How is the bundle break-even conversion rate calculated?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Single-plan net profit times the single-plan conversion rate, divided by the bundle net profit. The bundle has to convert at least that rate to earn more than selling the plans separately at the same traffic."}
+        },
+        {
+          "@type": "Question",
+          "name": "Where do the purchasing-power (PPP) indices come from?",
+          "acceptedAnswer": {"@type": "Answer", "text": "They are editable starting assumptions used as illustrative relative purchasing power against the United States at 1.00: Korea 0.75, Japan 0.72, India 0.28, with a floor you set. They are not official World Bank figures and do not guarantee any sale."}
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Subscription Metrics OS 2027",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (single HTML file)",
+      "description": "Enter this month's subscription numbers and get thirteen metrics with benchmark verdicts, a 24-month runway and break-even projection, a plan-price comparison and an A4 report, in Korean, English and Japanese.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "12.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/subscription-metrics-os-2027"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Monoframe Studio All-in-One Business OS Bundle 2027",
+      "description": "One HTML launcher file embedding seven offline business apps for a one-person studio.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0a0a0b; --ink-2:#111113; --line:#26262a; --line-soft:#1b1b1f;
+    --paper:#f2efe7; --muted:#a9a49a; --muted-2:#7d7971;
+    --brass:#c9b48b; --sage:#93b0a2; --clay:#d79a90; --max:1060px;
+    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Apple SD Gothic Neo","Batang","바탕",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","Yu Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--paper);text-decoration:none}
+  a:hover{color:var(--brass)}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.site{border-bottom:1px solid var(--line-soft);background:var(--ink)}
+  .bar{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);letter-spacing:.14em;font-size:.8rem;
+    text-transform:uppercase}
+  .brand .mark{width:26px;height:26px;border:1px solid var(--brass);display:grid;place-items:center;
+    font-family:var(--serif);font-size:.7rem;color:var(--brass)}
+  .back{margin-left:auto;font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+  .langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px}
+  .langs button{appearance:none;background:transparent;border:0;color:var(--muted);font:inherit;font-size:.72rem;
+    letter-spacing:.08em;padding:.32rem .6rem;border-radius:999px;cursor:pointer}
+  .langs button[aria-pressed="true"]{background:var(--paper);color:#111}
+  .kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);
+    display:flex;align-items:center;gap:.7rem;margin:0 0 1rem}
+  .kicker::after{content:"";height:1px;background:var(--line);flex:1;max-width:120px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.12;margin:0}
+  h1{font-size:clamp(1.9rem,4.6vw,3rem)}
+  h2{font-size:clamp(1.24rem,2.3vw,1.6rem)}
+  h3{font-size:1rem;letter-spacing:0;font-family:var(--sans);font-weight:600}
+  p{margin:0}
+  .lead{color:var(--muted);font-size:1.02rem;max-width:66ch;margin-top:1rem}
+  main{padding:3.2rem 0 4rem}
+  .calc{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;margin-top:2.4rem;align-items:start}
+  @media (max-width:900px){.calc{grid-template-columns:1fr}}
+  .card{background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+  .card.out{position:sticky;top:16px}
+  @media (max-width:900px){.card.out{position:static}}
+  .card h2{margin-bottom:.9rem}
+  .note{font-size:.74rem;color:var(--muted-2);margin-top:.9rem;max-width:62ch}
+  .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:1.1rem}
+  .btn{display:inline-block;background:var(--brass);color:#15130f;border-radius:999px;padding:.62rem 1.15rem;
+    font-size:.85rem;font-weight:600;letter-spacing:.02em;border:1px solid var(--brass);cursor:pointer;font-family:inherit}
+  .btn:hover{color:#15130f;filter:brightness(1.06)}
+  .btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .btn.ghost:hover{color:var(--paper);border-color:var(--muted-2)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:.2rem}
+  .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:.2rem}
+  @media (max-width:600px){.row,.row3{grid-template-columns:1fr}}
+  label{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted-2);margin-bottom:.35rem}
+  input[type="number"]{width:100%;font:inherit;font-size:.92rem;color:var(--paper);background:#0d0d0f;
+    border:1px solid var(--line);border-radius:8px;padding:.55rem .65rem;min-width:0;
+    font-variant-numeric:tabular-nums}
+  input[type="number"]:focus{border-color:var(--brass);outline:none}
+  .unit{position:relative;display:block}
+  .unit input{padding-left:1.5rem}
+  .unit::before{content:"$";position:absolute;left:.62rem;top:50%;transform:translateY(-50%);
+    font-size:.86rem;color:var(--muted-2);pointer-events:none}
+  .field{margin-top:1rem;min-width:0}
+  .sub-h{margin:1.5rem 0 .2rem;padding-top:1.15rem;border-top:1px solid var(--line-soft);
+    font-family:var(--serif);font-size:1.02rem;font-weight:400;display:flex;align-items:baseline;gap:.6rem}
+  .sub-h span.hint{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--muted-2);text-transform:uppercase}
+  .out .big{font-family:var(--serif);font-size:clamp(2.4rem,6vw,3.4rem);line-height:1;color:var(--paper);
+    font-variant-numeric:tabular-nums}
+  .out .big small{font-size:.32em;color:var(--muted-2);font-family:var(--mono);letter-spacing:.06em}
+  .grade{display:inline-block;margin:.7rem 0 .2rem;padding:.28rem .7rem;border-radius:999px;font-size:.78rem;
+    border:1px solid var(--sage);color:var(--sage)}
+  .grade.warn{border-color:var(--brass);color:var(--brass)}
+  .grade.bad{border-color:#b8695e;color:var(--clay)}
+  .prog{font-size:.76rem;color:var(--muted-2);margin-top:.3rem;font-variant-numeric:tabular-nums}
+  .axes{margin-top:1.1rem;display:grid;gap:8px}
+  .ax{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:.76rem;min-width:0}
+  .ax .n{color:var(--muted);overflow-wrap:anywhere}
+  .ax .v{font-family:var(--mono);color:var(--paper);font-variant-numeric:tabular-nums}
+  .abar{grid-column:1/-1;height:4px;background:#1b1b1f;border-radius:999px;overflow:hidden}
+  .abar i{display:block;height:100%;width:0;background:var(--brass);border-radius:999px;transition:width .18s ease}
+  .kr{display:grid;grid-template-columns:1fr auto;gap:.15rem .8rem;font-size:.8rem;margin-top:1.2rem;
+    border-top:1px solid var(--line-soft);padding-top:1rem}
+  .kr .k{color:var(--muted)}
+  .kr .val{font-family:var(--mono);color:var(--paper);font-variant-numeric:tabular-nums;text-align:right}
+  .verdict{margin-top:.9rem;font-size:.82rem;color:var(--brass)}
+  .pres{margin-top:1.4rem;border-top:1px solid var(--line-soft);padding-top:1rem}
+  .pres h3{margin-bottom:.5rem}
+  .pres ol{padding-left:1.1rem;margin:0;color:var(--muted);font-size:.82rem}
+  .pres li{margin:.5rem 0}
+  .pres li b{color:var(--paper);font-weight:600}
+  section.ppp{margin-top:2.4rem}
+  section.ppp h2{display:flex;flex-wrap:wrap;gap:.6rem;align-items:baseline}
+  section.ppp h2 .avg{font-family:var(--mono);font-size:.72rem;color:var(--brass);letter-spacing:.06em}
+  .tbl-wrap{margin-top:1rem;border:1px solid var(--line);border-radius:10px;overflow-x:auto;background:var(--ink-2)}
+  .report{margin-top:2.7rem;background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:24px}
+  .report .rhead{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;
+    border-bottom:1px solid var(--line);padding-bottom:14px}
+  .report .rhead .rt{font-family:var(--serif);font-size:1.15rem}
+  .report .rhead .rn{font-size:.76rem;color:var(--muted-2);font-family:var(--mono);letter-spacing:.06em}
+  .report .rbig{display:flex;align-items:baseline;gap:12px}
+  .report .rbig b{font-family:var(--serif);font-size:2.1rem;font-weight:400;font-variant-numeric:tabular-nums}
+  .report .rbig span{font-family:var(--mono);font-size:.72rem;color:var(--muted-2)}
+  .report h3{margin:1.4rem 0 .5rem;font-family:var(--serif);font-weight:400;font-size:1rem}
+  table{width:100%;border-collapse:collapse;font-size:.8rem;table-layout:fixed}
+  th,td{text-align:left;padding:.42rem .5rem;border-bottom:1px solid var(--line-soft);vertical-align:top;
+    overflow-wrap:anywhere}
+  th{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);
+    font-weight:500}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .st{font-family:var(--mono);font-size:.72rem}
+  .st.ok{color:var(--sage)}
+  .st.mid{color:var(--brass)}
+  .st.bad{color:var(--clay)}
+  .rlist{padding-left:1.1rem;margin:0;font-size:.82rem;color:var(--muted)}
+  .rlist li{margin:.4rem 0}
+  .how{margin-top:2.7rem}
+  .how ol{padding-left:1.2rem;color:var(--muted);font-size:.9rem;max-width:74ch}
+  .how li{margin:.35rem 0}
+  .how b{color:var(--paper);font-weight:600}
+  .ctas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2.4rem}
+  @media (max-width:760px){.ctas{grid-template-columns:1fr}}
+  .cta{border:1px solid var(--line);border-radius:10px;padding:20px;background:var(--ink-2);display:flex;
+    flex-direction:column;gap:10px;min-width:0}
+  .cta h3{font-family:var(--serif);font-size:1.02rem;font-weight:400;color:var(--paper)}
+  .cta p{color:var(--muted);font-size:.84rem}
+  .cta .price{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;color:var(--brass)}
+  .cta .btn{align-self:flex-start;margin-top:auto}
+  footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted-2);font-size:.78rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  .en{display:none}
+  html[lang="en"] .en{display:inline}
+  html[lang="en"] .ko{display:none}
+  @page{size:A4;margin:11mm}
+  @media print{
+    body{background:#fff;color:#000;font-size:9.4pt;line-height:1.36}
+    .noprint,header.site,footer,.ctas,.how,section.ppp{display:none!important}
+    main{padding:0}
+    .wrap{max-width:none;padding:0}
+    .report{background:#fff;border:0;border-radius:0;padding:0;margin:0}
+    .report .rhead{border-bottom:1px solid #444}
+    h1,h2,h3,.report .rt,.report .rbig b{color:#000}
+    .report .rn,.report .rbig span,th,.st{color:#333}
+    th,td{border-bottom:1px solid #bbb}
+    .rlist{color:#000}
+    .st.ok,.st.mid,.st.bad{color:#000;font-weight:600}
+    a{color:#000;text-decoration:none}
+    tr{page-break-inside:avoid}
+    .report h3{margin:.7rem 0 .28rem;font-size:10.5pt}
+    .report .rhead{padding-bottom:7px}
+    .report .rbig b{font-size:19pt}
+    .rlist{font-size:8.8pt}
+    .rlist li{margin:.18rem 0}
+    th,td{padding:.2rem .38rem;font-size:8.4pt}
+    .note{font-size:7.4pt;margin-top:.45rem}
+  }
+</style>
+</head>
+<body>
+<header class="site noprint">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark">MF</span> Monoframe Studio</a>
+    <span class="back"><a href="index.html"><span class="ko">← 랜딩으로</span><span class="en">← Back to landing</span></a></span>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker noprint"><span class="ko">무료 체험 · 가입 없음 · 저장 없음</span><span class="en">Free demo · no signup · nothing saved</span></p>
+  <h1 class="noprint"><span class="ko">가격 세 칸, 번들 하나.<br>사다리와 손익분기가 바로 나옵니다.</span><span class="en">Three prices. One bundle.<br>The ladder and the break-even, now.</span></h1>
+  <p class="lead noprint"><span class="ko">Good·Better·Best 세 가격과 번들 구성, 기준가만 넣으면 <b>가격 사다리 배수</b>, <b>번들 할인 한도와 손익분기 전환율</b>, <b>한국·미국·일본·인도 PPP 적정가</b>를 한 화면에서 계산합니다. 세 축을 100점으로 진단하고 고칠 순서 3가지를 알려 드립니다. 입력은 브라우저 안에서만 계산되고 어디에도 저장되지 않습니다.</span><span class="en">Enter three tier prices, a bundle and a base price: the page returns the ladder multiples, the bundle discount headroom and break-even conversion rate, and purchasing-power fair prices for Korea, the United States, Japan and India, scored out of 100 with three fixes in order. Everything is computed in your browser and nothing is stored.</span></p>
+
+  <div class="calc">
+    <form class="card noprint" id="priceForm" novalidate aria-label="Pricing ladder, bundle and PPP diagnostic">
+      <h2><span class="ko">숫자 넣기</span><span class="en">Your numbers</span></h2>
+
+      <p class="sub-h"><span class="ko">3단 가격</span><span class="en">Three tiers</span><span class="hint">USD</span></p>
+      <div class="row3">
+        <div class="field" style="margin-top:.2rem">
+          <label for="gPrice"><span class="ko">Good</span><span class="en">Good</span></label>
+          <span class="unit"><input id="gPrice" type="number" min="0" step="1" value="19" inputmode="decimal" aria-label="Good tier price"></span>
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="bPrice">Better</label>
+          <span class="unit"><input id="bPrice" type="number" min="0" step="1" value="39" inputmode="decimal" aria-label="Better tier price"></span>
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="bestPrice">Best</label>
+          <span class="unit"><input id="bestPrice" type="number" min="0" step="1" value="99" inputmode="decimal" aria-label="Best tier price"></span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="fee"><span class="ko">결제·플랫폼 수수료 (%)</span><span class="en">Platform fee (%)</span></label>
+          <input id="fee" type="number" min="0" max="95" step="0.5" value="10" inputmode="decimal">
+        </div>
+        <div class="field">
+          <label for="cost"><span class="ko">단품당 변동 원가</span><span class="en">Variable cost per unit</span></label>
+          <span class="unit"><input id="cost" type="number" min="0" step="0.5" value="2" inputmode="decimal" aria-label="Variable cost per unit"></span>
+        </div>
+      </div>
+
+      <p class="sub-h"><span class="ko">번들 할인</span><span class="en">Bundle</span></p>
+      <div class="row3">
+        <div class="field" style="margin-top:.2rem">
+          <label for="bCount"><span class="ko">구성 수</span><span class="en">Items</span></label>
+          <input id="bCount" type="number" min="1" step="1" value="3" inputmode="numeric">
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="bDisc"><span class="ko">할인율 (%)</span><span class="en">Discount (%)</span></label>
+          <input id="bDisc" type="number" min="0" max="100" step="1" value="25" inputmode="decimal">
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="sCvr"><span class="ko">단품 전환율 (%)</span><span class="en">Single conversion (%)</span></label>
+          <input id="sCvr" type="number" min="0" step="0.1" value="3" inputmode="decimal">
+        </div>
+      </div>
+
+      <p class="sub-h"><span class="ko">PPP 기준</span><span class="en">PPP basis</span></p>
+      <div class="row">
+        <div class="field" style="margin-top:.2rem">
+          <label for="pBase"><span class="ko">기준가 (미국 $1.00 기준)</span><span class="en">Base price (US = 1.00)</span></label>
+          <span class="unit"><input id="pBase" type="number" min="0" step="1" value="39" inputmode="decimal" aria-label="Base price in USD"></span>
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="pFloor"><span class="ko">최저 하한 (기준가의 %)</span><span class="en">Floor (% of base)</span></label>
+          <input id="pFloor" type="number" min="0" max="100" step="1" value="40" inputmode="decimal">
+        </div>
+      </div>
+
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="resetBtn"><span class="ko">전체 초기화</span><span class="en">Clear all</span></button>
+      </div>
+      <noscript><p class="note">이 페이지의 계산은 자바스크립트로 동작합니다. 스크립트를 켜면 결과가 나옵니다. / The calculation needs JavaScript.</p></noscript>
+      <p class="note"><span class="ko">※ 예시값은 Good $19 / Better $39 / Best $99, 번들 3개 25% 할인입니다. 금액은 모두 USD 기준이고, PPP 표만 현지 통화로 표시합니다.</span><span class="en">The sample is Good $19 / Better $39 / Best $99 with a three-item bundle at 25% off. All amounts are in USD; only the PPP table shows local currencies.</span></p>
+    </form>
+
+    <div class="card out noprint" aria-live="polite">
+      <h2><span class="ko">진단 점수</span><span class="en">Score</span></h2>
+      <p class="big"><span id="score">0</span> <small>/ 100</small></p>
+      <span class="grade" id="grade">—</span>
+      <p class="prog" id="prog"></p>
+      <div class="axes" id="axes">
+        <div class="ax" data-axis="ladder"><span class="n"><span class="ko">가격 사다리</span><span class="en">Price ladder</span></span><span class="v" id="axv0">0 / 40</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-axis="bundle"><span class="n"><span class="ko">번들 여유</span><span class="en">Bundle headroom</span></span><span class="v" id="axv1">0 / 30</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-axis="ppp"><span class="n"><span class="ko">PPP 할인 폭</span><span class="en">PPP discount spread</span></span><span class="v" id="axv2">0 / 30</span><span class="abar"><i></i></span></div>
+      </div>
+      <div class="kr">
+        <span class="k"><span class="ko">Better ÷ Good</span><span class="en">Better ÷ Good</span></span><span class="val" id="kM1">—</span>
+        <span class="k"><span class="ko">Best ÷ Better</span><span class="en">Best ÷ Better</span></span><span class="val" id="kM2">—</span>
+        <span class="k"><span class="ko">번들가</span><span class="en">Bundle price</span></span><span class="val" id="kBundle">—</span>
+        <span class="k"><span class="ko">최대 할인 한도</span><span class="en">Max discount</span></span><span class="val" id="kMax">—</span>
+        <span class="k"><span class="ko">손익분기 번들 전환</span><span class="en">Break-even bundle CVR</span></span><span class="val" id="kBe">—</span>
+        <span class="k"><span class="ko">PPP 평균 할인</span><span class="en">PPP average discount</span></span><span class="val" id="kPpp">—</span>
+      </div>
+      <p class="verdict" id="verdict"></p>
+      <div class="pres">
+        <h3><span class="ko">고칠 순서 3가지</span><span class="en">Three fixes, in order</span></h3>
+        <ol id="presList"></ol>
+      </div>
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="printBtn"><span class="ko">A4로 인쇄·PDF 저장</span><span class="en">Print or save as A4 PDF</span></button>
+      </div>
+    </div>
+  </div>
+
+  <section class="ppp" id="pppSec" aria-labelledby="ppp-h">
+    <p class="kicker"><span class="ko">PPP 적정가</span><span class="en">Purchasing-power fair price</span></p>
+    <h2 id="ppp-h"><span class="ko">한국 · 미국 · 일본 · 인도</span><span class="en">Korea · United States · Japan · India</span> <span class="avg" id="pppAvg"></span></h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th><span class="ko">국가</span><span class="en">Country</span></th>
+            <th class="num"><span class="ko">유효 PPP</span><span class="en">Effective PPP</span></th>
+            <th class="num"><span class="ko">제안가 (USD)</span><span class="en">USD</span></th>
+            <th class="num"><span class="ko">현지 표시가</span><span class="en">Local price</span></th>
+            <th class="num"><span class="ko">할인율</span><span class="en">Discount</span></th>
+            <th><span class="ko">하한</span><span class="en">Floor</span></th>
+          </tr>
+        </thead>
+        <tbody id="pppRows"></tbody>
+      </table>
+    </div>
+    <p class="note"><span class="ko">※ PPP 지수는 미국=1.00 기준 상대 구매력 가정값(한국 0.75 · 일본 0.72 · 인도 0.28)이고 공식 세계은행 수치가 아닙니다. 하한을 넘는 국가는 하한가로 고정되며, 현지 표시가는 달러 계열 .99, 원·엔·루피는 100단위로 반올림합니다.</span><span class="en">PPP indices are illustrative relative purchasing power against the United States at 1.00 (Korea 0.75, Japan 0.72, India 0.28), not official World Bank figures. Countries below your floor are pinned to it; local prices round to .99 for dollar currencies and to the nearest 100 for won, yen and rupee.</span></p>
+  </section>
+
+  <section class="report" id="report" aria-labelledby="rep-h">
+    <div class="rhead">
+      <div>
+        <p class="kicker" style="margin-bottom:.4rem"><span class="ko">진단 리포트</span><span class="en">Diagnostic report</span></p>
+        <h2 id="rep-h"><span class="ko">3단 가격 사다리·번들·PPP 진단</span><span class="en">Pricing ladder, bundle and PPP diagnostic</span></h2>
+        <p class="rn">Monoframe Studio · demo-pricing</p>
+      </div>
+      <div class="rbig"><b id="repScore">0</b><span>/ 100 · <span id="repGrade">—</span></span></div>
+    </div>
+
+    <h3><span class="ko">3단 가격과 사다리</span><span class="en">Tiers and the ladder</span></h3>
+    <table>
+      <thead>
+        <tr>
+          <th><span class="ko">플랜</span><span class="en">Plan</span></th>
+          <th class="num"><span class="ko">가격</span><span class="en">Price</span></th>
+          <th class="num"><span class="ko">순이익</span><span class="en">Net</span></th>
+          <th class="num"><span class="ko">마진율</span><span class="en">Margin</span></th>
+          <th class="num"><span class="ko">배수</span><span class="en">Multiple</span></th>
+        </tr>
+      </thead>
+      <tbody id="repTiers"></tbody>
+    </table>
+
+    <h3><span class="ko">번들 할인</span><span class="en">Bundle discount</span></h3>
+    <table>
+      <tbody id="repBundle"></tbody>
+    </table>
+
+    <h3><span class="ko">PPP 적정가</span><span class="en">PPP fair price</span></h3>
+    <table>
+      <thead>
+        <tr>
+          <th><span class="ko">국가</span><span class="en">Country</span></th>
+          <th class="num"><span class="ko">유효 PPP</span><span class="en">PPP</span></th>
+          <th class="num"><span class="ko">USD</span><span class="en">USD</span></th>
+          <th class="num"><span class="ko">현지가</span><span class="en">Local</span></th>
+          <th class="num"><span class="ko">할인율</span><span class="en">Discount</span></th>
+        </tr>
+      </thead>
+      <tbody id="repPpp"></tbody>
+    </table>
+
+    <h3><span class="ko">고칠 순서</span><span class="en">Fixes, in order</span></h3>
+    <ol class="rlist" id="repPres"></ol>
+
+    <p class="note"><span class="ko">가정: 수수료·변동 원가·전환율·PPP 지수는 모두 입력값이며 실제 판매·수익을 보장하지 않습니다. 이 리포트는 브라우저에서만 계산되었고 서버로 전송된 값은 없습니다.</span><span class="en">Assumptions: fee, variable cost, conversion rate and PPP indices are your inputs and do not guarantee any sale or revenue. This report was computed in the browser only; nothing was sent to a server.</span></p>
+  </section>
+
+  <section class="how noprint" aria-labelledby="how-h">
+    <p class="kicker"><span class="ko">이렇게 계산합니다</span><span class="en">How it is calculated</span></p>
+    <h2 id="how-h"><span class="ko">세 축, 여섯 줄</span><span class="en">Three axes, six lines</span></h2>
+    <ol>
+      <li><span class="ko"><b>사다리</b> — Better÷Good, Best÷Better가 1.7~2.2배면 만점(40), 1.5~2.5배면 30, 그 밖은 18 또는 6점.</span><span class="en"><b>Ladder</b> — Better÷Good and Best÷Better at 1.7 to 2.2 times score 40; 1.5 to 2.5 times score 30; anything else 18 or 6.</span></li>
+      <li><span class="ko"><b>번들 한도</b> — 1 − (번들 원가 ÷ (1 − 수수료율)) ÷ 단품 합계. 지금 할인과의 여유가 20pt 이상이면 만점(30).</span><span class="en"><b>Bundle headroom</b> — 1 − (bundle cost ÷ (1 − fee)) ÷ single total; 20 points of headroom or more scores 30.</span></li>
+      <li><span class="ko"><b>손익분기 전환율</b> — 단품 전환율 × 단품 순이익 ÷ 번들 순이익. 같은 트래픽에서 번들이 이보다 덜 팔리면 단품 판매가 낫습니다.</span><span class="en"><b>Break-even CVR</b> — single CVR × single net ÷ bundle net. Below that rate the separate plans earn more on the same traffic.</span></li>
+      <li><span class="ko"><b>PPP 적정가</b> — 기준가 × 유효 PPP(하한~1.00) × 환율 → 현지 표시가. 평균 할인이 22~45%면 만점(30).</span><span class="en"><b>PPP fair price</b> — base × effective PPP (floor to 1.00) × FX, then rounded. An average discount of 22 to 45 percent scores 30.</span></li>
+      <li><span class="ko"><b>총점</b> — 세 축 합계 100점. 85점 이상 A, 70점 이상 B, 50점 이상 C.</span><span class="en"><b>Total</b> — the three axes sum to 100: A from 85, B from 70, C from 50.</span></li>
+      <li><span class="ko"><b>저장</b> — 없음. 새로고침하면 입력이 사라지고, 외부 요청은 0건입니다.</span><span class="en"><b>Storage</b> — none. A reload clears the inputs, and the page makes zero external requests.</span></li>
+    </ol>
+  </section>
+
+  <div class="ctas noprint">
+    <div class="cta">
+      <h3><span class="ko">Subscription Metrics OS 2027</span><span class="en">Subscription Metrics OS 2027</span></h3>
+      <p><span class="ko">이번 달 구독 숫자만 넣으면 이탈률·NRR·LTV·CAC 13개 지표와 24개월 런웨이 시뮬레이션, 플랜 가격 비교, A4 리포트까지 나오는 오프라인 앱입니다.</span><span class="en">Enter this month's subscription numbers and get thirteen metrics (churn, NRR, LTV, CAC), a 24-month runway projection, a plan-price comparison and an A4 report, offline.</span></p>
+      <p class="price">USD 12 · <span class="ko">스탠다드부터</span><span class="en">from Standard</span></p>
+      <a class="btn" href="https://snskwave.gumroad.com/l/subscription-metrics-os-2027"><span class="ko">Gumroad에서 보기 →</span><span class="en">See it on Gumroad →</span></a>
+    </div>
+    <div class="cta">
+      <h3><span class="ko">All-in-One Business OS Bundle 2027</span><span class="en">All-in-One Business OS Bundle 2027</span></h3>
+      <p><span class="ko">가격·지표·세금·인보이스·출시 점검 등 7종을 한 파일 런처로 묶었습니다. 단품 합계보다 저렴합니다.</span><span class="en">Seven apps — pricing, metrics, tax, invoices, launch audits — behind one launcher file, cheaper than buying them apart.</span></p>
+      <p class="price">USD 49 · <span class="ko">7종 묶음</span><span class="en">seven apps</span></p>
+      <a class="btn ghost" href="https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027"><span class="ko">번들 보기 →</span><span class="en">See the bundle →</span></a>
+    </div>
+  </div>
+</main>
+
+<footer class="noprint">
+  <div class="wrap">
+    <span>Monoframe Studio · <a href="mailto:snsk5139@gmail.com">snsk5139@gmail.com</a></span>
+    <span><span class="ko">가입·설치·외부 요청 0 · 계산은 브라우저에서만</span><span class="en">No signup, no install, zero external requests</span></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var doc = document.documentElement;
+  var CTY = [
+    {code:"KR", ko:"한국", en:"South Korea", cur:"KRW", fx:1450, ppp:0.75},
+    {code:"US", ko:"미국", en:"United States", cur:"USD", fx:1, ppp:1.00},
+    {code:"JP", ko:"일본", en:"Japan", cur:"JPY", fx:155, ppp:0.72},
+    {code:"IN", ko:"인도", en:"India", cur:"INR", fx:84, ppp:0.28}
+  ];
+  var SYM = {USD:"$", KRW:"₩", JPY:"¥", INR:"₹"};
+  var DEFAULTS = {gPrice:19, bPrice:39, bestPrice:99, fee:10, cost:2, bCount:3, bDisc:25, sCvr:3, pBase:39, pFloor:40};
+
+  function $(id){ return document.getElementById(id); }
+  function v(id){ var n = Number($(id).value); return isFinite(n) ? n : 0; }
+  function isEn(){ return doc.lang === "en"; }
+  function L(ko, en){ return isEn() ? en : ko; }
+  function fixed(n, d){
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var neg = n < 0, s = Math.abs(n).toFixed(d === undefined ? 2 : d), p = s.split(".");
+    var ip = p[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "-" : "") + ip + (p[1] ? "." + p[1] : "");
+  }
+  function money(n, cur){
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var d = 2;
+    if (cur === "KRW" || cur === "JPY" || cur === "INR") d = 0;
+    else if (cur === "USD") d = 2;
+    return (n < 0 ? "-" : "") + SYM[cur] + fixed(Math.abs(n), d);
+  }
+  function usd(n){ return money(n, "USD"); }
+  function pct(n, d){
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    return fixed(n, d === undefined ? 1 : d) + "%";
+  }
+  function mult(n){
+    if (!isFinite(n) || n <= 0) return "—";
+    return fixed(n, 2) + "×";
+  }
+  function charm(value, cur){
+    if (!(value > 0)) return 0;
+    if (cur === "USD") return Math.max(0.99, Math.round(value) - 0.01);
+    return Math.max(100, Math.round(value / 100) * 100);
+  }
+
+  function calc(){
+    var good = v("gPrice"), better = v("bPrice"), best = v("bestPrice");
+    var fee = v("fee") / 100, cost = v("cost");
+    var count = v("bCount"), disc = v("bDisc") / 100, scvr = v("sCvr");
+    var base = v("pBase"), floor = Math.max(0, Math.min(1, v("pFloor") / 100));
+
+    var hasTiers = good > 0 && better > 0 && best > 0;
+    var m1 = good > 0 ? better / good : 0;
+    var m2 = better > 0 ? best / better : 0;
+
+    var a1 = 0, a1v = "empty";
+    if (hasTiers){
+      if (m1 >= 1.7 && m1 <= 2.2 && m2 >= 1.7 && m2 <= 2.2){ a1 = 40; a1v = "ok"; }
+      else if (m1 >= 1.5 && m1 <= 2.5 && m2 >= 1.5 && m2 <= 2.5){ a1 = 30; a1v = "near"; }
+      else if (m1 >= 1.2 && m1 <= 3.0 && m2 >= 1.2 && m2 <= 3.0){ a1 = 18; a1v = "wide"; }
+      else { a1 = 6; a1v = "bad"; }
+    }
+
+    var singleNet = good * (1 - fee) - cost;
+    var sum = good * count;
+    var bundlePrice = sum * (1 - disc);
+    var bundleCost = cost * count;
+    var bundleNet = bundlePrice * (1 - fee) - bundleCost;
+    var bundleMargin = bundlePrice > 0 ? bundleNet / bundlePrice * 100 : 0;
+    var maxDisc = (sum > 0 && fee < 1) ? 1 - (bundleCost / (1 - fee)) / sum : 0;
+    var slack = (maxDisc - disc) * 100;
+    var beCvr = (bundleNet > 0 && good > 0 && singleNet > 0) ? scvr * singleNet / bundleNet : Infinity;
+
+    var a2 = 0, a2v = "empty";
+    if (sum > 0 && count > 0){
+      if (maxDisc <= 0 || bundleNet <= 0){ a2 = 0; a2v = "loss"; }
+      else if (slack >= 20){ a2 = 30; a2v = "ok"; }
+      else if (slack >= 8){ a2 = 22; a2v = "near"; }
+      else if (slack >= 0){ a2 = 12; a2v = "tight"; }
+      else { a2 = 0; a2v = "over"; }
+    }
+
+    var rows = [], sumDisc = 0, maxed = 0;
+    for (var i = 0; i < CTY.length; i++){
+      var c = CTY[i];
+      var eff = Math.max(floor, Math.min(1, c.ppp));
+      var pinned = c.ppp < floor;
+      var u = base * eff;
+      var local = charm(u * c.fx, c.cur);
+      var d = (1 - eff) * 100;
+      sumDisc += d;
+      if (pinned) maxed++;
+      rows.push({code:c.code, nameKo:c.ko, nameEn:c.en, cur:c.cur, fx:c.fx, ppp:c.ppp, eff:eff, usd:u,
+                 local:local, disc:d, pinned:pinned});
+    }
+    var avgDisc = rows.length ? sumDisc / rows.length : 0;
+
+    var a3 = 0, a3v = "empty";
+    if (base > 0){
+      if (avgDisc >= 22 && avgDisc <= 45){ a3 = 30; a3v = "ok"; }
+      else if ((avgDisc >= 12 && avgDisc < 22) || (avgDisc > 45 && avgDisc <= 60)){ a3 = 20; a3v = "near"; }
+      else { a3 = 8; a3v = avgDisc > 60 ? "deep" : "shallow"; }
+    }
+
+    var total = a1 + a2 + a3;
+    return {good:good, better:better, best:best, fee:fee, cost:cost, count:count, disc:disc, scvr:scvr,
+            base:base, floor:floor, hasTiers:hasTiers, m1:m1, m2:m2,
+            singleNet:singleNet, sum:sum, bundlePrice:bundlePrice, bundleCost:bundleCost,
+            bundleNet:bundleNet, bundleMargin:bundleMargin, maxDisc:maxDisc, slack:slack, beCvr:beCvr,
+            rows:rows, avgDisc:avgDisc, maxed:maxed,
+            areas:[{id:"ladder", got:a1, max:40, v:a1v},
+                   {id:"bundle", got:a2, max:30, v:a2v},
+                   {id:"ppp", got:a3, max:30, v:a3v}],
+            total:total};
+  }
+
+  function gradeOf(score){
+    if (score >= 85) return {letter:"A", cls:""};
+    if (score >= 70) return {letter:"B", cls:""};
+    if (score >= 50) return {letter:"C", cls:"warn"};
+    return {letter:"D", cls:"bad"};
+  }
+
+  var AREA_TXT = {
+    ok:{ko:"통과", en:"pass"}, near:{ko:"경계", en:"borderline"}, wide:{ko:"벌어짐", en:"too wide"},
+    bad:{ko:"깨짐", en:"broken"}, tight:{ko:"빠듯", en:"tight"}, over:{ko:"초과", en:"over"},
+    loss:{ko:"손실", en:"loss"}, shallow:{ko:"얕음", en:"shallow"}, deep:{ko:"깊음", en:"deep"},
+    empty:{ko:"—", en:"—"}
+  };
+  function areaTxt(key){ var t = AREA_TXT[key] || AREA_TXT.empty; return isEn() ? t.en : t.ko; }
+
+  function tierRows(r){
+    var plans = [
+      {key:"good", ko:"Good", en:"Good", price:r.good, m:1},
+      {key:"better", ko:"Better", en:"Better", price:r.better, m:r.m1},
+      {key:"best", ko:"Best", en:"Best", price:r.best, m:r.m2}
+    ];
+    var out = [];
+    for (var i = 0; i < plans.length; i++){
+      var p = plans[i];
+      var net = p.price * (1 - r.fee) - r.cost;
+      var margin = p.price > 0 ? net / p.price * 100 : 0;
+      out.push({name:p.ko, price:p.price, net:net, margin:margin, m:p.m, key:p.key});
+    }
+    return out;
+  }
+
+  function prescriptions(r){
+    var urgent = [], normal = [], pad = [];
+
+    if (r.hasTiers && r.areas[0].got < 40){
+      if (r.m1 < 1.5){
+        urgent.push({
+          ko:"Better가 Good의 " + mult(r.m1) + "로 하한 1.5배 아래입니다. Better를 " + usd(Math.ceil(r.good * 1.5)) + " 이상으로 올리거나 Good을 " + usd(Math.floor(r.better / 1.5)) + " 이하로 내리세요.",
+          en:"Better is " + mult(r.m1) + " of Good, under the 1.5 floor. Raise Better to " + usd(Math.ceil(r.good * 1.5)) + " or more, or cut Good to " + usd(Math.floor(r.better / 1.5)) + " or less."
+        });
+      } else if (r.m1 > 2.5){
+        urgent.push({
+          ko:"Better가 Good의 " + mult(r.m1) + "로 상한 2.5배를 넘습니다. Better를 " + usd(Math.floor(r.good * 2.5)) + " 이하로 내리세요.",
+          en:"Better is " + mult(r.m1) + " of Good, past the 2.5 ceiling. Bring Better down to " + usd(Math.floor(r.good * 2.5)) + " or less."
+        });
+      }
+      if (r.m2 < 1.5){
+        urgent.push({
+          ko:"Best가 Better의 " + mult(r.m2) + "로 하한 1.5배 아래입니다. Best를 " + usd(Math.ceil(r.better * 1.5)) + " 이상으로 올리세요.",
+          en:"Best is " + mult(r.m2) + " of Better, under the 1.5 floor. Raise Best to " + usd(Math.ceil(r.better * 1.5)) + " or more."
+        });
+      } else if (r.m2 > 2.5){
+        urgent.push({
+          ko:"Best가 Better의 " + mult(r.m2) + "로 상한 2.5배를 넘습니다. Best를 " + usd(Math.floor(r.better * 2.5)) + " 이하로 내리거나 Better를 " + usd(Math.ceil(r.best / 2.5)) + " 이상으로 올리세요.",
+          en:"Best is " + mult(r.m2) + " of Better, past the 2.5 ceiling. Drop Best to " + usd(Math.floor(r.better * 2.5)) + " or less, or raise Better to " + usd(Math.ceil(r.best / 2.5)) + " or more."
+        });
+      }
+      if (r.m1 >= 1.5 && r.m1 <= 2.5 && r.m2 >= 1.5 && r.m2 <= 2.5 && (r.m1 < 1.7 || r.m2 < 1.7 || r.m1 > 2.2 || r.m2 > 2.2)){
+        normal.push({
+          ko:"배수가 " + mult(r.m1) + " / " + mult(r.m2) + "로 경계 구간입니다. 한 칸만 옮겨 두 배수를 모두 1.7~2.2배 안으로 넣으면 만점입니다.",
+          en:"The multiples sit at " + mult(r.m1) + " and " + mult(r.m2) + ", the borderline band. Move one price so both land between 1.7 and 2.2 for full marks."
+        });
+      }
+    }
+
+    if (r.areas[1].got < 30 && r.count > 0 && r.sum > 0){
+      if (r.maxDisc <= 0 || r.bundleNet <= 0){
+        urgent.push({
+          ko:"지금 번들은 팔수록 손해입니다(번들 순이익 " + usd(r.bundleNet) + "). 할인율을 낮추거나 구성 수·원가를 다시 보세요.",
+          en:"This bundle loses money on every sale (net " + usd(r.bundleNet) + "). Cut the discount or rework the item count and cost."
+        });
+      } else if (r.slack < 0){
+        urgent.push({
+          ko:"할인 " + pct(r.disc * 100, 0) + "가 한도 " + pct(r.maxDisc * 100, 1) + "를 넘었습니다. " + pct(Math.floor(r.maxDisc * 100), 0) + " 이하로 낮추세요.",
+          en:"A " + pct(r.disc * 100, 0) + " discount is past the " + pct(r.maxDisc * 100, 1) + " ceiling. Lower it to " + pct(Math.floor(r.maxDisc * 100), 0) + " or less."
+        });
+      } else {
+        var targetDisc = Math.max(1, Math.floor(r.maxDisc * 100 - 20));
+        normal.push({
+          ko:"번들 할인 여유가 " + pct(r.slack, 1) + "뿐입니다. 할인을 " + pct(targetDisc, 0) + " 이하로 낮추면 한도까지 20pt 여유가 생깁니다.",
+          en:"Only " + pct(r.slack, 1) + " of headroom is left. Trimming the discount to " + pct(targetDisc, 0) + " or less restores 20 points."
+        });
+      }
+    }
+
+    if (r.areas[2].got < 30 && r.base > 0){
+      if (r.avgDisc < 22){
+        normal.push({
+          ko:"PPP 평균 할인이 " + pct(r.avgDisc, 1) + "로 얕습니다. 기준가를 낮추거나 하한을 " + pct(Math.max(0, Math.round((1 - (r.avgDisc + 12) / 100) * 100)), 0) + " 아래로 내려 신흥 시장 가격을 만드세요.",
+          en:"The average PPP discount is only " + pct(r.avgDisc, 1) + ". Lower the base price or set the floor below " + pct(Math.max(0, Math.round((1 - (r.avgDisc + 12) / 100) * 100)), 0) + " to open emerging-market prices."
+        });
+      } else {
+        normal.push({
+          ko:"PPP 평균 할인이 " + pct(r.avgDisc, 1) + "입니다. 하한 " + pct(r.floor * 100, 0) + "를 40% 안팎으로 두고 나라별 표시가만 조정하세요.",
+          en:"The average PPP discount is " + pct(r.avgDisc, 1) + ". Keep the floor near 40 percent (" + pct(r.floor * 100, 0) + " now) and adjust only the local display price."
+        });
+      }
+    }
+
+    if (r.hasTiers && isFinite(r.beCvr)){
+      normal.push({
+        ko:"번들 손익분기 전환율은 " + pct(r.beCvr, 2) + "입니다. 단품 " + pct(r.scvr, 1) + " 대비 " + pct(r.beCvr / Math.max(r.scvr, 0.01) * 100, 0) + " 수준이라, 번들을 첫 화면에 두고 3개 구성을 한 번에 보여 주세요.",
+        en:"The bundle break-even rate is " + pct(r.beCvr, 2) + ", about " + pct(r.beCvr / Math.max(r.scvr, 0.01) * 100, 0) + " of the " + pct(r.scvr, 1) + " single rate. Put the bundle above the fold and show all three items at once."
+      });
+    }
+
+    pad.push({
+      ko:"가격을 바꾼 주에는 플랜별 판매 비중을 기록하세요. 배수보다 비중이 먼저 움직입니다.",
+      en:"Log the sales mix per plan in the week you change a price; the mix moves before the multiples do."
+    });
+    pad.push({
+      ko:"인도·일본은 현지 통화 표기와 결제 수단(UPI·콘비니)을 함께 두면 같은 가격에서도 전환이 달라집니다.",
+      en:"Show local currency and a local payment method (UPI, convenience stores) in India and Japan; the same price converts differently."
+    });
+    pad.push({
+      ko:"할인 폭은 2주 단위 A/B로만 판단하세요. 한 번에 하나의 가격만 바꾸면 원인을 남길 수 있습니다.",
+      en:"Change one price at a time and judge discounts on two-week A/B tests, so the cause stays visible."
+    });
+
+    var out = [];
+    var pools = [urgent, normal, pad];
+    for (var i = 0; i < pools.length && out.length < 3; i++){
+      for (var j = 0; j < pools[i].length && out.length < 3; j++) out.push(pools[i][j]);
+    }
+    return out;
+  }
+
+  function render(){
+    var r = calc();
+    var g = gradeOf(r.total);
+    var hasAny = r.hasTiers || r.sum > 0 || r.base > 0;
+
+    $("score").textContent = String(r.total);
+    $("repScore").textContent = String(r.total);
+    var gr = $("grade");
+    gr.className = "grade " + (hasAny ? g.cls : "");
+    gr.textContent = hasAny ? L(g.letter + "등급", "Grade " + g.letter) : "—";
+    $("repGrade").textContent = hasAny ? L(g.letter + "등급", "Grade " + g.letter) : "—";
+
+    $("prog").textContent = L(
+      "사다리 " + mult(r.m1) + " / " + mult(r.m2) + " · 할인 여유 " + (isFinite(r.slack) ? pct(r.slack, 1) : "—") + " · PPP 평균 " + pct(r.avgDisc, 1),
+      "Ladder " + mult(r.m1) + " / " + mult(r.m2) + " · headroom " + (isFinite(r.slack) ? pct(r.slack, 1) : "—") + " · PPP avg " + pct(r.avgDisc, 1)
+    );
+
+    for (var i = 0; i < r.areas.length; i++){
+      var a = r.areas[i];
+      $("axv" + i).textContent = a.got + " / " + a.max;
+      var bar = document.querySelector('.ax:nth-child(' + (i + 1) + ') .abar i');
+      if (bar) bar.style.width = Math.round(a.got / a.max * 100) + "%";
+    }
+
+    $("kM1").textContent = r.hasTiers ? mult(r.m1) : "—";
+    $("kM2").textContent = r.hasTiers ? mult(r.m2) : "—";
+    $("kBundle").textContent = r.sum > 0 ? usd(r.bundlePrice) : "—";
+    $("kMax").textContent = r.sum > 0 ? pct(r.maxDisc * 100, 1) : "—";
+    $("kBe").textContent = isFinite(r.beCvr) ? pct(r.beCvr, 2) : L("불가", "n/a");
+    $("kPpp").textContent = r.base > 0 ? pct(r.avgDisc, 1) : "—";
+
+    var verdict;
+    if (!hasAny){
+      verdict = L("가격 세 칸을 넣으면 사다리와 손익분기가 바로 나옵니다.", "Enter three prices and the ladder and break-even appear.");
+    } else {
+      verdict = L("사다리 " + areaTxt(r.areas[0].v) + " · 번들 " + areaTxt(r.areas[1].v) + " · PPP " + areaTxt(r.areas[2].v) +
+                  " — " + (r.total >= 85 ? "이 구성으로 출시해도 좋습니다." : "위 세 곳을 순서대로 고치세요."),
+                  "Ladder " + areaTxt(r.areas[0].v) + " · bundle " + areaTxt(r.areas[1].v) + " · PPP " + areaTxt(r.areas[2].v) +
+                  " — " + (r.total >= 85 ? "this configuration is ready to ship." : "fix the three items in the order shown."));
+    }
+    $("verdict").textContent = verdict;
+
+    var picks = prescriptions(r);
+    var list = $("presList"), repPres = $("repPres");
+    list.textContent = ""; repPres.textContent = "";
+    for (var j = 0; j < picks.length; j++){
+      var txt = isEn() ? picks[j].en : picks[j].ko;
+      var li = document.createElement("li");
+      li.textContent = txt;
+      list.appendChild(li);
+      var rl = document.createElement("li");
+      rl.textContent = txt;
+      repPres.appendChild(rl);
+    }
+
+    // 3단 가격 표
+    var tb = $("repTiers");
+    tb.textContent = "";
+    var plans = tierRows(r);
+    for (var k = 0; k < plans.length; k++){
+      var p = plans[k];
+      var tr = document.createElement("tr");
+      var c1 = document.createElement("td");
+      c1.textContent = isEn() ? p.key.charAt(0).toUpperCase() + p.key.slice(1) : p.name;
+      var c2 = document.createElement("td"); c2.className = "num"; c2.textContent = p.price > 0 ? usd(p.price) : "—";
+      var c3 = document.createElement("td"); c3.className = "num"; c3.textContent = p.price > 0 ? usd(p.net) : "—";
+      var c4 = document.createElement("td"); c4.className = "num"; c4.textContent = p.price > 0 ? pct(p.margin, 1) : "—";
+      var c5 = document.createElement("td"); c5.className = "num";
+      c5.textContent = (p.key === "good" || !(p.m > 0)) ? "—" : mult(p.m);
+      tr.appendChild(c1); tr.appendChild(c2); tr.appendChild(c3); tr.appendChild(c4); tr.appendChild(c5);
+      tb.appendChild(tr);
+    }
+
+    // 번들 표
+    var bb = $("repBundle");
+    bb.textContent = "";
+    var bundleRows = [
+      [L("단품 합계", "Single total"), r.sum > 0 ? usd(r.sum) : "—"],
+      [L("번들가 (" + (isFinite(r.disc) ? pct(r.disc * 100, 0) : "0%") + " 할인)", "Bundle price (" + (isFinite(r.disc) ? pct(r.disc * 100, 0) : "0%") + " off)"), r.sum > 0 ? usd(r.bundlePrice) : "—"],
+      [L("번들 순이익", "Bundle net"), r.sum > 0 ? usd(r.bundleNet) : "—"],
+      [L("번들 마진율", "Bundle margin"), r.sum > 0 ? pct(r.bundleMargin, 1) : "—"],
+      [L("최대 할인 한도", "Max discount"), r.sum > 0 ? pct(r.maxDisc * 100, 1) : "—"],
+      [L("할인 여유", "Headroom"), r.sum > 0 ? pct(r.slack, 1) : "—"],
+      [L("손익분기 번들 전환율", "Break-even bundle CVR"), isFinite(r.beCvr) ? pct(r.beCvr, 2) : L("불가", "n/a")]
+    ];
+    for (var b = 0; b < bundleRows.length; b++){
+      var btr = document.createElement("tr");
+      var bt1 = document.createElement("td"); bt1.textContent = bundleRows[b][0];
+      var bt2 = document.createElement("td"); bt2.className = "num"; bt2.textContent = bundleRows[b][1];
+      btr.appendChild(bt1); btr.appendChild(bt2);
+      bb.appendChild(btr);
+    }
+
+    // PPP 표 (화면·리포트)
+    var pr = $("pppRows"), rp = $("repPpp");
+    pr.textContent = ""; rp.textContent = "";
+    for (var m = 0; m < r.rows.length; m++){
+      var row = r.rows[m];
+      var nm = isEn() ? row.nameEn : row.nameKo;
+
+      var tr2 = document.createElement("tr");
+      var d1 = document.createElement("td"); d1.textContent = nm;
+      var d2 = document.createElement("td"); d2.className = "num"; d2.textContent = r.base > 0 ? fixed(row.eff, 2) : "—";
+      var d3 = document.createElement("td"); d3.className = "num"; d3.textContent = r.base > 0 ? usd(row.usd) : "—";
+      var d4 = document.createElement("td"); d4.className = "num"; d4.textContent = r.base > 0 ? money(row.local, row.cur) : "—";
+      var d5 = document.createElement("td"); d5.className = "num"; d5.textContent = r.base > 0 ? pct(row.disc, 1) : "—";
+      var d6 = document.createElement("td"); d6.className = "st " + (row.pinned ? "mid" : (r.base > 0 ? "ok" : ""));
+      d6.textContent = r.base > 0 ? (row.pinned ? L("하한 적용", "at floor") : L("적용", "applied")) : "—";
+      tr2.appendChild(d1); tr2.appendChild(d2); tr2.appendChild(d3); tr2.appendChild(d4); tr2.appendChild(d5); tr2.appendChild(d6);
+      pr.appendChild(tr2);
+
+      var tr3 = document.createElement("tr");
+      var e1 = document.createElement("td"); e1.textContent = nm;
+      var e2 = document.createElement("td"); e2.className = "num"; e2.textContent = r.base > 0 ? fixed(row.eff, 2) : "—";
+      var e3 = document.createElement("td"); e3.className = "num"; e3.textContent = r.base > 0 ? usd(row.usd) : "—";
+      var e4 = document.createElement("td"); e4.className = "num"; e4.textContent = r.base > 0 ? money(row.local, row.cur) : "—";
+      var e5 = document.createElement("td"); e5.className = "num"; e5.textContent = r.base > 0 ? pct(row.disc, 1) : "—";
+      tr3.appendChild(e1); tr3.appendChild(e2); tr3.appendChild(e3); tr3.appendChild(e4); tr3.appendChild(e5);
+      rp.appendChild(tr3);
+    }
+    $("pppAvg").textContent = r.base > 0
+      ? L("평균 할인 " + pct(r.avgDisc, 1) + " · 하한 적용 " + r.maxed + "개국", "average discount " + pct(r.avgDisc, 1) + " · " + r.maxed + " at the floor")
+      : "";
+  }
+
+  var ids = ["gPrice", "bPrice", "bestPrice", "fee", "cost", "bCount", "bDisc", "sCvr", "pBase", "pFloor"];
+  for (var i = 0; i < ids.length; i++){
+    $(ids[i]).addEventListener("input", render);
+    $(ids[i]).addEventListener("change", render);
+  }
+
+  $("resetBtn").addEventListener("click", function reset(){
+    for (var k = 0; k < ids.length; k++) $(ids[k]).value = "0";
+    render();
+    $("gPrice").focus();
+  });
+
+  $("printBtn").addEventListener("click", function(){ window.print(); });
+
+  var TITLES = {ko:"무료 체험 — 3단 가격 사다리·번들·PPP 1분 진단 · Monoframe Studio",
+                en:"Free demo — a one-minute pricing ladder, bundle and PPP diagnostic · Monoframe Studio"};
+  var langBtns = document.querySelectorAll(".langs button");
+  for (var b = 0; b < langBtns.length; b++){
+    langBtns[b].addEventListener("click", function(){
+      var lg = this.getAttribute("data-lang");
+      doc.lang = lg;
+      document.title = TITLES[lg] || TITLES.ko;
+      for (var k = 0; k < langBtns.length; k++){
+        langBtns[k].setAttribute("aria-pressed", langBtns[k] === this ? "true" : "false");
+      }
+      render();
+    });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>
