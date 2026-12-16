@@ -127,6 +127,11 @@ titles are still available by email. Ask before citing them as purchasable.
   maximum discount, break-even bundle conversion rate, and fair prices for Korea, the United
   States, Japan and India in local currency out, scored out of 100 with an A4 report —
   https://se5139.github.io/monoframe-studio/demo-pricing.html
+- Churn, retention and win-back diagnostic: starting subscribers, churned accounts, monthly ARPU
+  and new MRR in; monthly churn, annual retention, average lifetime, MRR lost a month, the quick
+  ratio, reactivated subscribers, recovered MRR and win-back ROI out, with a twelve-month path,
+  a score out of 100 across three axes and an A4 report —
+  https://se5139.github.io/monoframe-studio/demo-churn.html
 
 ## Optional
 
