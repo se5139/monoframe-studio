@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 체험 — 마진·ROAS·손익분기 30초 계산기 · Monoframe Studio</title>
+<meta name="description" content="판매가·원가·플랫폼 수수료·배송/포장비·건당 광고비, 다섯 개만 넣으면 단위 마진, 마진율, 손익분기 ROAS와 목표 ROAS 달성 여부가 바로 계산됩니다. 가입 없이 브라우저에서만 동작하는 무료 셀러 계산기.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monoframe Studio">
+<meta property="og:title" content="Free demo — margin, ROAS and break-even calculator">
+<meta property="og:description" content="Price, cost, platform fee, shipping and ad cost per order — five inputs and you get unit margin, margin rate, break-even ROAS and whether your ROAS clears the bar. Runs offline in your browser. No signup.">
+<meta property="og:url" content="https://se5139.github.io/monoframe-studio/demo-roas.html">
+<link rel="canonical" href="https://se5139.github.io/monoframe-studio/demo-roas.html">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://se5139.github.io/monoframe-studio/demo-roas.html",
+      "url": "https://se5139.github.io/monoframe-studio/demo-roas.html",
+      "name": "마진·ROAS·손익분기 30초 계산기 — 무료 체험 (Monoframe Studio)",
+      "inLanguage": "ko",
+      "isPartOf": {"@id": "https://se5139.github.io/monoframe-studio/#website"},
+      "description": "A free, offline margin and ROAS calculator for e-commerce sellers: price, cost, platform fee, shipping and ad cost per order produce unit margin, margin rate, break-even ROAS and a target-ROAS verdict."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Monoframe Studio", "item": "https://se5139.github.io/monoframe-studio/"},
+        {"@type": "ListItem", "position": 2, "name": "Free demo — margin, ROAS & break-even calculator", "item": "https://se5139.github.io/monoframe-studio/demo-roas.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does this calculator send my numbers anywhere?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The page makes zero external requests. All arithmetic runs in your browser and nothing is stored after you close the tab."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is break-even ROAS the same as a target ROAS?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Break-even ROAS is the floor: the revenue-to-ad-spend ratio at which profit is exactly zero. Any target ROAS above the break-even line leaves a profit; anything below it loses money on the order."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between this free demo and ROAS & Profit Simulator OS 2027?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The free demo returns one unit margin, margin rate, break-even ROAS and a verdict for one product. The paid offline app compares five channels with return rate and return cost, adds break-even CPA and CPC, bundle pricing and a price elasticity scan, a target reverse-calculator, and CSV/HTML reports in Korean, English and Japanese."}
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "ROAS & Profit Simulator OS 2027",
+      "description": "Offline HTML app: channel P&L across five channels, break-even ROAS/CPA/CPC, bundle pricing, price elasticity scan, target reverse-calculator and reports in Korean, English and Japanese.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "12.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/roas-pricing-os-2027"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Monoframe Studio All-in-One Business OS Bundle 2027",
+      "description": "One HTML launcher file embedding seven offline business apps for a one-person studio.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0a0a0b; --ink-2:#111113; --line:#26262a; --line-soft:#1b1b1f;
+    --paper:#f2efe7; --muted:#a9a49a; --muted-2:#7d7971;
+    --brass:#c9b48b; --sage:#93b0a2; --clay:#d79a90; --max:1060px;
+    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Apple SD Gothic Neo","Batang","바탕",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","Yu Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--paper);text-decoration:none}
+  a:hover{color:var(--brass)}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.site{border-bottom:1px solid var(--line-soft);background:var(--ink)}
+  .bar{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);letter-spacing:.14em;font-size:.8rem;
+    text-transform:uppercase}
+  .brand .mark{width:26px;height:26px;border:1px solid var(--brass);display:grid;place-items:center;
+    font-family:var(--serif);font-size:.7rem;color:var(--brass)}
+  .back{margin-left:auto;font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+  .langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px}
+  .langs button{appearance:none;background:transparent;border:0;color:var(--muted);font:inherit;font-size:.72rem;
+    letter-spacing:.08em;padding:.32rem .6rem;border-radius:999px;cursor:pointer}
+  .langs button[aria-pressed="true"]{background:var(--paper);color:#111}
+  .kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);
+    display:flex;align-items:center;gap:.7rem;margin:0 0 1rem}
+  .kicker::after{content:"";height:1px;background:var(--line);flex:1;max-width:120px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.12;margin:0}
+  h1{font-size:clamp(1.9rem,4.6vw,3rem)}
+  h2{font-size:clamp(1.24rem,2.3vw,1.6rem)}
+  h3{font-size:1rem;letter-spacing:0;font-family:var(--sans);font-weight:600}
+  p{margin:0}
+  .lead{color:var(--muted);font-size:1.02rem;max-width:64ch;margin-top:1rem}
+  main{padding:3.2rem 0 4rem}
+  .calc{display:grid;grid-template-columns:1.02fr .98fr;gap:26px;margin-top:2.4rem;align-items:start}
+  @media (max-width:900px){.calc{grid-template-columns:1fr}}
+  .card{background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+  .card h2{margin-bottom:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:560px){.fields{grid-template-columns:1fr}}
+  .fields > div{display:flex;flex-direction:column;min-width:0}
+  .fields > div > input,.fields > div > select{margin-top:auto}
+  label{display:block;font-size:.78rem;color:var(--muted);letter-spacing:.02em;margin-bottom:.35rem}
+  label .hint{display:block;color:var(--muted-2);font-size:.7rem;margin-top:.15rem}
+  input,select{width:100%;background:#0d0d0f;border:1px solid var(--line);color:var(--paper);border-radius:6px;
+    padding:.55rem .65rem;font:inherit;font-size:.95rem;font-variant-numeric:tabular-nums;min-width:0}
+  input:focus,select:focus{border-color:var(--brass);outline:none}
+  .full{grid-column:1/-1}
+  .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:1.1rem}
+  .btn{display:inline-block;background:var(--brass);color:#15130f;border-radius:999px;padding:.62rem 1.15rem;
+    font-size:.85rem;font-weight:600;letter-spacing:.02em;border:1px solid var(--brass)}
+  .btn:hover{color:#15130f;filter:brightness(1.06)}
+  .btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .btn.ghost:hover{color:var(--paper);border-color:var(--muted-2)}
+  .out .big{font-family:var(--serif);font-size:clamp(1.9rem,4.4vw,2.5rem);line-height:1.1;color:var(--paper);
+    font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+  .verdict{display:inline-block;margin:.85rem 0 .1rem;padding:.28rem .7rem;border-radius:999px;font-size:.78rem;
+    border:1px solid var(--sage);color:var(--sage)}
+  .verdict.warn{border-color:var(--brass);color:var(--brass)}
+  .verdict.bad{border-color:#b8695e;color:#d79a90}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:1.1rem}
+  .tile{border:1px solid var(--line-soft);border-radius:8px;padding:.65rem .75rem;min-width:0}
+  .tile b{display:block;font-family:var(--mono);font-size:.95rem;font-weight:500;font-variant-numeric:tabular-nums;
+    overflow-wrap:anywhere}
+  .tile span{font-size:.7rem;color:var(--muted)}
+  .note{font-size:.74rem;color:var(--muted-2);margin-top:.9rem;max-width:62ch}
+  .how{margin-top:2.7rem}
+  .how ol{padding-left:1.2rem;color:var(--muted);font-size:.9rem;max-width:72ch}
+  .how li{margin:.35rem 0}
+  .how b{color:var(--paper);font-weight:600}
+  .how code{font-family:var(--mono);font-size:.8rem;color:#cfc9bd;background:#0d0d0f;border:1px solid #202024;
+    border-radius:4px;padding:.05rem .3rem;overflow-wrap:anywhere}
+  .checks{margin-top:2.7rem}
+  .checks ol{padding-left:1.2rem;color:var(--muted);font-size:.9rem;max-width:72ch}
+  .checks li{margin:.4rem 0}
+  .checks b{color:var(--paper);font-weight:600}
+  .ctas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2.4rem}
+  @media (max-width:760px){.ctas{grid-template-columns:1fr}}
+  .cta{border:1px solid var(--line);border-radius:10px;padding:20px;background:var(--ink-2);display:flex;
+    flex-direction:column;gap:10px;min-width:0}
+  .cta h3{font-family:var(--serif);font-size:1.02rem;font-weight:400;color:var(--paper)}
+  .cta p{color:var(--muted);font-size:.84rem}
+  .cta .price{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;color:var(--brass)}
+  .cta .btn{align-self:flex-start;margin-top:auto}
+  footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted-2);font-size:.78rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  .en{display:none}
+  html[lang="en"] .en{display:inline}
+  html[lang="en"] .ko{display:none}
+  label .hint.en{display:none}
+  html[lang="en"] label .hint.ko{display:none}
+  html[lang="en"] label .hint.en{display:block}
+  @media print{body{background:#fff;color:#000}.langs,.btnrow,.cta .btn{display:none}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark">MF</span> Monoframe Studio</a>
+    <span class="back"><a href="index.html"><span class="ko">← 랜딩으로</span><span class="en">← Back to landing</span></a></span>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker"><span class="ko">무료 체험 · 가입 없음 · 오프라인</span><span class="en">Free demo · no signup · offline</span></p>
+  <h1><span class="ko">이 상품, 광고 돌려도 남나요?<br>30초면 손익분기 ROAS가 나옵니다.</span><span class="en">Does this product survive paid ads?<br>Thirty seconds gives you the break-even ROAS.</span></h1>
+  <p class="lead"><span class="ko">판매가·원가·플랫폼 수수료·배송/포장비·건당 광고비, 다섯 개만 넣으면 단위 마진, 마진율, 손익분기 ROAS와 목표 ROAS 달성 여부가 바로 계산됩니다. 브라우저에서만 동작하고 아무것도 전송하지 않습니다.</span><span class="en">Price, cost, platform fee, shipping and ad cost per order — five inputs and you get unit margin, margin rate, break-even ROAS and whether your current ROAS clears it. Runs only in your browser; nothing is sent anywhere.</span></p>
+
+  <div class="calc">
+    <form class="card" id="roasForm" novalidate aria-label="Margin and ROAS inputs">
+      <h2><span class="ko">다섯 개 입력</span><span class="en">The five inputs</span></h2>
+      <div class="fields">
+        <div>
+          <label for="price"><span class="ko">① 판매가</span><span class="en">① Selling price</span><span class="hint ko">한 건당 받는 금액</span><span class="hint en">what the buyer pays per order</span></label>
+          <input id="price" type="number" min="0" step="100" value="29000" inputmode="decimal">
+        </div>
+        <div>
+          <label for="cost"><span class="ko">② 원가</span><span class="en">② Product cost</span><span class="hint ko">상품 원가·매입가</span><span class="hint en">unit cost or landed cost</span></label>
+          <input id="cost" type="number" min="0" step="100" value="9000" inputmode="decimal">
+        </div>
+        <div>
+          <label for="fee"><span class="ko">③ 플랫폼 수수료 (%)</span><span class="en">③ Platform fee (%)</span><span class="hint ko">예: 스마트스토어 3.63 · 쿠팡 10.9 · 크몽 21.67 · Gumroad 13</span><span class="hint en">e.g. Smart Store 3.63 · Coupang 10.9 · Kmong 21.67 · Gumroad 13</span></label>
+          <input id="fee" type="number" min="0" max="100" step="0.01" value="3.63" inputmode="decimal">
+        </div>
+        <div>
+          <label for="shipping"><span class="ko">④ 배송·포장비</span><span class="en">④ Shipping &amp; packing</span><span class="hint ko">건당 실제로 나가는 비용</span><span class="hint en">what it costs you per order</span></label>
+          <input id="shipping" type="number" min="0" step="100" value="3000" inputmode="decimal">
+        </div>
+        <div class="full">
+          <label for="ad"><span class="ko">⑤ 건당 광고비</span><span class="en">⑤ Ad cost per order</span><span class="hint ko">광고비 ÷ 광고로 들어온 주문 수</span><span class="hint en">ad spend ÷ orders from ads</span></label>
+          <input id="ad" type="number" min="0" step="100" value="5000" inputmode="decimal">
+        </div>
+        <div class="full">
+          <label for="cur"><span class="ko">표시 통화</span><span class="en">Currency</span><span class="hint ko">통화를 바꾸면 입력값을 1 USD = 1,350원으로 환산합니다</span><span class="hint en">switching currency converts inputs at 1 USD = 1,350 KRW</span></label>
+          <select id="cur">
+            <option value="KRW" selected>KRW — 원</option>
+            <option value="USD">USD — $</option>
+          </select>
+        </div>
+      </div>
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="resetBtn"><span class="ko">기본값으로</span><span class="en">Reset to defaults</span></button>
+      </div>
+      <p class="note"><span class="ko">※ ⑤ 건당 광고비는 ‘총 광고비 ÷ 광고를 보고 들어온 주문 수’입니다. 방문 1명당 광고비(CPC)를 넣으면 마진이 실제보다 좋게 나옵니다.</span><span class="en">Ad cost per order is total ad spend ÷ orders attributed to ads. Typing cost per click instead will make the margin look better than it is.</span></p>
+    </form>
+
+    <div class="card out" aria-live="polite">
+      <h2><span class="ko">단위 마진</span><span class="en">Unit margin</span></h2>
+      <p class="big" id="unitMargin">—</p>
+      <p class="note" style="margin-top:.2rem"><span class="ko">판매가 − 원가 − 수수료 − 배송·포장비 − 건당 광고비</span><span class="en">Price − cost − fee − shipping − ad cost per order</span></p>
+      <span class="verdict" id="verdict">—</span>
+      <div class="tiles">
+        <div class="tile"><b id="marginRate">—</b><span class="ko">마진율</span><span class="en">Margin rate</span></div>
+        <div class="tile"><b id="beRoas">—</b><span class="ko">손익분기 ROAS</span><span class="en">Break-even ROAS</span></div>
+        <div class="tile"><b id="curRoas">—</b><span class="ko">현재 ROAS (광고비 기준)</span><span class="en">Current ROAS (from ad cost)</span></div>
+        <div class="tile"><b id="maxAd">—</b><span class="ko">건당 허용 광고비</span><span class="en">Max ad cost per order</span></div>
+      </div>
+      <p class="note" id="advice"></p>
+      <p class="note"><span class="ko">※ 이 숫자는 입력한 다섯 개 값에 대한 산수이며, 반품·환불·부가세·인건비는 빼고 계산했습니다. 수익을 보장하지 않습니다.</span><span class="en">This is arithmetic on the five numbers you entered; returns, refunds, VAT and labour are not included. No profit is guaranteed.</span></p>
+    </div>
+  </div>
+
+  <section class="how" aria-labelledby="how-h">
+    <p class="kicker"><span class="ko">산출 근거</span><span class="en">How the number is built</span></p>
+    <h2 id="how-h"><span class="ko">숨은 계수 없이, 다섯 줄</span><span class="en">Five lines, no hidden coefficients</span></h2>
+    <ol>
+      <li><span class="ko"><b>수수료</b> = <code>판매가 × 수수료율</code></span><span class="en"><b>Platform fee</b> = <code>price × fee rate</code></span></li>
+      <li><span class="ko"><b>광고 전 마진</b> = <code>판매가 − 수수료 − 원가 − 배송·포장비</code></span><span class="en"><b>Margin before ads</b> = <code>price − fee − cost − shipping</code></span></li>
+      <li><span class="ko"><b>단위 마진</b> = <code>광고 전 마진 − 건당 광고비</code> · <b>마진율</b> = <code>단위 마진 ÷ 판매가 × 100</code></span><span class="en"><b>Unit margin</b> = <code>margin before ads − ad cost per order</code> · <b>margin rate</b> = <code>unit margin ÷ price × 100</code></span></li>
+      <li><span class="ko"><b>손익분기 ROAS</b> = <code>판매가 ÷ 광고 전 마진 × 100</code> — 이 선보다 낮으면 광고가 적자입니다. <b>건당 허용 광고비</b> = <code>광고 전 마진</code>.</span><span class="en"><b>Break-even ROAS</b> = <code>price ÷ margin before ads × 100</code> — below this line, ads lose money. <b>Max ad cost per order</b> = <code>margin before ads</code>.</span></li>
+      <li><span class="ko"><b>현재 ROAS</b> = <code>판매가 ÷ 건당 광고비 × 100</code>. 현재 ROAS가 손익분기 ROAS 이상이면 목표 달성(흑자), 미만이면 미달(적자)입니다.</span><span class="en"><b>Current ROAS</b> = <code>price ÷ ad cost per order × 100</code>. If it is at or above the break-even ROAS, the target is met (profit); below it, the order loses money.</span></li>
+    </ol>
+  </section>
+
+  <section class="checks" aria-labelledby="checks-h">
+    <p class="kicker"><span class="ko">광고 전 확인</span><span class="en">Before you spend</span></p>
+    <h2 id="checks-h"><span class="ko">ROAS보다 먼저 정할 여섯 가지</span><span class="en">Six things to settle before ROAS</span></h2>
+    <ol>
+      <li><span class="ko"><b>반품·환불 비율</b> — 반품이 5%만 있어도 손익분기 ROAS는 올라갑니다. 반품률 × 반품 처리비를 따로 넣어 보세요.</span><span class="en"><b>Return rate</b> — even 5% returns push the break-even ROAS up. Add return rate × return handling cost separately.</span></li>
+      <li><span class="ko"><b>실제 수수료율</b> — 카테고리·결제수단·물류 방식에 따라 다릅니다. 계약서나 정산서의 실제 비율을 넣으세요.</span><span class="en"><b>Your real fee rate</b> — it changes with category, payment method and fulfilment. Use the rate on your settlement statement.</span></li>
+      <li><span class="ko"><b>부가세</b> — 이 계산기는 부가세를 빼고 계산했습니다. 과세 사업자는 공급가 기준으로 다시 확인하세요.</span><span class="en"><b>VAT</b> — this calculator leaves VAT out. If you charge VAT, re-check on a net-of-VAT basis.</span></li>
+      <li><span class="ko"><b>목표 ROAS는 손익분기 위로</b> — 목표 ROAS가 손익분기 ROAS보다 낮으면 팔수록 손해입니다.</span><span class="en"><b>Set the target above break-even</b> — a target ROAS below the break-even line means losing money on every sale.</span></li>
+      <li><span class="ko"><b>번들·재구매</b> — 한 건 마진이 얇아도 묶음 판매나 재구매가 붙으면 달라집니다. 단품 기준으로 먼저 점검하세요.</span><span class="en"><b>Bundles and repeat orders</b> — a thin single-unit margin can work with bundles or repeat buyers. Check the single unit first.</span></li>
+      <li><span class="ko"><b>광고비의 기준</b> — ‘건당 광고비’는 광고로 들어온 주문만으로 나눕니다. 전체 주문으로 나누면 유기 주문이 광고 성과를 가려 줍니다.</span><span class="en"><b>Denominator of ad cost</b> — divide ad spend by orders from ads only. Dividing by all orders lets organic sales hide the ad result.</span></li>
+    </ol>
+  </section>
+
+  <div class="ctas">
+    <div class="cta">
+      <h3>ROAS &amp; Profit Simulator OS 2027</h3>
+      <p><span class="ko">채널 5곳 손익 비교, 반품까지 넣은 손익분기 ROAS·CPA·CPC, 번들 가격, 가격 탄력성 스캔, 목표 역산, CSV·HTML 리포트 — 오프라인 HTML 앱 하나(한/영/일).</span><span class="en">Channel P&amp;L across five channels, break-even ROAS/CPA/CPC with returns, bundle pricing, price elasticity scan, target reverse-calculator and CSV/HTML reports — one offline HTML app (KR/EN/JP).</span></p>
+      <span class="price">USD 12 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/roas-pricing-os-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=roas_calc" target="_blank" rel="noopener"><span class="ko">전체판 보기 ↗</span><span class="en">See the full app ↗</span></a>
+    </div>
+    <div class="cta">
+      <h3>All-in-One Business OS Bundle 2027</h3>
+      <p><span class="ko">이 계산기의 상위 계산(채널 손익·목표 역산)까지 포함해 오프라인 앱 7종을 런처 파일 하나로 묶었습니다. 인보이스·쇼츠·핸드오프·런치 오딧·구독 지표·클라이언트 포털·AI ROI.</span><span class="en">Seven offline apps in one launcher file, including the full channel P&amp;L and target planner. Invoices, shorts, handoff, launch audit, subscription metrics, client portal and AI ROI.</span></p>
+      <span class="price">USD 49 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=roas_calc" target="_blank" rel="noopener"><span class="ko">번들 보기 ↗</span><span class="en">See the bundle ↗</span></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Monoframe Studio · <a href="index.html">se5139.github.io/monoframe-studio</a></span>
+    <span>snsk5139@gmail.com</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var el = function(id){ return document.getElementById(id); };
+  var USD_KRW = 1350;
+  var DEFAULTS = {
+    ko: { price:29000, cost:9000, fee:3.63, shipping:3000, ad:5000, cur:'KRW' },
+    en: { price:29, cost:9, fee:3.63, shipping:3, ad:5, cur:'USD' }
+  };
+  var ids = ['price','cost','fee','shipping','ad','cur'];
+  var lastCur = el('cur').value;
+
+  function isEn(){ return document.documentElement.lang === 'en'; }
+  function num(id){ var v = parseFloat(el(id).value); return isFinite(v) ? v : 0; }
+  function clampRate(v){ return Math.min(100, Math.max(0, v)); }
+  function roundMoney(v, cur){
+    if (v === 0) return 0;
+    if (cur === 'KRW'){ return Math.round(v/10) * 10; }
+    return Math.round(v * 100) / 100;
+  }
+
+  function money(v){
+    var cur = el('cur').value;
+    var loc = (cur === 'KRW') ? 'ko-KR' : 'en-US';
+    var maxFd = (cur === 'KRW') ? 0 : 2;
+    try{
+      return new Intl.NumberFormat(loc, {style:'currency', currency:cur, maximumFractionDigits:maxFd}).format(v);
+    }catch(e){ return v.toFixed(0) + ' ' + cur; }
+  }
+  function pct(v){ return v.toFixed(1) + '%'; }
+
+  function calc(){
+    var price = Math.max(0, num('price'));
+    var cost = Math.max(0, num('cost'));
+    var feeRate = clampRate(num('fee'));
+    var shipping = Math.max(0, num('shipping'));
+    var ad = Math.max(0, num('ad'));
+    var en = isEn();
+
+    var feeAmt = price * feeRate / 100;
+    var beforeAds = price - feeAmt - cost - shipping;
+    var unitMargin = beforeAds - ad;
+    var marginRate = price > 0 ? (unitMargin / price * 100) : 0;
+    var beRoas = beforeAds > 0 ? (price / beforeAds * 100) : NaN;
+    var curRoas = ad > 0 ? (price / ad * 100) : NaN;
+
+    var v = el('verdict');
+    v.className = 'verdict';
+    var advice = '';
+
+    if (price <= 0){
+      el('unitMargin').textContent = '—';
+      el('marginRate').textContent = '—';
+      el('beRoas').textContent = '—';
+      el('curRoas').textContent = '—';
+      el('maxAd').textContent = '—';
+      v.textContent = '—';
+      advice = en ? 'Enter a selling price to start.' : '판매가를 넣으면 계산이 시작됩니다.';
+    } else if (beforeAds <= 0){
+      el('unitMargin').textContent = money(unitMargin);
+      el('marginRate').textContent = pct(marginRate);
+      el('beRoas').textContent = '—';
+      el('curRoas').textContent = isFinite(curRoas) ? pct(curRoas) : '—';
+      el('maxAd').textContent = money(0);
+      v.classList.add('bad');
+      v.textContent = en ? 'Losing before ads — price is below cost + fees + shipping' : '구조적 적자 — 광고 전부터 마이너스';
+      advice = en
+        ? 'Price minus fee, cost and shipping is already negative. Raise the price or cut the cost before spending on ads.'
+        : '판매가에서 수수료·원가·배송비를 빼면 이미 마이너스입니다. 광고를 켜기 전에 가격을 올리거나 원가를 낮추세요.';
+    } else if (ad <= 0){
+      el('unitMargin').textContent = money(unitMargin);
+      el('marginRate').textContent = pct(marginRate);
+      el('beRoas').textContent = pct(beRoas);
+      el('curRoas').textContent = '—';
+      el('maxAd').textContent = money(beforeAds);
+      v.textContent = en ? 'No ad cost — profitable before ads' : '광고비 없음 — 광고 전 마진 흑자';
+      advice = en
+        ? 'Enter an ad cost per order to compare the current ROAS with the break-even line.'
+        : '건당 광고비를 넣으면 현재 ROAS와 손익분기 ROAS를 비교해 드립니다.';
+    } else if (curRoas >= beRoas){
+      el('unitMargin').textContent = money(unitMargin);
+      el('marginRate').textContent = pct(marginRate);
+      el('beRoas').textContent = pct(beRoas);
+      el('curRoas').textContent = pct(curRoas);
+      el('maxAd').textContent = money(beforeAds);
+      v.textContent = en ? 'Target ROAS met — profitable' : '목표 ROAS 달성 — 흑자';
+      advice = en
+        ? 'Current ROAS is ' + (curRoas - beRoas).toFixed(1) + ' percentage points above break-even. You can spend up to ' + money(beforeAds) + ' per order before this product loses money on ads.'
+        : '현재 ROAS가 손익분기 ROAS보다 ' + (curRoas - beRoas).toFixed(1) + '%p 높습니다. 건당 광고비가 ' + money(beforeAds) + '을 넘으면 적자로 전환됩니다.';
+    } else {
+      el('unitMargin').textContent = money(unitMargin);
+      el('marginRate').textContent = pct(marginRate);
+      el('beRoas').textContent = pct(beRoas);
+      el('curRoas').textContent = pct(curRoas);
+      el('maxAd').textContent = money(beforeAds);
+      v.classList.add('bad');
+      v.textContent = en ? 'Below target ROAS — losing money' : '목표 ROAS 미달 — 적자';
+      advice = en
+        ? 'Ad cost per order is ' + money(ad - beforeAds) + ' above the limit. Cut it to ' + money(beforeAds) + ' or less, or raise the price.'
+        : '건당 광고비가 허용선보다 ' + money(ad - beforeAds) + ' 더 많습니다. ' + money(beforeAds) + ' 이하로 낮추거나 판매가를 올려야 손익분기에 닿습니다.';
+    }
+    el('advice').textContent = advice;
+  }
+
+  ids.forEach(function(id){
+    el(id).addEventListener('input', calc);
+    el(id).addEventListener('change', calc);
+  });
+
+  el('cur').addEventListener('change', function(){
+    var cur = el('cur').value;
+    if (cur !== lastCur){
+      var f = (lastCur === 'KRW' && cur === 'USD') ? (1 / USD_KRW)
+            : (lastCur === 'USD' && cur === 'KRW') ? USD_KRW : 1;
+      lastCur = cur;
+      ['price','cost','shipping','ad'].forEach(function(id){
+        var v = parseFloat(el(id).value);
+        if (!isFinite(v)) v = 0;
+        el(id).value = roundMoney(v * f, cur);
+      });
+    }
+    calc();
+  });
+
+  el('resetBtn').addEventListener('click', function(){
+    var d = DEFAULTS[isEn() ? 'en' : 'ko'];
+    el('price').value = d.price;
+    el('cost').value = d.cost;
+    el('fee').value = d.fee;
+    el('shipping').value = d.shipping;
+    el('ad').value = d.ad;
+    el('cur').value = d.cur;
+    lastCur = d.cur;
+    calc();
+  });
+
+  document.querySelectorAll('.langs button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var l = b.getAttribute('data-lang');
+      document.documentElement.lang = l;
+      document.querySelectorAll('.langs button').forEach(function(x){
+        x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+      });
+      var targetCur = (l === 'en') ? 'USD' : 'KRW';
+      if (targetCur !== lastCur){
+        var f = (lastCur === 'KRW' && targetCur === 'USD') ? (1 / USD_KRW) : USD_KRW;
+        lastCur = targetCur;
+        el('cur').value = targetCur;
+        ['price','cost','shipping','ad'].forEach(function(id){
+          var v = parseFloat(el(id).value);
+          if (!isFinite(v)) v = 0;
+          el(id).value = roundMoney(v * f, targetCur);
+        });
+      } else {
+        el('cur').value = targetCur;
+      }
+      calc();
+    });
+  });
+
+  calc();
+})();
+</script>
+</body>
+</html>

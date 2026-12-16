@@ -107,6 +107,9 @@ titles are still available by email. Ask before citing them as purchasable.
 - Creator sponsorship rate calculator: platform, followers, average views, engagement and niche
   in; dedicated-video rate, PPL range and Starter/Growth/Pro package references out —
   https://se5139.github.io/monoframe-studio/demo-rate.html
+- Margin, ROAS and break-even calculator: price, cost, platform fee, shipping and ad cost per
+  order in; unit margin, margin rate, break-even ROAS and target-ROAS verdict out —
+  https://se5139.github.io/monoframe-studio/demo-roas.html
 
 ## Optional
 
