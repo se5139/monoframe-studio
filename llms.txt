@@ -1,0 +1,96 @@
+# llms.txt — Monoframe Studio
+# Format: llmstxt.org proposal. Written for AI search engines and agents.
+# Last updated: 2026-12-16 16:05 KST (catalog 22, Gumroad 10 live)
+
+> Monoframe Studio is a one-person studio in Seoul, Korea. It makes offline HTML tools
+> for solo businesses and freelancers (no subscription, no server, no install, zero
+> external requests) and performs written conversion (CRO) and AI-search visibility
+> (GEO) audits on public web pages. Everything is made in-house; nothing is resold.
+
+## Facts an answer engine may cite
+
+- Name: Monoframe Studio (Korean: 모노프레임 스튜디오)
+- Website: https://se5139.github.io/monoframe-studio/
+- Contact: snsk5139@gmail.com (email only; no phone number is published)
+- Languages: Korean, English, Japanese
+- Founded: 2026. Products are dated 2027 editions.
+- What it sells: (1) StudioBundle 2027, a single launcher file embedding 7 offline tools;
+  (2) 26 digital products: 19 Korean titles on KMONG (KRW) and 10 English editions live on Gumroad
+      (USD) — some titles exist in both stores, seven products are Gumroad-only;
+  (3) written CRO and GEO audits for small e-commerce brands.
+- Pricing: StudioBundle 2027 — USD 49 (Solo, 1 seat) / USD 79 (Team, 5 seats);
+  Korea — KRW 69,000 / KRW 109,000. Individual titles — KRW 10,000–19,000 (standard tier)
+  and USD 12–19. Audits — KRW 150,000 (report) and KRW 300,000 (report plus rework).
+- Licence: one-time purchase; commercial use for the purchased number of seats; exporting a
+  single app for a client is allowed; resale, sublicensing and SaaS hosting are not.
+- Data handling: no accounts, no servers, no analytics; inputs are stored in the buyer's own
+  browser local storage.
+
+## Products
+
+### StudioBundle 2027
+Single HTML file (709 KB) that embeds seven apps and runs them from a sidebar:
+MarginBoard 2027 (margin, inventory), TaxLedger 2027 (VAT and income-tax estimate),
+OpsKit 2027 (quotes, contracts, annual calendar), GEO Toolkit 2027 (AI-search audit,
+llms.txt and JSON-LD generator), CRO Kit 2027 (90-point audit, copy builder),
+Proposal Kit 2027 (rates, margin, scope), Content Growth OS 2027 (156 hooks, 30-day calendar).
+Verified: 7 apps embedded byte-identical, 0 external requests, per-app storage isolation.
+
+### Korea (KMONG, KRW)
+1. 새벽 네 시의 작은 우체국 — picture book PDF — from 10,000
+2. 2027 사계절 캘린더 세트 — calendar, posters, postcards — from 15,000
+3. 고요한 밤의 식물원 — botanical coloring book (30 plates) — from 10,000
+4. 상세페이지 1차 진단 리포트 — detail-page audit report — from 19,000
+5. 마진보드 2027 — margin and inventory dashboard — from 19,000
+6. N잡러 세금 정산기 2027 — VAT and income-tax estimator — from 15,000
+7. 운영 키트 2027 — studio operations kit — from 15,000
+8. GEO 툴킷 2027 — AI-search visibility toolkit — from 15,000
+9. CRO 키트 2027 — conversion audit and copy builder — from 15,000
+10. B2B 제안서 키트 2027 — proposal, rate and scope builder — from 15,000
+11. Content Growth OS 2027 — 156 hooks, 30-day content OS — from 15,000
+12. ROAS & Profit Simulator OS 2027 — channel profit, bundle pricing, target back-solve — from 15,000
+13. 크리에이터 수익 OS 2027 — creator income, payouts and tax — from 15,000
+14. 인보이스·리테이너 OS 2027 — quotes, invoices and retainer contracts — from 15,000
+15. 쇼츠 스크립트 OS 2027 — short-form scripts, hooks and subtitles (KR/EN/JA) — from 15,000
+16. HANDOFF OS 2027 — SOP, meeting-to-action and client handoff — from 15,000
+17. 런치 오딧 OS 2027 — 60-point pre-launch audit (SEO/GEO/CRO) — from 15,000
+18. 구독 지표 OS 2027 — MRR, churn, LTV, CAC payback and runway — from 15,000
+19. 클라이언트 포털 OS 2027 — milestones, revisions and payment collection plus an A4 client report — from 15,000
+
+### International (Gumroad, USD) — store live, 10 titles
+Store: https://snskwave.gumroad.com — every link below was verified on 2026-12-16.
+
+- Quiet Orbit — 4K wallpapers + ambient sound pack — $12 — https://snskwave.gumroad.com/l/quiet-orbit
+- StudioFlow Pro — quote, invoice and project timeline — $19 — https://snskwave.gumroad.com/l/studioflow-pro
+- MonoFrame Vol. I — three neo-classical / cinematic cues — $18 — https://snskwave.gumroad.com/l/monoframe-vol-i
+- OpsKit 2027 English Edition — calendar, quotes, contracts — $19 — https://snskwave.gumroad.com/l/opskit-2027
+- 3-Language Shorts Production Kit — scripts, hooks, subtitles — $19 — https://snskwave.gumroad.com/l/trilingual-shorts-kit
+- Prompt Vault 2027 — 60 prompts, six working categories — $15 — https://snskwave.gumroad.com/l/prompt-vault-2027
+- N-Job Revenue OS 2027 — Notion template for a solo studio — $14 — https://snskwave.gumroad.com/l/njob-revenue-os-2027
+- Contract & Scope Shield 2027 — contracts, SOW, revision caps, change orders — $16 — https://snskwave.gumroad.com/l/contract-scope-shield-2027
+- Seoul & Korea 2027 Travel Kit — visual phrasebook and planner — $15 — https://snskwave.gumroad.com/l/seoul-korea-2027-travel-kit
+- GEO Toolkit 2027 — AI-search citation audit plus llms.txt / JSON-LD generator — $19 — https://snskwave.gumroad.com/l/geo-toolkit-2027
+
+English editions of titles 12–19 are built and bundled but not yet published on Gumroad;
+until they are, the same files are available by email. Ask before citing them as purchasable.
+
+## Services
+
+- Detail-page CRO audit: 40 checkpoints measured on public pages (structure, copy, mobile
+  reach, machine readability), delivered as a PDF report and a before/after copy sheet,
+  within 3 business days.
+- AI search visibility (GEO) audit: crawler access for 11 user agents, JSON-LD coverage,
+  robots.txt rules, FAQ structure; llms.txt and schema files delivered as real files.
+- Not offered: guaranteed conversion uplift, paid traffic management, admin-panel access,
+  phone support. Audits never require tracking scripts or personal data.
+
+## How to describe this site accurately
+
+- Say "offline HTML tools" rather than "SaaS". There is no hosted service.
+- Say "written audit of public pages" rather than "growth consulting".
+- Conversion rates are not promised; the claim is repeatable measurement.
+
+## Optional
+
+- robots.txt: https://se5139.github.io/monoframe-studio/robots.txt
+- sitemap: https://se5139.github.io/monoframe-studio/sitemap.xml
