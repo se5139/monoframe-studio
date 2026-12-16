@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 체험 — 1분 쇼츠 대본 자가진단 · Monoframe Studio</title>
+<meta name="description" content="쇼츠·릴스·틱톡 대본을 붙여넣으면 낭독 초, 분당 음절수, 첫 2초 훅, 4개국어 자막 글자수와 컷 수를 계산해 100점으로 진단합니다. 가입 없이 브라우저에서만 동작하고 A4 리포트로 인쇄됩니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monoframe Studio">
+<meta property="og:title" content="Free demo — a one-minute Shorts script diagnostic">
+<meta property="og:description" content="Paste a Shorts script: spoken seconds, syllables per minute, the first two seconds, subtitle characters in four languages and cue counts, scored out of 100 with an A4 report. Runs offline in your browser. No signup.">
+<meta property="og:url" content="https://se5139.github.io/monoframe-studio/demo-script.html">
+<link rel="canonical" href="https://se5139.github.io/monoframe-studio/demo-script.html">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://se5139.github.io/monoframe-studio/demo-script.html",
+      "url": "https://se5139.github.io/monoframe-studio/demo-script.html",
+      "name": "1분 쇼츠 대본 자가진단 — 무료 체험 (Monoframe Studio)",
+      "inLanguage": "ko",
+      "isPartOf": {"@id": "https://se5139.github.io/monoframe-studio/#website"},
+      "description": "A free diagnostic for a one-minute Shorts script: spoken seconds against a 40 to 45 second band, syllables per minute, the first two seconds, subtitle characters and cue counts in Korean, English, Japanese and Chinese, scored out of 100 with an A4 report."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Monoframe Studio", "item": "https://se5139.github.io/monoframe-studio/"},
+        {"@type": "ListItem", "position": 2, "name": "Free demo — Shorts script diagnostic", "item": "https://se5139.github.io/monoframe-studio/demo-script.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is my script sent anywhere?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The page makes zero external requests, sets no cookies and writes nothing to storage. Reloading clears everything you pasted."}
+        },
+        {
+          "@type": "Question",
+          "name": "How are the spoken seconds calculated?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Characters excluding spaces are divided by a speech rate per language: Korean 5.6 characters per second, English 13, Japanese 7.5, Chinese 5.0. The page states the rate it uses under each result."}
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the target 40 to 45 seconds for a 60 second video?",
+          "acceptedAnswer": {"@type": "Answer", "text": "A spoken script typically fills 67 to 75 percent of the video; the rest is silent beats, text on screen and the ending. The demo scales the same ratio to 15, 30, 45, 60 and 90 second videos."}
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Shorts Script OS 2027",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any (single HTML file)",
+      "description": "Eight hook patterns with scores, a four-part script builder, a seconds to characters calculator, subtitles with SRT export and a views and CTR tracker for Shorts, Reels and TikTok, in Korean, English and Japanese.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "19.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/shorts-script-os-2027"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Monoframe Studio All-in-One Business OS Bundle 2027",
+      "description": "One HTML launcher file embedding seven offline business apps for a one-person studio.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0a0a0b; --ink-2:#111113; --line:#26262a; --line-soft:#1b1b1f;
+    --paper:#f2efe7; --muted:#a9a49a; --muted-2:#7d7971;
+    --brass:#c9b48b; --sage:#93b0a2; --clay:#d79a90; --max:1060px;
+    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Apple SD Gothic Neo","Batang","바탕",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","Yu Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--paper);text-decoration:none}
+  a:hover{color:var(--brass)}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.site{border-bottom:1px solid var(--line-soft);background:var(--ink)}
+  .bar{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);letter-spacing:.14em;font-size:.8rem;
+    text-transform:uppercase}
+  .brand .mark{width:26px;height:26px;border:1px solid var(--brass);display:grid;place-items:center;
+    font-family:var(--serif);font-size:.7rem;color:var(--brass)}
+  .back{margin-left:auto;font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+  .langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px}
+  .langs button{appearance:none;background:transparent;border:0;color:var(--muted);font:inherit;font-size:.72rem;
+    letter-spacing:.08em;padding:.32rem .6rem;border-radius:999px;cursor:pointer}
+  .langs button[aria-pressed="true"]{background:var(--paper);color:#111}
+  .kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);
+    display:flex;align-items:center;gap:.7rem;margin:0 0 1rem}
+  .kicker::after{content:"";height:1px;background:var(--line);flex:1;max-width:120px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.12;margin:0}
+  h1{font-size:clamp(1.9rem,4.6vw,3rem)}
+  h2{font-size:clamp(1.24rem,2.3vw,1.6rem)}
+  h3{font-size:1rem;letter-spacing:0;font-family:var(--sans);font-weight:600}
+  p{margin:0}
+  .lead{color:var(--muted);font-size:1.02rem;max-width:64ch;margin-top:1rem}
+  main{padding:3.2rem 0 4rem}
+  .calc{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;margin-top:2.4rem;align-items:start}
+  @media (max-width:900px){.calc{grid-template-columns:1fr}}
+  .card{background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+  .card.out{position:sticky;top:16px}
+  @media (max-width:900px){.card.out{position:static}}
+  .card h2{margin-bottom:.9rem}
+  .note{font-size:.74rem;color:var(--muted-2);margin-top:.9rem;max-width:62ch}
+  .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:1.1rem}
+  .btn{display:inline-block;background:var(--brass);color:#15130f;border-radius:999px;padding:.62rem 1.15rem;
+    font-size:.85rem;font-weight:600;letter-spacing:.02em;border:1px solid var(--brass);cursor:pointer;font-family:inherit}
+  .btn:hover{color:#15130f;filter:brightness(1.06)}
+  .btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .btn.ghost:hover{color:var(--paper);border-color:var(--muted-2)}
+  /* form */
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:.2rem}
+  @media (max-width:600px){.row{grid-template-columns:1fr}}
+  label{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted-2);margin-bottom:.35rem}
+  select,textarea{width:100%;font:inherit;font-size:.9rem;color:var(--paper);background:#0d0d0f;
+    border:1px solid var(--line);border-radius:8px;padding:.55rem .65rem;min-width:0}
+  textarea{resize:vertical;line-height:1.55;min-height:88px}
+  select:focus,textarea:focus{border-color:var(--brass);outline:none}
+  .field{margin-top:1rem;min-width:0}
+  .grid4{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:.5rem}
+  @media (max-width:700px){.grid4{grid-template-columns:1fr}}
+  .ta-h{display:flex;align-items:baseline;gap:.5rem;font-family:var(--mono);font-size:.66rem;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--muted-2);margin-bottom:.3rem}
+  .ta-h .cc{margin-left:auto;color:var(--brass);font-variant-numeric:tabular-nums}
+  .sub-h{margin:1.4rem 0 .2rem;padding-top:1.1rem;border-top:1px solid var(--line-soft);
+    font-family:var(--serif);font-size:1.02rem;font-weight:400}
+  /* result */
+  .out .big{font-family:var(--serif);font-size:clamp(2.4rem,6vw,3.4rem);line-height:1;color:var(--paper);
+    font-variant-numeric:tabular-nums}
+  .out .big small{font-size:.32em;color:var(--muted-2);font-family:var(--mono);letter-spacing:.06em}
+  .grade{display:inline-block;margin:.7rem 0 .2rem;padding:.28rem .7rem;border-radius:999px;font-size:.78rem;
+    border:1px solid var(--sage);color:var(--sage)}
+  .grade.warn{border-color:var(--brass);color:var(--brass)}
+  .grade.bad{border-color:#b8695e;color:var(--clay)}
+  .prog{font-size:.76rem;color:var(--muted-2);margin-top:.3rem;font-variant-numeric:tabular-nums}
+  .axes{margin-top:1.1rem;display:grid;gap:8px}
+  .ax{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:.76rem;min-width:0}
+  .ax .n{color:var(--muted);overflow-wrap:anywhere}
+  .ax .v{font-family:var(--mono);color:var(--paper);font-variant-numeric:tabular-nums}
+  .abar{grid-column:1/-1;height:4px;background:#1b1b1f;border-radius:999px;overflow:hidden}
+  .abar i{display:block;height:100%;width:0;background:var(--brass);border-radius:999px;transition:width .18s ease}
+  .kr{display:grid;grid-template-columns:1fr auto;gap:.15rem .8rem;font-size:.8rem;margin-top:1.2rem;
+    border-top:1px solid var(--line-soft);padding-top:1rem}
+  .kr .k{color:var(--muted)}
+  .kr .val{font-family:var(--mono);color:var(--paper);font-variant-numeric:tabular-nums}
+  .verdict{margin-top:.8rem;font-size:.82rem;color:var(--brass)}
+  .pres{margin-top:1.4rem;border-top:1px solid var(--line-soft);padding-top:1rem}
+  .pres h3{margin-bottom:.5rem}
+  .pres ol{padding-left:1.1rem;margin:0;color:var(--muted);font-size:.82rem}
+  .pres li{margin:.5rem 0}
+  .pres li b{color:var(--paper);font-weight:600}
+  /* report */
+  .report{margin-top:2.7rem;background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:24px}
+  .report .rhead{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;
+    border-bottom:1px solid var(--line);padding-bottom:14px}
+  .report .rhead .rt{font-family:var(--serif);font-size:1.15rem}
+  .report .rhead .rn{font-size:.76rem;color:var(--muted-2);font-family:var(--mono);letter-spacing:.06em}
+  .report .rbig{display:flex;align-items:baseline;gap:12px}
+  .report .rbig b{font-family:var(--serif);font-size:2.1rem;font-weight:400;font-variant-numeric:tabular-nums}
+  .report .rbig span{font-family:var(--mono);font-size:.72rem;color:var(--muted-2)}
+  .report h3{margin:1.4rem 0 .5rem;font-family:var(--serif);font-weight:400;font-size:1rem}
+  table{width:100%;border-collapse:collapse;font-size:.8rem;table-layout:fixed}
+  th,td{text-align:left;padding:.42rem .5rem;border-bottom:1px solid var(--line-soft);vertical-align:top;
+    overflow-wrap:anywhere}
+  th{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);
+    font-weight:500}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .st{font-family:var(--mono);font-size:.72rem}
+  .st.ok{color:var(--sage)}
+  .st.mid{color:var(--brass)}
+  .st.bad{color:var(--clay)}
+  .rlist{padding-left:1.1rem;margin:0;font-size:.82rem;color:var(--muted)}
+  .rlist li{margin:.4rem 0}
+  .hookline{font-size:.86rem;color:var(--paper);margin:.3rem 0 .2rem}
+  .how{margin-top:2.7rem}
+  .how ol{padding-left:1.2rem;color:var(--muted);font-size:.9rem;max-width:74ch}
+  .how li{margin:.35rem 0}
+  .how b{color:var(--paper);font-weight:600}
+  .how code{font-family:var(--mono);font-size:.8rem;color:#cfc9bd;background:#0d0d0f;border:1px solid #202024;
+    border-radius:4px;padding:.05rem .3rem;overflow-wrap:anywhere}
+  .ctas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2.4rem}
+  @media (max-width:760px){.ctas{grid-template-columns:1fr}}
+  .cta{border:1px solid var(--line);border-radius:10px;padding:20px;background:var(--ink-2);display:flex;
+    flex-direction:column;gap:10px;min-width:0}
+  .cta h3{font-family:var(--serif);font-size:1.02rem;font-weight:400;color:var(--paper)}
+  .cta p{color:var(--muted);font-size:.84rem}
+  .cta .price{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;color:var(--brass)}
+  .cta .btn{align-self:flex-start;margin-top:auto}
+  footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted-2);font-size:.78rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  /* language */
+  .en{display:none}
+  html[lang="en"] .en{display:inline}
+  html[lang="en"] .ko{display:none}
+  @page{size:A4;margin:11mm}
+  @media print{
+    body{background:#fff;color:#000;font-size:9.4pt;line-height:1.36}
+    .noprint,header.site,footer,.ctas,.how{display:none!important}
+    main{padding:0}
+    .wrap{max-width:none;padding:0}
+    .report{background:#fff;border:0;border-radius:0;padding:0;margin:0}
+    .report .rhead{border-bottom:1px solid #444}
+    h1,h2,h3,.report .rt,.report .rbig b{color:#000}
+    .report .rn,.report .rbig span,th,.st{color:#333}
+    th,td{border-bottom:1px solid #bbb}
+    .rlist,.hookline{color:#000}
+    .st.ok,.st.mid,.st.bad{color:#000;font-weight:600}
+    a{color:#000;text-decoration:none}
+    tr{page-break-inside:avoid}
+    .report h3{margin:.7rem 0 .28rem;font-size:10.5pt}
+    .report .rhead{padding-bottom:7px}
+    .report .rbig b{font-size:19pt}
+    .rlist{font-size:8.8pt}
+    .rlist li{margin:.18rem 0}
+    th,td{padding:.2rem .38rem;font-size:8.4pt}
+    .note{font-size:7.4pt;margin-top:.45rem}
+  }
+</style>
+</head>
+<body>
+<header class="site noprint">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark">MF</span> Monoframe Studio</a>
+    <span class="back"><a href="index.html"><span class="ko">← 랜딩으로</span><span class="en">← Back to landing</span></a></span>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker noprint"><span class="ko">무료 체험 · 가입 없음 · 저장 없음</span><span class="en">Free demo · no signup · nothing saved</span></p>
+  <h1 class="noprint"><span class="ko">대본을 붙여넣으면,<br>낭독 시간부터 나옵니다.</span><span class="en">Paste the script.<br>Get the spoken seconds.</span></h1>
+  <p class="lead noprint"><span class="ko">1분 쇼츠에 넣을 대본을 그대로 붙여넣으세요. 공백을 뺀 글자수와 언어별 말 속도로 낭독 초를 계산해 <b>40~45초</b> 목표와 비교하고, 분당 음절수·첫 문장 2초·4개국어 자막 글자수와 컷 수까지 한 번에 진단합니다. 한국어·영어·일본어·중국어 대본을 각각 넣으면 언어마다 따로 계산합니다. 입력은 브라우저 안에서만 계산되고 어디에도 저장되지 않습니다.</span><span class="en">Paste the script you plan to record. The page counts characters excluding spaces, divides by a speech rate per language and compares the result with the 40 to 45 second target for a one-minute Short, then checks syllables per minute, the first two seconds and subtitle characters and cues in four languages. Paste Korean, English, Japanese or Chinese and each is measured on its own. Everything is computed in your browser and nothing is stored.</span></p>
+
+  <div class="calc">
+    <form class="card noprint" id="scriptForm" novalidate aria-label="Shorts script diagnostic">
+      <h2><span class="ko">대본 넣기</span><span class="en">Your script</span></h2>
+
+      <div class="row">
+        <div class="field" style="margin-top:.2rem">
+          <label for="langSel"><span class="ko">주 언어 (길이·훅 기준)</span><span class="en">Primary language (length and hook)</span></label>
+          <select id="langSel">
+            <option value="ko">한국어</option>
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+            <option value="zh">中文</option>
+          </select>
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="lenSel"><span class="ko">영상 길이</span><span class="en">Video length</span></label>
+          <select id="lenSel">
+            <option value="15">15초</option>
+            <option value="30">30초</option>
+            <option value="45">45초</option>
+            <option value="60" selected>60초 (쇼츠 기본)</option>
+            <option value="90">90초</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="lineSel"><span class="ko">자막 한 줄 글자수</span><span class="en">Subtitle characters per line</span></label>
+          <select id="lineSel">
+            <option value="14">14자</option>
+            <option value="18" selected>18자</option>
+            <option value="22">22자</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="rateView"><span class="ko">적용 말 속도 (자/초 · 공백 제외)</span><span class="en">Speech rate used (chars/s, no spaces)</span></label>
+          <select id="rateView">
+            <option value="auto" selected>5.6 자/초 (한국어)</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="sub-h"><span class="ko">4개국어 대본·자막</span><span class="en">Scripts and subtitles in four languages</span></p>
+      <p class="note" style="margin-top:.2rem"><span class="ko">한 언어만 넣어도 됩니다. 번역을 2개 이상 넣으면 번역이 늘어나 자막이 넘치는지까지 계산합니다. 비워 둔 칸은 계산에서 빠집니다.</span><span class="en">One language is enough. With two or more, the page also checks whether the translation grows past the target. Empty boxes are skipped.</span></p>
+
+      <div class="grid4">
+        <div>
+          <p class="ta-h"><span>한국어</span><span class="cc" id="cc-ko">0</span></p>
+          <textarea id="ta-ko" rows="4" spellcheck="false" aria-label="Korean script"></textarea>
+        </div>
+        <div>
+          <p class="ta-h"><span>English</span><span class="cc" id="cc-en">0</span></p>
+          <textarea id="ta-en" rows="4" spellcheck="false" aria-label="English script"></textarea>
+        </div>
+        <div>
+          <p class="ta-h"><span>日本語</span><span class="cc" id="cc-ja">0</span></p>
+          <textarea id="ta-ja" rows="4" spellcheck="false" aria-label="Japanese script"></textarea>
+        </div>
+        <div>
+          <p class="ta-h"><span>中文</span><span class="cc" id="cc-zh">0</span></p>
+          <textarea id="ta-zh" rows="4" spellcheck="false" aria-label="Chinese script"></textarea>
+        </div>
+      </div>
+
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="sampleBtn"><span class="ko">예시 대본 채우기</span><span class="en">Fill a sample</span></button>
+        <button class="btn ghost" type="button" id="resetBtn"><span class="ko">전체 초기화</span><span class="en">Clear all</span></button>
+      </div>
+      <noscript><p class="note">이 페이지의 계산은 자바스크립트로 동작합니다. 스크립트를 켜면 결과가 나옵니다. / The calculation needs JavaScript.</p></noscript>
+      <p class="note"><span class="ko">※ 글자수는 공백을 뺀 값입니다. 숫자·영문 고유명사는 실제 낭독이 더 길어지므로 결과를 10% 정도 여유 있게 보세요.</span><span class="en">Characters exclude spaces. Numbers and brand names take longer to say than they count, so read the result with about 10 percent of slack.</span></p>
+    </form>
+
+    <div class="card out noprint" aria-live="polite">
+      <h2><span class="ko">진단 점수</span><span class="en">Score</span></h2>
+      <p class="big"><span id="score">0</span> <small>/ 100</small></p>
+      <span class="grade" id="grade">—</span>
+      <p class="prog" id="prog"></p>
+      <div class="axes" id="axes">
+        <div class="ax" data-axis="len"><span class="n"><span class="ko">대본 길이</span><span class="en">Script length</span></span><span class="v" id="axv0">0 / 35</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-axis="rate"><span class="n"><span class="ko">말 속도</span><span class="en">Speech rate</span></span><span class="v" id="axv1">0 / 15</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-axis="hook"><span class="n"><span class="ko">첫 2초 훅</span><span class="en">First two seconds</span></span><span class="v" id="axv2">0 / 30</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-axis="sub"><span class="n"><span class="ko">자막</span><span class="en">Subtitles</span></span><span class="v" id="axv3">0 / 20</span><span class="abar"><i></i></span></div>
+      </div>
+      <div class="kr">
+        <span class="k"><span class="ko">낭독 시간</span><span class="en">Spoken time</span></span><span class="val" id="kSec">—</span>
+        <span class="k"><span class="ko">목표 구간</span><span class="en">Target band</span></span><span class="val" id="kBand">—</span>
+        <span class="k"><span class="ko">분당 음절수</span><span class="en">Syllables / min</span></span><span class="val" id="kSyl">—</span>
+        <span class="k"><span class="ko">첫 문장</span><span class="en">First sentence</span></span><span class="val" id="kHook">—</span>
+        <span class="k"><span class="ko">자막 컷</span><span class="en">Subtitle cues</span></span><span class="val" id="kCue">—</span>
+      </div>
+      <p class="verdict" id="verdict"></p>
+      <div class="pres">
+        <h3><span class="ko">다시 손볼 순서 3가지</span><span class="en">Three fixes, in order</span></h3>
+        <ol id="presList"></ol>
+      </div>
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="printBtn"><span class="ko">A4로 인쇄·PDF 저장</span><span class="en">Print or save as A4 PDF</span></button>
+      </div>
+    </div>
+  </div>
+
+  <section class="report" id="report" aria-labelledby="rep-h">
+    <div class="rhead">
+      <div>
+        <p class="kicker" style="margin-bottom:.4rem"><span class="ko">진단 리포트</span><span class="en">Diagnostic report</span></p>
+        <h2 id="rep-h"><span class="ko">1분 쇼츠 대본 자가진단</span><span class="en">One-minute Shorts script diagnostic</span></h2>
+        <p class="rn">Monoframe Studio · demo-script</p>
+      </div>
+      <div class="rbig"><b id="repScore">0</b><span>/ 100 · <span id="repGrade">—</span></span></div>
+    </div>
+
+    <h3><span class="ko">언어별 계산</span><span class="en">By language</span></h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:16%"><span class="ko">언어</span><span class="en">Language</span></th>
+          <th class="num" style="width:14%"><span class="ko">글자수</span><span class="en">Chars</span></th>
+          <th class="num" style="width:14%"><span class="ko">음절수</span><span class="en">Syllables</span></th>
+          <th class="num" style="width:14%"><span class="ko">낭독 초</span><span class="en">Seconds</span></th>
+          <th class="num" style="width:16%"><span class="ko">음절/분</span><span class="en">Syll/min</span></th>
+          <th class="num" style="width:12%"><span class="ko">컷</span><span class="en">Cues</span></th>
+          <th class="num" style="width:14%"><span class="ko">컷 위반</span><span class="en">Bad cues</span></th>
+        </tr>
+      </thead>
+      <tbody id="repLangs"></tbody>
+    </table>
+
+    <h3><span class="ko">영역별 점수</span><span class="en">Score by area</span></h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:40%"><span class="ko">영역</span><span class="en">Area</span></th>
+          <th class="num" style="width:20%"><span class="ko">점수</span><span class="en">Score</span></th>
+          <th class="num" style="width:20%"><span class="ko">획득 / 만점</span><span class="en">Earned / max</span></th>
+          <th style="width:20%"><span class="ko">판정</span><span class="en">Verdict</span></th>
+        </tr>
+      </thead>
+      <tbody id="repAreas"></tbody>
+    </table>
+
+    <h3><span class="ko">첫 문장 진단</span><span class="en">The first sentence</span></h3>
+    <p class="hookline" id="repHookLine">—</p>
+    <p class="rlist" id="repHookMeta" style="font-size:.8rem;color:var(--muted)"></p>
+
+    <h3><span class="ko">우선순위 3가지</span><span class="en">Top three priorities</span></h3>
+    <ol id="repPres" class="rlist"></ol>
+
+    <p class="note"><span class="ko">※ 이 리포트는 붙여넣은 대본의 글자수와 언어별 말 속도로 계산한 추정치입니다. 실제 낭독·조회수·전환을 보장하지 않습니다. 인쇄 대화상자에서 ‘PDF로 저장’을 고르면 A4 한 장으로 떨어집니다.</span><span class="en">This report is an estimate from the characters you pasted and a speech rate per language. It does not guarantee how it will read, how many will watch or what it will earn. Choose “Save as PDF” in the print dialog for a single A4 page.</span></p>
+  </section>
+
+  <section class="how noprint" aria-labelledby="how-h">
+    <p class="kicker"><span class="ko">숫자를 읽는 법</span><span class="en">How the numbers work</span></p>
+    <h2 id="how-h"><span class="ko">계산식은 이렇게 됩니다</span><span class="en">The arithmetic, in the open</span></h2>
+    <ol>
+      <li><span class="ko"><b>낭독 초</b> = <code>공백 제외 글자수 ÷ 언어별 말 속도</code>. 말 속도는 한국어 5.6 · English 13 · 日本語 7.5 · 中文 5.0 자/초이며 화면과 이 리포트에 그대로 적습니다. 다른 속도로 말한다면 결과를 비례해서 보세요.</span><span class="en"><b>Spoken seconds</b> = <code>characters excluding spaces ÷ speech rate</code>. The rates are Korean 5.6, English 13, Japanese 7.5, Chinese 5.0 characters per second, printed on screen and in this report. If you speak at another pace, scale the result.</span></li>
+      <li><span class="ko"><b>목표 구간</b> = 영상 길이의 2/3 ~ 3/4. 60초 영상이면 <b>40~45초</b>, 30초면 20~23초, 90초면 60~68초입니다. 나머지는 무음·자막·엔딩 호흡으로 남깁니다.</span><span class="en"><b>Target band</b> = two thirds to three quarters of the video. For a 60 second video that is <b>40 to 45 seconds</b>; 20 to 23 for 30 seconds; 60 to 68 for 90. The rest stays as silence, on-screen text and the ending.</span></li>
+      <li><span class="ko"><b>분당 음절수</b> = <code>음절수 ÷ 낭독 초 × 60</code>. 음절은 한국어 음절·日本語 가나와 한자·中文 한자·English 근사 음절로 셉니다. 쇼츠 권장 폭은 한국어 280~380, English 200~290, 日本語 380~500, 中文 240~330입니다.</span><span class="en"><b>Syllables per minute</b> = <code>syllables ÷ spoken seconds × 60</code>, counting Korean syllables, Japanese kana and kanji, Chinese characters and approximate English syllables. Comfortable ranges: Korean 280–380, English 200–290, Japanese 380–500, Chinese 240–330.</span></li>
+      <li><span class="ko"><b>첫 2초</b>는 첫 문장을 마침표·물음표·줄바꿈으로 끊어 잰 초입니다. 2초 안에 끝나야 하고, 숫자·금지·반전·질문·비밀 같은 훅 패턴이 함께 있어야 점수가 붙습니다.</span><span class="en"><b>The first two seconds</b> are the seconds of the first sentence, cut at a full stop, question mark or line break. It should finish inside two seconds, and it should carry a hook pattern: a number, a warning, a reversal, a question or a secret.</span></li>
+      <li><span class="ko"><b>자막 컷</b>은 한 줄 글자수(14·18·22)로 문장을 끊어 만든 칸입니다. 한 컷이 0.9초보다 짧거나 6초보다 길면 위반으로 셉니다. 번역을 두 언어 이상 넣으면 가장 긴 언어가 목표 구간을 넘는지도 봅니다.</span><span class="en"><b>Subtitle cues</b> are cut at the chosen characters per line (14, 18, 22). A cue under 0.9 seconds or over 6 seconds counts as a violation. With two or more languages, the longest one is checked against the target band.</span></li>
+      <li><span class="ko"><b>이 데모는 4개국어 대본과 자막까지만 봅니다.</b> 훅 8패턴 점수·구간별 글자 예산·SRT 타임코드 내보내기·조회/CTR 트래커는 유료 앱에 있습니다.</span><span class="en"><b>This demo stops at scripts and subtitles in four languages.</b> The eight hook patterns with scores, the beat-by-beat character budget, SRT export and the views and CTR tracker are in the paid app.</span></li>
+    </ol>
+  </section>
+
+  <div class="ctas noprint">
+    <article class="cta">
+      <h3>Shorts Script OS 2027</h3>
+      <p><span class="ko">훅 8패턴(점수·낭독초) · 4단 대본 빌더와 구조 자동 배분 · 초↔글자 계산 · 자막 컷 나누기와 SRT 내보내기 · 조회·CTR·RPM 트래커 · 오프라인 HTML 1개(103KB), 한국어·영어·일본어 화면과 가이드.</span><span class="en">Eight hook patterns with scores and read-out seconds, a four-part script builder with automatic budgets, seconds to characters, cue splitting with SRT export, a views and CTR tracker — one offline HTML file (103KB) with Korean, English and Japanese screens and guides.</span></p>
+      <span class="price">USD 19 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/shorts-script-os-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=script_demo" target="_blank" rel="noopener"><span class="ko">전체판 보기 ↗</span><span class="en">See the full app ↗</span></a>
+    </article>
+    <article class="cta">
+      <h3>All-in-One Business OS Bundle 2027</h3>
+      <p><span class="ko">이 쇼츠 앱을 포함해 오프라인 앱 7종을 런처 파일 하나로 묶었습니다. 런치 오딧·인보이스·쇼츠·핸드오프·구독 지표·클라이언트 포털·AI ROI.</span><span class="en">Seven offline apps in one launcher file, this one included: launch audit, invoices, shorts, handoff, subscription metrics, client portal and AI ROI.</span></p>
+      <span class="price">USD 49 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=script_demo" target="_blank" rel="noopener"><span class="ko">번들 보기 ↗</span><span class="en">See the bundle ↗</span></a>
+    </article>
+  </div>
+</main>
+
+<footer class="noprint">
+  <div class="wrap">
+    <span>Monoframe Studio · <a href="index.html">se5139.github.io/monoframe-studio</a></span>
+    <span>snsk5139@gmail.com</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var doc = document.documentElement;
+  var $ = function(id){ return document.getElementById(id); };
+
+  var LANGS = [
+    {id:"ko", native:"한국어",   label:{ko:"한국어", en:"Korean"},   rate:5.6, lo:280, hi:380},
+    {id:"en", native:"English",  label:{ko:"English", en:"English"}, rate:13.0, lo:200, hi:290},
+    {id:"ja", native:"日本語",   label:{ko:"日本語", en:"Japanese"}, rate:7.5, lo:380, hi:500},
+    {id:"zh", native:"中文",     label:{ko:"中文", en:"Chinese"},   rate:5.0, lo:240, hi:330}
+  ];
+
+  var HOOK_PATTERNS = [
+    {id:"num",  test:function(t){ return /[0-9]/.test(t) || /(한 |두 |세 |네 |다섯)/.test(t); },
+     ko:"숫자", en:"number"},
+    {id:"warn", test:function(t){ return /(하지 마|하지마|그만|위험|실수|틀렸|안 됩니다|금지|never|stop|mistake|wrong)/i.test(t); },
+     ko:"금지·경고", en:"warning"},
+    {id:"turn", test:function(t){ return /(하지만|그런데|근데|반대로|오히려|but |however|instead)/i.test(t); },
+     ko:"반전", en:"reversal"},
+    {id:"ask",  test:function(t){ return /\?/.test(t) || /(습니까|나요|까요)/.test(t); },
+     ko:"질문", en:"question"},
+    {id:"secret",test:function(t){ return /(아무도|사실은|비밀|모르는|nobody|secret)/i.test(t); },
+     ko:"비밀", en:"secret"},
+    {id:"proof",test:function(t){ return /(퍼센트|프로|%|배 |배로|명 중|명이|사람 중|out of)/i.test(t); },
+     ko:"수치 근거", en:"evidence number"},
+    {id:"callout",test:function(t){ return /(대부분|보통 사람|많이들|대개|most people|everyone)/i.test(t); },
+     ko:"실수 지적", en:"mistake call-out"},
+    {id:"result",test:function(t){ return /(됩니다|해결|바뀝니다|달라집니다|줄어|늘어|works|works out)/i.test(t); },
+     ko:"결과 약속", en:"outcome"}
+  ];
+
+  var SAMPLES = {
+    ko:"쇼츠 대본을 3분 만에 쓰는 사람은 첫 문장부터 다릅니다. 오늘은 60초 영상에 맞는 40초 대본을 쓰는 순서를 보여 드리겠습니다. 먼저 첫 두 문장 가운데 하나에 숫자를 넣으세요. 다음으로 영상 길이의 70퍼센트를 낭독 시간으로 잡고 글자수를 계산합니다. 그리고 결론을 마지막 두 문장 안에 넣습니다. 마지막으로 자막을 18자에서 끊고 컷마다 2초 안쪽인지 확인합니다. 이 네 가지만 바꿔도 끝까지 보는 비율이 달라집니다. 대본을 다 쓰고 나서 소리 내어 읽어 보면 대부분 열 초가 넘칩니다. 그 열 초를 지우는 일이 편집보다 먼저입니다. 지금 첫 문장부터 다시 써 보세요.",
+    en:"Writers who finish a Shorts script in three minutes start with the first sentence. Today I will show you the order I use to write a forty second script for a sixty second video. First, put one number in one of the first two sentences. Then set the spoken part to seventy percent of the video length and work out the character budget. Put the conclusion inside the last two sentences. Last, cut the subtitles at eighteen characters and check that no cue runs past two seconds. These four changes alone move how many people watch to the end. When you read a finished script out loud it usually runs ten seconds long. Cutting those ten seconds comes before any editing. Go back and rewrite your first line now.",
+    ja:"ショートの台本を三分で書き上げる人は、最初の一文から違います。今日は六十秒の動画に合わせた四十秒の台本を書く順番をお見せします。まず最初の二文のどちらかに数字を一つ入れます。次に動画の長さの七十パーセントを読み上げ時間にして文字数を計算します。そして結論を最後の二文に入れます。最後に字幕を十八文字で切り、二秒を超えるカットがないか確かめます。この四つだけで最後まで見る割合が変わります。書き終えた台本を声に出して読むと、たいてい十秒は長くなります。その十秒を削る作業が、編集より先に来ます。今すぐ最初の一文から書き直してください。",
+    zh:"三分钟写完短视频脚本的人，从第一句话就不一样。今天我给你看给六十秒视频写四十秒脚本的顺序。先在头两句中的一句里放一个数字。再把视频长度的七成当作朗读时间，算出字数预算。然后把结论放进最后两句。最后把字幕切成每行十八个字，检查每一屏有没有超过两秒。只改这四处，看到最后的人就会变多。写完念一遍，通常都会多出十秒。把这十秒删掉，比剪辑更靠前。现在就回去重写你的第一句。"
+  };
+
+  function isEn(){ return doc.lang === "en"; }
+  function L(ko, en){ return isEn() ? en : ko; }
+  function langById(id){
+    for (var i=0;i<LANGS.length;i++){ if (LANGS[i].id === id) return LANGS[i]; }
+    return LANGS[0];
+  }
+  function noSpace(t){ return String(t || "").replace(/\s/g, ""); }
+  function countChars(t){ return noSpace(t).length; }
+
+  function countSyl(t, id){
+    t = String(t || "");
+    if (id === "ko"){ var m1 = t.match(/[가-힣]/g); return m1 ? m1.length : 0; }
+    if (id === "ja"){ var m2 = t.match(/[\u3041-\u309f\u30a0-\u30ff\u4e00-\u9fff]/g); return m2 ? m2.length : 0; }
+    if (id === "zh"){ var m3 = t.match(/[\u4e00-\u9fff]/g); return m3 ? m3.length : 0; }
+    var words = t.toLowerCase().match(/[a-z']+/g) || [];
+    var s = 0;
+    for (var i=0;i<words.length;i++){
+      var g = words[i].match(/[aeiouy]+/g);
+      s += Math.max(1, g ? g.length : 1);
+    }
+    return s;
+  }
+
+  function splitSentences(t){
+    var out = [], buf = "", marks = ".!?。！？";
+    for (var i=0;i<t.length;i++){
+      var ch = t.charAt(i);
+      buf += ch;
+      if (marks.indexOf(ch) >= 0){ out.push(buf); buf = ""; }
+    }
+    if (buf.replace(/\s/g, "")) out.push(buf);
+    var clean = [];
+    for (var j=0;j<out.length;j++){
+      var s = out[j].replace(/\s+/g, " ").trim();
+      if (s) clean.push(s);
+    }
+    return clean;
+  }
+
+  function wrapClause(s, maxC){
+    var words = s.split(/\s+/), lines = [], cur = "";
+    for (var i=0;i<words.length;i++){
+      var w = words[i];
+      if (!w) continue;
+      if (!cur){ cur = w; continue; }
+      if ((cur + " " + w).length <= maxC) cur += " " + w;
+      else { lines.push(cur); cur = w; }
+    }
+    if (cur) lines.push(cur);
+    var out = [];
+    for (var j=0;j<lines.length;j++){
+      var l = lines[j];
+      while (l.length > maxC){ out.push(l.slice(0, maxC)); l = l.slice(maxC); }
+      if (l) out.push(l);
+    }
+    return out;
+  }
+
+  function buildCues(text, lineLen, rate){
+    var cues = [], sents = splitSentences(text);
+    for (var i=0;i<sents.length;i++){
+      var parts = wrapClause(sents[i], lineLen);
+      var merged = [];
+      for (var j=0;j<parts.length;j++){
+        var piece = parts[j];
+        var dur = countChars(piece) / rate;
+        if (merged.length > 0 && dur < 0.9){
+          merged[merged.length - 1] = merged[merged.length - 1] + " " + piece;
+        } else {
+          merged.push(piece);
+        }
+      }
+      for (var k=0;k<merged.length;k++) cues.push(merged[k]);
+    }
+    return cues;
+  }
+
+  function measure(text, id, lineLen){
+    var lang = langById(id);
+    var chars = countChars(text);
+    var syl = countSyl(text, id);
+    var sec = chars / lang.rate;
+    var cues = buildCues(text, lineLen, lang.rate);
+    var bad = 0, longest = 0, shortest = null;
+    for (var i=0;i<cues.length;i++){
+      var d = countChars(cues[i]) / lang.rate;
+      if (d < 0.9 || d > 6) bad++;
+      if (d > longest) longest = d;
+      if (shortest === null || d < shortest) shortest = d;
+    }
+    return {id:id, lang:lang, chars:chars, syl:syl, sec:sec,
+            sylPerMin: sec > 0 ? syl / sec * 60 : 0,
+            cues:cues.length, bad:bad, longest:longest, shortest:shortest};
+  }
+
+  function band(videoLen){
+    return [Math.round(videoLen * 2 / 3), Math.round(videoLen * 3 / 4)];
+  }
+
+  function firstSentence(text){
+    var s = String(text || "").replace(/\r/g, "");
+    var idx = -1, marks = ".!?。！？\n";
+    for (var i=0;i<s.length;i++){
+      if (marks.indexOf(s.charAt(i)) >= 0){ idx = i; break; }
+    }
+    var out = idx >= 0 ? s.slice(0, idx + 1) : s;
+    return out.replace(/\s+/g, " ").trim();
+  }
+
+  function hookInfo(text, id){
+    var lang = langById(id);
+    var s = firstSentence(text);
+    var chars = countChars(s);
+    var sec = chars / lang.rate;
+    var hit = [];
+    for (var i=0;i<HOOK_PATTERNS.length;i++){
+      if (HOOK_PATTERNS[i].test(s)) hit.push(HOOK_PATTERNS[i]);
+    }
+    return {text:s, chars:chars, sec:sec, patterns:hit};
+  }
+
+  function scoreAll(){
+    var primary = $("langSel").value;
+    var videoLen = parseInt($("lenSel").value, 10);
+    var lineLen = parseInt($("lineSel").value, 10);
+    var b = band(videoLen);
+    var primaryText = $("ta-" + primary).value;
+
+    var per = [], provided = 0, maxSec = 0;
+    for (var i=0;i<LANGS.length;i++){
+      var id = LANGS[i].id;
+      var t = $("ta-" + id).value;
+      if (!t.replace(/\s/g, "")) { per.push(null); continue; }
+      provided++;
+      var m = measure(t, id, lineLen);
+      per.push(m);
+      if (m.sec > maxSec) maxSec = m.sec;
+    }
+
+    var p = per[LANGS.map(function(x){return x.id;}).indexOf(primary)];
+    var hook = hookInfo(primaryText, primary);
+
+    var a1 = 0, a1v = "empty";
+    if (p && p.chars > 0){
+      if (p.sec >= b[0] && p.sec <= b[1]){ a1 = 35; a1v = "ok"; }
+      else if (p.sec >= b[0] * 0.85 && p.sec <= b[1] * 1.15){ a1 = 24; a1v = "near"; }
+      else { a1 = 8; a1v = p.sec < b[0] ? "short" : "long"; }
+    }
+
+    var a2 = 0, a2v = "empty";
+    if (p && p.chars > 0 && p.syl > 0){
+      var lo = p.lang.lo, hi = p.lang.hi;
+      if (p.sylPerMin >= lo && p.sylPerMin <= hi){ a2 = 15; a2v = "ok"; }
+      else if (p.sylPerMin >= lo * 0.88 && p.sylPerMin <= hi * 1.12){ a2 = 10; a2v = "near"; }
+      else { a2 = 4; a2v = p.sylPerMin < lo ? "slow" : "fast"; }
+    }
+
+    var a3 = 0, a3v = "empty", hLen = 0, hPat = 0;
+    if (p && p.chars > 0 && hook.chars > 0){
+      if (hook.sec <= 2.0) hLen = 15;
+      else if (hook.sec <= 2.6) hLen = 10;
+      else if (hook.sec <= 3.5) hLen = 6;
+      else hLen = 2;
+      var n = hook.patterns.length;
+      if (n >= 3) hPat = 15;
+      else if (n === 2) hPat = 12;
+      else if (n === 1) hPat = 7;
+      else hPat = 2;
+      a3 = hLen + hPat;
+      a3v = (hLen >= 10 && hPat >= 12) ? "ok" : (a3 >= 16 ? "near" : "weak");
+    }
+
+    var a4a = 0, a4b = 0, a4v = "empty", totalBad = 0;
+    if (provided > 0){
+      for (var k=0;k<per.length;k++){ if (per[k]) totalBad += per[k].bad; }
+      if (totalBad === 0) a4a = 10;
+      else if (totalBad <= 2) a4a = 6;
+      else a4a = 2;
+      if (provided >= 2){
+        if (maxSec <= b[1]) a4b = 10;
+        else if (maxSec <= b[1] * 1.15) a4b = 6;
+        else a4b = 2;
+      } else {
+        a4b = 5;
+      }
+      a4v = (a4a === 10 && a4b === 10) ? "ok" : ((a4a + a4b) >= 13 ? "mid" : "bad");
+    }
+
+    var total = a1 + a2 + a3 + a4a + a4b;
+
+    return {primary:primary, videoLen:videoLen, lineLen:lineLen, band:b, per:per,
+            provided:provided, maxSec:maxSec, p:p, hook:hook,
+            areas:[{id:"len", got:a1, max:35, v:a1v},
+                   {id:"rate", got:a2, max:15, v:a2v},
+                   {id:"hook", got:a3, max:30, v:a3v},
+                   {id:"sub", got:a4a + a4b, max:20, v:a4v}],
+            badCues:totalBad, total:total};
+  }
+
+  function gradeOf(score){
+    if (score >= 85) return {letter:"A", cls:""};
+    if (score >= 70) return {letter:"B", cls:""};
+    if (score >= 50) return {letter:"C", cls:"warn"};
+    return {letter:"D", cls:"bad"};
+  }
+
+  var AREA_LABEL = {
+    len:{ko:"대본 길이", en:"Script length"},
+    rate:{ko:"말 속도", en:"Speech rate"},
+    hook:{ko:"첫 2초 훅", en:"First two seconds"},
+    sub:{ko:"자막", en:"Subtitles"}
+  };
+
+  function fmt(n, d){
+    var v = Number(n);
+    if (!isFinite(v)) return "—";
+    var s = v.toFixed(d === undefined ? 1 : d);
+    return s;
+  }
+
+  function pad3(a, b, c){
+    var out = [];
+    for (var i=0;i<a.length && out.length<3;i++) out.push(a[i]);
+    for (var j=0;j<b.length && out.length<3;j++) out.push(b[j]);
+    for (var k=0;k<c.length && out.length<3;k++) out.push(c[k]);
+    return out;
+  }
+
+  function prescriptions(r){
+    var urgent = [], normal = [], pad = [];
+    var p = r.p;
+    var bandTxt = r.band[0] + "~" + r.band[1];
+
+    if (r.hook.chars > 0 && r.hook.sec > 2.6){
+      urgent.push({
+        ko:"첫 문장이 " + fmt(r.hook.sec) + "초입니다. " + r.hook.chars + "자에서 2초(약 " +
+           Math.round(r.p.lang.rate * 2) + "자) 이내로 줄이세요.",
+        en:"The first sentence runs " + fmt(r.hook.sec) + "s (" + r.hook.chars + " chars). Cut it to two seconds, about " +
+           Math.round(r.p.lang.rate * 2) + " characters."
+      });
+    }
+    if (r.p && r.p.chars > 0 && r.hook.patterns.length < 2){
+      urgent.push({
+        ko:"첫 문장에 훅 패턴이 " + r.hook.patterns.length + "개입니다. 숫자·금지·반전 가운데 하나를 더 넣어 2개 이상으로 만드세요.",
+        en:"The first sentence carries " + r.hook.patterns.length + " hook pattern. Add one more: a number, a warning or a reversal."
+      });
+    }
+    if (r.areas[0].got < 35 && r.p && r.p.chars > 0){
+      var diff = r.p.sec < r.band[0] ? fmt(r.band[0] - r.p.sec) : fmt(r.p.sec - r.band[1]);
+      normal.push({
+        ko:"낭독이 " + fmt(r.p.sec) + "초로 목표 " + bandTxt + "초 밖입니다. 약 " + diff + "초만큼 " +
+           (r.p.sec < r.band[0] ? "늘리세요" : "덜어내세요") + ".",
+        en:"Spoken time is " + fmt(r.p.sec) + "s, outside the " + bandTxt + "s target. " +
+           (r.p.sec < r.band[0] ? "Add" : "Cut") + " about " + diff + "s."
+      });
+    }
+    if (r.areas[1].got < 15 && r.p && r.p.syl > 0){
+      normal.push({
+        ko:"분당 음절수가 " + fmt(r.p.sylPerMin, 0) + "입니다. " + r.p.lang.lo + "~" + r.p.lang.hi +
+           " 범위로 맞추려면 문장을 끊거나 쉼을 넣으세요.",
+        en:"Syllables per minute read " + fmt(r.p.sylPerMin, 0) + ". Aim for " + r.p.lang.lo + " to " + r.p.lang.hi +
+           " by splitting sentences or adding pauses."
+      });
+    }
+    if (r.badCues > 0){
+      normal.push({
+        ko:"자막 " + r.lineLen + "자 기준으로 " + r.badCues + "개 컷이 0.9초 미만이거나 6초를 넘습니다. 그 문장을 나누거나 줄이세요.",
+        en:"At " + r.lineLen + " characters a line, " + r.badCues + " cue(s) fall under 0.9s or over 6s. Split or shorten those lines."
+      });
+    }
+    if (r.provided >= 2 && r.maxSec > r.band[1]){
+      normal.push({
+        ko:"가장 긴 언어가 " + fmt(r.maxSec) + "초입니다. 번역이 늘어나 자막이 목표를 넘으니 그 언어 대본을 따로 줄이세요.",
+        en:"The longest language runs " + fmt(r.maxSec) + "s. The translation outgrew the target; trim that script separately."
+      });
+    }
+    if (r.provided < 2){
+      normal.push({
+        ko:"번역 대본을 하나 더 넣으면 번역이 늘어나 자막이 넘치는지까지 계산됩니다.",
+        en:"Add one more language to see whether the translation outgrows the target band."
+      });
+    }
+
+    pad.push({
+      ko:"첫 문장 8패턴 대안은 유료 앱의 훅 생성기에서 점수와 함께 비교할 수 있습니다.",
+      en:"The paid app writes eight hook alternatives with scores for the same first line."
+    });
+    pad.push({
+      ko:"같은 대본을 SRT로 뽑아 유튜브 자막에 그대로 붙이면 컷 타이밍까지 확인됩니다.",
+      en:"Export the same script as SRT and paste it into YouTube to check cue timing in place."
+    });
+    pad.push({
+      ko:"업로드 뒤 조회·평균 시청시간·CTR을 기록하면 어느 훅이 먹혔는지 남습니다.",
+      en:"Log views, average view duration and CTR after upload to see which hook actually earned the watch time."
+    });
+
+    return pad3(urgent, normal, pad);
+  }
+
+  function areaVerdict(a, r){
+    if (a.v === "empty") return L("—", "—");
+    if (a.v === "ok") return L("통과", "pass");
+    if (a.v === "near") return L("경계", "borderline");
+    if (a.v === "short") return L("짧음", "short");
+    if (a.v === "long") return L("김", "long");
+    if (a.v === "slow") return L("느림", "slow");
+    if (a.v === "fast") return L("빠름", "fast");
+    if (a.v === "weak") return L("약함", "weak");
+    if (a.v === "mid") return L("일부", "partial");
+    return L("미달", "fail");
+  }
+
+  function render(){
+    var r = scoreAll();
+    var en = isEn();
+    var score = r.total;
+    var g = gradeOf(score);
+    var hasInput = r.p && r.p.chars > 0;
+
+    $("score").textContent = String(score);
+    $("repScore").textContent = String(score);
+    var gr = $("grade");
+    gr.className = "grade " + (hasInput ? g.cls : "");
+    gr.textContent = hasInput ? L(g.letter + "등급", "Grade " + g.letter) : "—";
+    $("repGrade").textContent = hasInput ? L(g.letter + "등급", "Grade " + g.letter) : "—";
+    $("prog").textContent = L(
+      "대본 " + r.provided + "개 언어 · 목표 " + r.band[0] + "~" + r.band[1] + "초 · 자막 " + r.lineLen + "자 기준",
+      r.provided + " language(s) · target " + r.band[0] + "~" + r.band[1] + "s · " + r.lineLen + " chars a line"
+    );
+
+    for (var i=0;i<r.areas.length;i++){
+      var a = r.areas[i];
+      $("axv" + i).textContent = a.got + " / " + a.max;
+      var bar = document.querySelector('.ax:nth-child(' + (i + 1) + ') .abar i');
+      if (bar) bar.style.width = Math.round(a.got / a.max * 100) + "%";
+    }
+
+    $("kSec").textContent = hasInput ? (fmt(r.p.sec) + (en ? "s" : "초")) : "—";
+    $("kBand").textContent = r.band[0] + "~" + r.band[1] + (en ? "s" : "초");
+    $("kSyl").textContent = (r.p && r.p.syl > 0) ? fmt(r.p.sylPerMin, 0) : "—";
+    $("kHook").textContent = (r.hook.chars > 0) ? (fmt(r.hook.sec) + (en ? "s" : "초")) : "—";
+    $("kCue").textContent = (r.p && r.p.cues > 0)
+      ? (en ? (r.p.cues + " cues") : (r.p.cues + "컷"))
+      : "—";
+
+    var verdict = "";
+    if (!hasInput){
+      verdict = L("대본을 붙여넣으면 점수와 순서가 바로 나옵니다.",
+                  "Paste a script and the score and order appear.");
+    } else if (r.areas[0].v === "ok"){
+      verdict = L("낭독 " + fmt(r.p.sec) + "초 — 목표 " + r.band[0] + "~" + r.band[1] + "초 안에 들어옵니다.",
+                  "Spoken " + fmt(r.p.sec) + "s — inside the " + r.band[0] + "~" + r.band[1] + "s target.");
+    } else if (r.areas[0].v === "short"){
+      verdict = L("낭독 " + fmt(r.p.sec) + "초 — 목표보다 " + fmt(r.band[0] - r.p.sec) + "초 짧습니다.",
+                  "Spoken " + fmt(r.p.sec) + "s — " + fmt(r.band[0] - r.p.sec) + "s short of the target.");
+    } else {
+      verdict = L("낭독 " + fmt(r.p.sec) + "초 — 목표보다 " + fmt(r.p.sec - r.band[1]) + "초 깁니다.",
+                  "Spoken " + fmt(r.p.sec) + "s — " + fmt(r.p.sec - r.band[1]) + "s over the target.");
+    }
+    $("verdict").textContent = verdict;
+
+    // 처방 3가지
+    var list = $("presList"), repPres = $("repPres");
+    list.textContent = ""; repPres.textContent = "";
+    var picks = prescriptions(r);
+    for (var j=0;j<picks.length;j++){
+      var li = document.createElement("li");
+      li.textContent = en ? picks[j].en : picks[j].ko;
+      list.appendChild(li);
+      var rl = document.createElement("li");
+      rl.textContent = en ? picks[j].en : picks[j].ko;
+      repPres.appendChild(rl);
+    }
+
+    // 언어별 표
+    var tb = $("repLangs");
+    tb.textContent = "";
+    for (var k=0;k<LANGS.length;k++){
+      var m = r.per[k];
+      var tr = document.createElement("tr");
+      var c1 = document.createElement("td");
+      c1.textContent = en ? LANGS[k].label.en : LANGS[k].label.ko;
+      tr.appendChild(c1);
+      if (!m){
+        var cEmpty = document.createElement("td");
+        cEmpty.className = "num";
+        cEmpty.textContent = "—";
+        cEmpty.colSpan = 6;
+        tr.appendChild(cEmpty);
+        tb.appendChild(tr);
+        continue;
+      }
+      var cells = [String(m.chars), String(m.syl), fmt(m.sec), fmt(m.sylPerMin, 0), String(m.cues), String(m.bad)];
+      for (var c=0;c<cells.length;c++){
+        var td = document.createElement("td");
+        td.className = "num" + (c === 5 ? (" st " + (m.bad === 0 ? "ok" : (m.bad <= 2 ? "mid" : "bad"))) : "");
+        td.textContent = cells[c];
+        tr.appendChild(td);
+      }
+      tb.appendChild(tr);
+    }
+
+    // 영역별 표
+    var ab = $("repAreas");
+    ab.textContent = "";
+    for (var q=0;q<r.areas.length;q++){
+      var a2 = r.areas[q];
+      var tr2 = document.createElement("tr");
+      var t1 = document.createElement("td");
+      t1.textContent = en ? AREA_LABEL[a2.id].en : AREA_LABEL[a2.id].ko;
+      var t2 = document.createElement("td");
+      t2.className = "num";
+      t2.textContent = String(Math.round(a2.got / a2.max * 100));
+      var t3 = document.createElement("td");
+      t3.className = "num";
+      t3.textContent = a2.got + " / " + a2.max;
+      var t4 = document.createElement("td");
+      t4.className = "st " + (a2.v === "ok" ? "ok" : (a2.v === "empty" ? "" : (a2.v === "near" || a2.v === "mid" ? "mid" : "bad")));
+      t4.textContent = areaVerdict(a2, r);
+      tr2.appendChild(t1); tr2.appendChild(t2); tr2.appendChild(t3); tr2.appendChild(t4);
+      ab.appendChild(tr2);
+    }
+
+    // 첫 문장
+    $("repHookLine").textContent = r.hook.chars > 0 ? "“" + r.hook.text + "”" : "—";
+    var pn = [];
+    for (var w=0;w<r.hook.patterns.length;w++){
+      pn.push(en ? r.hook.patterns[w].en : r.hook.patterns[w].ko);
+    }
+    $("repHookMeta").textContent = r.hook.chars > 0
+      ? L("첫 문장 " + r.hook.chars + "자 · " + fmt(r.hook.sec) + "초 · 훅 패턴 " + r.hook.patterns.length + "개" +
+          (pn.length ? " (" + pn.join(", ") + ")" : ""),
+          r.hook.chars + " characters · " + fmt(r.hook.sec) + "s · " + r.hook.patterns.length + " hook pattern(s)" +
+          (pn.length ? " (" + pn.join(", ") + ")" : ""))
+      : "—";
+
+    // 글자수 표시
+    for (var z=0;z<LANGS.length;z++){
+      var id = LANGS[z].id;
+      $("cc-" + id).textContent = String(countChars($("ta-" + id).value));
+    }
+
+    // 말 속도 표시
+    var pLang = r.p ? r.p.lang : langById($("langSel").value);
+    $("rateView").options[0].textContent = pLang.rate + " 자/초 (" + pLang.native + ")";
+  }
+
+  // 입력 이벤트
+  var tas = document.querySelectorAll("textarea");
+  for (var i=0;i<tas.length;i++){
+    tas[i].addEventListener("input", render);
+  }
+  ["langSel", "lenSel", "lineSel"].forEach(function(id){
+    $(id).addEventListener("change", render);
+  });
+
+  $("sampleBtn").addEventListener("click", function(){
+    for (var i=0;i<LANGS.length;i++){
+      var id = LANGS[i].id;
+      $("ta-" + id).value = SAMPLES[id];
+    }
+    $("langSel").value = "ko";
+    $("lenSel").value = "60";
+    $("lineSel").value = "18";
+    render();
+  });
+
+  $("resetBtn").addEventListener("click", function(){
+    for (var i=0;i<LANGS.length;i++){ $("ta-" + LANGS[i].id).value = ""; }
+    $("langSel").value = "ko";
+    $("lenSel").value = "60";
+    $("lineSel").value = "18";
+    render();
+  });
+
+  $("printBtn").addEventListener("click", function(){ window.print(); });
+
+  var langBtns = document.querySelectorAll(".langs button");
+  for (var b=0;b<langBtns.length;b++){
+    langBtns[b].addEventListener("click", function(){
+      doc.lang = this.getAttribute("data-lang");
+      for (var k=0;k<langBtns.length;k++){
+        langBtns[k].setAttribute("aria-pressed", langBtns[k] === this ? "true" : "false");
+      }
+      render();
+    });
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # llms.txt — Monoframe Studio
 # Format: llmstxt.org proposal. Written for AI search engines and agents.
-# Last updated: 2026-12-16 18:10 KST (catalog 36 listings, Gumroad 17 live)
+# Last updated: 2026-12-16 20:45 KST (catalog 36 listings, Gumroad 17 live, 6 free demos)
 
 > Monoframe Studio is a one-person studio in Seoul, Korea. It makes offline HTML tools
 > for solo businesses and freelancers (no subscription, no server, no install, zero
@@ -113,6 +113,10 @@ titles are still available by email. Ask before citing them as purchasable.
 - Pre-launch audit, 12 weighted items across SEO, AI search, conversion, mobile, trust and
   payment: missing/partial/done in; score out of 100, grade, top five fixes and an A4 report out —
   https://se5139.github.io/monoframe-studio/demo-launch.html
+- One-minute Shorts script diagnostic: paste a script in Korean, English, Japanese or Chinese;
+  spoken seconds against the 40–45 second target for a 60 second video, syllables per minute, the
+  first two seconds, subtitle characters and cue counts, score out of 100 and an A4 report —
+  https://se5139.github.io/monoframe-studio/demo-script.html
 
 ## Optional
 
