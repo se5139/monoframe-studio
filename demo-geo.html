@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 체험 — AI 검색 인용 10문항 자가진단 · Monoframe Studio</title>
+<meta name="description" content="ChatGPT·Perplexity·Claude가 내 페이지를 인용할 수 있는지 10문항으로 확인합니다. robots.txt, llms.txt, JSON-LD, Offer 가격 정합성까지 — 예/아니오로 답하면 100점 점수·등급·최우선 처방 3가지가 바로 나옵니다. 가입 없이 브라우저에서만.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monoframe Studio">
+<meta property="og:title" content="Free demo — AI-search citation self-check, 10 questions">
+<meta property="og:description" content="Ten yes/no questions on robots.txt, llms.txt, JSON-LD and Offer price consistency. Score out of 100, grade and the top three fixes — no signup.">
+<meta property="og:url" content="https://se5139.github.io/monoframe-studio/demo-geo.html">
+<link rel="canonical" href="https://se5139.github.io/monoframe-studio/demo-geo.html">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://se5139.github.io/monoframe-studio/demo-geo.html",
+      "url": "https://se5139.github.io/monoframe-studio/demo-geo.html",
+      "name": "AI 검색 인용 10문항 자가진단 — 무료 체험 (Monoframe Studio)",
+      "inLanguage": "ko",
+      "isPartOf": {"@id": "https://se5139.github.io/monoframe-studio/#website"},
+      "description": "A free, offline 10-question self-check for AI search citation: robots.txt crawler access, llms.txt, JSON-LD Organization and Offer price consistency, trust pages and entity consistency."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Monoframe Studio", "item": "https://se5139.github.io/monoframe-studio/"},
+        {"@type": "ListItem", "position": 2, "name": "Free demo — AI-search citation self-check", "item": "https://se5139.github.io/monoframe-studio/demo-geo.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does this self-check send my answers anywhere?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The page makes zero external requests; answers are used only in your browser and are not stored after you close the tab."}
+        },
+        {
+          "@type": "Question",
+          "name": "Does a high score guarantee that ChatGPT or Perplexity will cite my page?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The ten questions cover machine-readable basics that citation depends on. No ranking, citation or revenue outcome is guaranteed, and platform policies change."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between this free demo and the GEO Toolkit 2027?",
+          "acceptedAnswer": {"@type": "Answer", "text": "The free demo asks 10 of 20 questions and prints the top three fixes. The paid toolkit adds the other ten questions, per-axis scoring, an llms.txt generator, six JSON-LD schema generators and A4 guides in Korean, English and Japanese."}
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "GEO Toolkit 2027",
+      "description": "Offline HTML app: 20-question AI-search visibility self-audit, llms.txt generator, six JSON-LD schema generators, A4 guides in KR/EN/JP. One file, zero external requests.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "19.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/geo-toolkit-2027"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Monoframe Studio All-in-One Business OS Bundle 2027",
+      "description": "One HTML launcher file embedding seven offline business apps for a one-person studio.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0a0a0b; --ink-2:#111113; --line:#26262a; --line-soft:#1b1b1f;
+    --paper:#f2efe7; --muted:#a9a49a; --muted-2:#7d7971;
+    --brass:#c9b48b; --sage:#93b0a2; --clay:#d79a90; --max:1060px;
+    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Apple SD Gothic Neo","Batang","바탕",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","Yu Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--paper);text-decoration:none}
+  a:hover{color:var(--brass)}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.site{border-bottom:1px solid var(--line-soft);background:var(--ink)}
+  .bar{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);letter-spacing:.14em;font-size:.8rem;
+    text-transform:uppercase}
+  .brand .mark{width:26px;height:26px;border:1px solid var(--brass);display:grid;place-items:center;
+    font-family:var(--serif);font-size:.7rem;color:var(--brass)}
+  .back{margin-left:auto;font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+  .langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px}
+  .langs button{appearance:none;background:transparent;border:0;color:var(--muted);font:inherit;font-size:.72rem;
+    letter-spacing:.08em;padding:.32rem .6rem;border-radius:999px;cursor:pointer}
+  .langs button[aria-pressed="true"]{background:var(--paper);color:#111}
+  .kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);
+    display:flex;align-items:center;gap:.7rem;margin:0 0 1rem}
+  .kicker::after{content:"";height:1px;background:var(--line);flex:1;max-width:120px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.12;margin:0}
+  h1{font-size:clamp(1.9rem,4.6vw,3rem)}
+  h2{font-size:clamp(1.24rem,2.3vw,1.6rem)}
+  h3{font-size:1rem;letter-spacing:0}
+  p{margin:0}
+  .lead{color:var(--muted);font-size:1.02rem;max-width:64ch;margin-top:1rem}
+  main{padding:3.2rem 0 4rem}
+  .calc{display:grid;grid-template-columns:1.12fr .88fr;gap:26px;margin-top:2.4rem;align-items:start}
+  @media (max-width:900px){.calc{grid-template-columns:1fr}}
+  .card{background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+  .card h2{margin-bottom:.4rem}
+  .axis{border-top:1px solid var(--line-soft);padding:1rem 0 .3rem;margin-top:1rem}
+  .axis:first-of-type{border-top:0;margin-top:.4rem;padding-top:.2rem}
+  .axis h3{display:flex;align-items:baseline;gap:.5rem;color:var(--paper)}
+  .axis h3 .tag{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;color:var(--muted-2)}
+  .q{padding:.7rem 0 .2rem}
+  .q .txt{font-size:.95rem;color:var(--paper);max-width:58ch}
+  .q .hint{font-size:.76rem;color:var(--muted-2);margin-top:.25rem;max-width:60ch}
+  .seg{display:flex;gap:8px;margin-top:.5rem;flex-wrap:wrap}
+  .seg button{appearance:none;font:inherit;font-size:.8rem;letter-spacing:.02em;padding:.34rem .8rem;border-radius:999px;
+    border:1px solid var(--line);background:#0d0d0f;color:var(--muted);cursor:pointer;min-width:64px}
+  .seg button:hover{border-color:var(--muted-2);color:var(--paper)}
+  .seg button[aria-pressed="true"][data-v="y"]{background:var(--sage);border-color:var(--sage);color:#0b1512;font-weight:600}
+  .seg button[aria-pressed="true"][data-v="n"]{background:var(--clay);border-color:var(--clay);color:#1a0f0d;font-weight:600}
+  .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:1.1rem}
+  .btn{display:inline-block;background:var(--brass);color:#15130f;border-radius:999px;padding:.62rem 1.15rem;
+    font-size:.85rem;font-weight:600;letter-spacing:.02em;border:1px solid var(--brass)}
+  .btn:hover{color:#15130f;filter:brightness(1.06)}
+  .btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .btn.ghost:hover{color:var(--paper);border-color:var(--muted-2)}
+  .out .score{font-family:var(--serif);font-size:2.6rem;line-height:1.05;font-variant-numeric:tabular-nums}
+  .out .score small{font-family:var(--sans);font-size:.9rem;color:var(--muted);letter-spacing:.02em}
+  .grade{display:inline-block;margin:.75rem 0 .2rem;padding:.28rem .7rem;border-radius:999px;font-size:.78rem;
+    border:1px solid var(--brass);color:var(--brass)}
+  .grade.a{border-color:var(--sage);color:var(--sage)}
+  .grade.b{border-color:var(--brass);color:var(--brass)}
+  .grade.c,.grade.d{border-color:#9a6a62;color:var(--clay)}
+  .prog{font-size:.76rem;color:var(--muted-2);margin-top:.1rem}
+  .axes{margin-top:1rem;border-top:1px solid var(--line-soft);padding-top:.9rem}
+  .ax{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;font-size:.78rem;color:var(--muted);
+    padding:.28rem 0}
+  .ax .abar{display:block;grid-column:1/-1;height:4px;min-height:0;border-radius:2px;background:#1b1b1f;overflow:hidden;margin-top:3px}
+  .ax .abar i{display:block;height:100%;width:0;background:var(--sage);transition:width .25s ease}
+  .ax .abar i.mid{background:var(--brass)}
+  .ax .abar i.low{background:#9a6a62}
+  .pres{margin-top:1.1rem;border-top:1px solid var(--line-soft);padding-top:.9rem}
+  .pres h3{font-size:.9rem;color:var(--paper);margin-bottom:.5rem}
+  .pres ol{list-style:none;margin:0;padding:0;counter-reset:p}
+  .pres li{counter-increment:p;border:1px solid var(--line-soft);border-radius:8px;padding:.7rem .8rem;margin-bottom:.55rem;
+    font-size:.84rem;color:var(--muted)}
+  .pres li::before{content:"0" counter(p);font-family:var(--mono);font-size:.68rem;color:var(--brass);letter-spacing:.1em;
+    display:block;margin-bottom:.2rem}
+  .pres li b{color:var(--paper);font-weight:600;display:block;margin-bottom:.15rem}
+  .pres li pre{margin:.5rem 0 0;background:#0a0a0b;border:1px solid #202024;border-radius:6px;padding:.55rem .6rem;
+    overflow-x:auto;max-width:100%}
+  .pres li code{font-family:var(--mono);font-size:.72rem;line-height:1.5;color:#cfc9bd;white-space:pre}
+  .note{font-size:.74rem;color:var(--muted-2);margin-top:.9rem;max-width:62ch}
+  .how{margin-top:2.6rem}
+  .how ol{padding-left:1.2rem;color:var(--muted);font-size:.9rem;max-width:70ch}
+  .how li{margin:.3rem 0}
+  .how b{color:var(--paper);font-weight:600}
+  .ctas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2.2rem}
+  @media (max-width:760px){.ctas{grid-template-columns:1fr}}
+  .cta{border:1px solid var(--line);border-radius:10px;padding:20px;background:var(--ink-2);display:flex;
+    flex-direction:column;gap:10px;min-width:0}
+  .cta h3{font-family:var(--serif);font-size:1.02rem;color:var(--paper)}
+  .cta p{color:var(--muted);font-size:.84rem}
+  .cta .price{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;color:var(--brass)}
+  .cta .btn{align-self:flex-start;margin-top:auto}
+  footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted-2);font-size:.78rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  .en{display:none}
+  html[lang="en"] .en{display:inline}
+  html[lang="en"] .ko{display:none}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  @media print{body{background:#fff;color:#000}.seg,.langs,.cta .btn{display:none}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark">MF</span> Monoframe Studio</a>
+    <span class="back"><a href="index.html"><span class="ko">← 랜딩으로</span><span class="en">← Back to landing</span></a></span>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker"><span class="ko">무료 체험 · 가입 없음 · 오프라인</span><span class="en">Free demo · no signup · offline</span></p>
+  <h1><span class="ko">AI 검색이 내 페이지를 인용할까요?<br>10문항이면 답이 나옵니다.</span><span class="en">Will AI search quote your page?<br>Ten questions will tell you.</span></h1>
+  <p class="lead"><span class="ko">robots.txt의 AI 봇 허용, llms.txt, JSON-LD Organization, Offer 가격 정합성까지 5개 축 10문항. 예/아니오로 답하면 100점 점수·등급과 최우선 처방 3가지가 바로 나옵니다. 브라우저에서만 동작하고 아무것도 전송하지 않습니다.</span><span class="en">Ten questions across five axes — AI crawler access in robots.txt, llms.txt, JSON-LD Organization, Offer price consistency, trust and entity consistency. Answer yes/no and the score out of 100, a grade and the top three fixes appear immediately. Runs only in your browser; nothing is sent anywhere.</span></p>
+
+  <div class="calc">
+    <form class="card" id="geoForm" novalidate aria-label="10-question self-check">
+      <h2><span class="ko">10문항</span><span class="en">The ten questions</span></h2>
+      <p class="note" style="margin-top:.2rem"><span class="ko">확인하지 않았으면 ‘아니오’로 답하세요. 확인하는 일 자체가 첫 번째 작업입니다.</span><span class="en">If you have not checked, answer “no”. Checking is the first task.</span></p>
+
+      <div class="axis" role="group" aria-labelledby="ax1">
+        <h3 id="ax1"><span class="tag">01</span><span class="ko">인용 가능성 — 내용·구조</span><span class="en">Citable content and structure</span></h3>
+        <div class="q">
+          <p class="txt"><span class="ko">1. 첫 화면에 “무엇을 제공하는지”가 한 문장으로 나오는가?</span><span class="en">1. Does the first screen state what you offer in one sentence?</span></p>
+          <p class="hint"><span class="ko">답변 엔진은 첫 문단을 인용 후보로 삼습니다. 40자 안쪽 한 문장이 가장 안전합니다.</span><span class="en">Answer engines treat the first paragraph as a quote candidate. One sentence under ~25 words is safest.</span></p>
+          <div class="seg" data-q="q1"><button type="button" data-v="y" aria-pressed="false" aria-label="Q1 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q1 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
+        </div>
+        <div class="q">
+          <p class="txt"><span class="ko">2. 가격·조건·대상·지원 지역이 페이지 안에 글로 적혀 있는가?</span><span class="en">2. Are price, conditions, audience and region written as plain text on the page?</span></p>
+          <p class="hint"><span class="ko">이미지·표 안에만 있으면 읽히지 않을 수 있습니다. 같은 값을 본문 텍스트로도 남기세요.</span><span class="en">If a value lives only inside an image or table, it may not be read. Repeat it as page text.</span></p>
+          <div class="seg" data-q="q2"><button type="button" data-v="y" aria-pressed="false" aria-label="Q2 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q2 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
+        </div>
+      </div>
+
+      <div class="axis" role="group" aria-labelledby="ax2">
+        <h3 id="ax2"><span class="tag">02</span><span class="ko">구조화 데이터 — JSON-LD</span><span class="en">Structured data — JSON-LD</span></h3>
+        <div class="q">
+          <p class="txt"><span class="ko">3. Organization 정보(이름·URL·로고·연락처)가 JSON-LD로 있는가?</span><span class="en">3. Is Organization information (name, URL, logo, contact) present as JSON-LD?</span></p>
+          <p class="hint"><span class="ko">브랜드 엔티티를 기계가 확정하는 가장 짧은 경로입니다.</span><span class="en">The shortest path for a machine to settle what your brand entity is.</span></p>
+          <div class="seg" data-q="q3"><button type="button" data-v="y" aria-pressed="false" aria-label="Q3 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q3 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
+        </div>
+        <div class="q">
+          <p class="txt"><span class="ko">4. Offer·Product·FAQ 스키마의 값(가격 포함)이 화면 내용과 같은가?</span><span class="en">4. Do the Offer / Product / FAQ schema values match what the page shows, price included?</span></p>
+          <p class="hint"><span class="ko">화면은 19,000원인데 스키마 price가 19000이 아니면 신뢰 신호가 상쇄됩니다.</span><span class="en">A page that says $19 while the schema says 19.00 in another currency cancels its own trust signal.</span></p>
+          <div class="seg" data-q="q4"><button type="button" data-v="y" aria-pressed="false" aria-label="Q4 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q4 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
+        </div>
+      </div>
+
+      <div class="axis" role="group" aria-labelledby="ax3">
+        <h3 id="ax3"><span class="tag">03</span><span class="ko">크롤링 — 봇 접근</span><span class="en">Crawling — bot access</span></h3>
+        <div class="q">
+          <p class="txt"><span class="ko">5. robots.txt가 GPTBot·OAI-SearchBot·PerplexityBot·ClaudeBot을 막지 않는가?</span><span class="en">5. Does robots.txt allow GPTBot, OAI-SearchBot, PerplexityBot and ClaudeBot?</span></p>
+          <p class="hint"><span class="ko">`Disallow: /` 한 줄로 나머지 9문항이 무의미해지는 경우가 가장 흔합니다.</span><span class="en">One <code>Disallow: /</code> line is the most common reason the other nine answers stop mattering.</span></p>
+          <div class="seg" data-q="q5"><button type="button" data-v="y" aria-pressed="false" aria-label="Q5 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q5 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
+        </div>
+        <div class="q">
+          <p class="txt"><span class="ko">6. 주요 페이지가 로그인·자바스크립트 렌더링 없이도 읽히는가?</span><span class="en">6. Do key pages read without sign-in or client-side rendering?</span></p>
+          <p class="hint"><span class="ko">확인: 브라우저에서 자바스크립트를 끄고, 또는 `curl -sL 주소 | head -100`으로 본문이 보이는지.</span><span class="en">Check: disable JavaScript, or run <code>curl -sL URL | head -100</code> and look for the body text.</span></p>
+          <div class="seg" data-q="q6"><button type="button" data-v="y" aria-pressed="false" aria-label="Q6 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q6 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
+        </div>
+      </div>
+
+      <div class="axis" role="group" aria-labelledby="ax4">
+        <h3 id="ax4"><span class="tag">04</span><span class="ko">신뢰 — 확인 가능성</span><span class="en">Trust — what can be checked</span></h3>
+        <div class="q">
+          <p class="txt"><span class="ko">7. 사업자명·연락처·환불·이용 조건 페이지가 실제로 열리는가?</span><span class="en">7. Do the business name, contact, refund and terms pages actually open?</span></p>
+          <p class="hint"><span class="ko">링크 3개를 눌러 200이 뜨는지, 값이 비어 있지 않은지.</span><span class="en">Click all three links: a 200 response, and no empty fields.</span></p>
+          <div class="seg" data-q="q7"><button type="button" data-v="y" aria-pressed="false" aria-label="Q7 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q7 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
+        </div>
+        <div class="q">
+          <p class="txt"><span class="ko">8. 외부에 적힌 내 정보(이름·주소·설명)가 페이지와 다르지 않은가?</span><span class="en">8. Is information about you elsewhere consistent with the page?</span></p>
+          <p class="hint"><span class="ko">지도 프로필·SNS·마켓 프로필의 상호·주소·소개가 페이지와 같은 표기인지.</span><span class="en">Map listings, social profiles and marketplaces should use the same name, address and description.</span></p>
+          <div class="seg" data-q="q8"><button type="button" data-v="y" aria-pressed="false" aria-label="Q8 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q8 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
+        </div>
+      </div>
+
+      <div class="axis" role="group" aria-labelledby="ax5">
+        <h3 id="ax5"><span class="tag">05</span><span class="ko">엔티티 일관성 — 표기·요약 파일</span><span class="en">Entity consistency — naming and summary file</span></h3>
+        <div class="q">
+          <p class="txt"><span class="ko">9. 사이트 이름·도메인·설명이 모든 페이지에서 같은 표기인가?</span><span class="en">9. Are site name, domain and description written the same way everywhere?</span></p>
+          <p class="hint"><span class="ko">title·og:site_name·Organization name·푸터가 한 문자열인지.</span><span class="en">title, og:site_name, Organization name and footer should be one string.</span></p>
+          <div class="seg" data-q="q9"><button type="button" data-v="y" aria-pressed="false" aria-label="Q9 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q9 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
+        </div>
+        <div class="q">
+          <p class="txt"><span class="ko">10. llms.txt(또는 같은 역할의 요약 파일)를 최상위 경로에 두었는가?</span><span class="en">10. Do you serve llms.txt (or an equivalent summary file) at the site root?</span></p>
+          <p class="hint"><span class="ko">없어도 인용은 가능하지만, 가격·라이선스·연락을 기계가 바로 읽습니다.</span><span class="en">Citation works without it, but price, licence and contact become machine-readable in one request.</span></p>
+          <div class="seg" data-q="q10"><button type="button" data-v="y" aria-pressed="false" aria-label="Q10 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q10 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
+        </div>
+      </div>
+
+      <div class="btnrow">
+        <button type="button" class="btn ghost" id="resetBtn"><span class="ko">답 초기화</span><span class="en">Reset answers</span></button>
+        <button type="button" class="btn ghost" id="copyBtn"><span class="ko">결과 복사</span><span class="en">Copy result</span></button>
+      </div>
+      <p class="note" id="copyNote" aria-live="polite"></p>
+      <noscript><p class="note">이 페이지의 계산은 자바스크립트로 동작합니다. 스크립트를 켜면 점수가 나옵니다. / The score needs JavaScript.</p></noscript>
+    </form>
+
+    <div class="card out" aria-live="polite">
+      <h2><span class="ko">결과</span><span class="en">Result</span></h2>
+      <p class="score"><span id="score">0</span> <small>/ 100</small></p>
+      <span class="grade" id="grade">—</span>
+      <p class="prog" id="prog"></p>
+      <div class="axes" id="axes">
+        <div class="ax" data-ax="0"><span class="n" data-n="0">01 · 인용 가능성</span><span class="v" data-v="0">0 / 20</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-ax="1"><span class="n" data-n="1">02 · 구조화 데이터</span><span class="v" data-v="1">0 / 20</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-ax="2"><span class="n" data-n="2">03 · 크롤링</span><span class="v" data-v="2">0 / 20</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-ax="3"><span class="n" data-n="3">04 · 신뢰</span><span class="v" data-v="3">0 / 20</span><span class="abar"><i></i></span></div>
+        <div class="ax" data-ax="4"><span class="n" data-n="4">05 · 엔티티 일관성</span><span class="v" data-v="4">0 / 20</span><span class="abar"><i></i></span></div>
+      </div>
+      <div class="pres">
+        <h3><span class="ko">최우선 처방 3가지</span><span class="en">Top three fixes</span></h3>
+        <ol id="presList"></ol>
+      </div>
+      <p class="note"><span class="ko">※ 이 점검은 공개 표준(JSON-LD·robots.txt·llms.txt)을 기준으로 한 실무 지침입니다. 검색 노출·AI 인용·매출을 보장하지 않으며, 각 서비스 정책과 스키마 사양은 바뀔 수 있습니다.</span><span class="en">A practical checklist based on open standards (JSON-LD, robots.txt, llms.txt). No ranking, citation or revenue outcome is guaranteed; platform policies and schema specs change.</span></p>
+    </div>
+  </div>
+
+  <section class="how" aria-labelledby="how-h">
+    <p class="kicker"><span class="ko">이 10문항을 고른 이유</span><span class="en">Why these ten</span></p>
+    <h2 id="how-h"><span class="ko">점수가 아니라 순서를 보세요</span><span class="en">Read the order, not the number</span></h2>
+    <ol>
+      <li><span class="ko"><b>3번 축(크롤링)이 0이면 나머지는 계산되지 않습니다.</b> 5·6번이 ‘아니오’라면 그것부터 고칩니다. 처방 목록도 이 순서로 정렬됩니다.</span><span class="en"><b>If axis 3 (crawling) is zero, the rest does not count.</b> If 5 and 6 are “no”, fix them first — the fix list is sorted that way.</span></li>
+      <li><span class="ko"><b>2번 축은 값의 일치가 핵심입니다.</b> 스키마를 새로 넣는 일보다, 이미 있는 스키마의 가격·통화·재고 표기를 화면과 맞추는 일이 먼저입니다.</span><span class="en"><b>For axis 2, matching values matter more than adding markup.</b> Align the price, currency and availability you already publish before adding new schema.</span></li>
+      <li><span class="ko"><b>10문항은 20문항의 절반입니다.</b> 축마다 2문항만 공개했습니다. 전체 20문항·축별 점수·llms.txt 생성기·JSON-LD 6종 생성기는 유료 키트에 있습니다.</span><span class="en"><b>These ten are half of twenty.</b> Two per axis are public here; the full set, per-axis scoring, the llms.txt generator and six JSON-LD generators are in the paid toolkit.</span></li>
+    </ol>
+  </section>
+
+  <div class="ctas">
+    <article class="cta">
+      <h3>GEO Toolkit 2027</h3>
+      <p><span class="ko">20문항 자가진단(점수·약한 축·개선 3가지) + llms.txt 생성기 + JSON-LD 6종(Organization·WebSite·WebPage·Article·FAQPage·Product). 오프라인 HTML 1개, 한국어·영어·일본어 A4 가이드.</span><span class="en">The 20-question audit (score, weakest axis, top three fixes), the llms.txt generator and six JSON-LD generators. One offline HTML file with KR/EN/JP A4 guides.</span></p>
+      <p class="price">USD 19 · Gumroad</p>
+      <a class="btn" href="https://snskwave.gumroad.com/l/geo-toolkit-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=geo_selfcheck" target="_blank" rel="noopener"><span class="ko">GEO Toolkit 보기 ↗</span><span class="en">See the GEO Toolkit ↗</span></a>
+    </article>
+    <article class="cta">
+      <h3>All-in-One Business OS Bundle 2027</h3>
+      <p><span class="ko">GEO Toolkit을 포함해 1인 스튜디오의 업무 7개를 오프라인 HTML 런처 하나에 담았습니다. 인보이스·쇼츠 스크립트·핸드오프·런치 오딧·구독 지표·클라이언트 포털·AI ROI.</span><span class="en">Includes the GEO Toolkit plus six more studio apps — invoicing, shorts scripts, handoff, launch audit, subscription metrics, client portal and AI ROI — in one launcher file.</span></p>
+      <p class="price">USD 49 Solo · USD 79 Team</p>
+      <a class="btn ghost" href="https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=geo_selfcheck" target="_blank" rel="noopener"><span class="ko">번들 7개 앱 구성 보기 ↗</span><span class="en">See the seven-app bundle ↗</span></a>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Monoframe Studio · <a href="index.html">se5139.github.io/monoframe-studio</a></span>
+    <span>snsk5139@gmail.com</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var qs = document.querySelectorAll('.seg');
+  var state = {};
+  var el = function(id){ return document.getElementById(id); };
+  var lang = function(){ return document.documentElement.lang === 'en' ? 'en' : 'ko'; };
+
+  var AX = [
+    {ko:'01 · 인용 가능성', en:'01 · Citable content'},
+    {ko:'02 · 구조화 데이터', en:'02 · Structured data'},
+    {ko:'03 · 크롤링', en:'03 · Crawling'},
+    {ko:'04 · 신뢰', en:'04 · Trust'},
+    {ko:'05 · 엔티티 일관성', en:'05 · Entity consistency'}
+  ];
+  var QAX = {q1:0, q2:0, q3:1, q4:1, q5:2, q6:2, q7:3, q8:3, q9:4, q10:4};
+
+  /* pri: 낮을수록 먼저 고칠 것. 크롤링(5·6) → 구조화 데이터(3·4) → 요약 파일(10) → 문장(1·2) → 표기·신뢰(9·7·8) */
+  var FIX = {
+    q5: {pri:1,
+      ko:{t:'robots.txt에서 AI 크롤러를 여세요',
+          b:'최상위 경로의 robots.txt에서 AI 봇을 막는 규칙을 지웁니다. 전면 허용이면 `User-agent: * / Allow: /` 로 충분한 경우가 많지만, 봇별 규칙을 쓰는 사이트는 아래처럼 명시합니다.',
+          c:'User-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nSitemap: https://example.com/sitemap.xml'},
+      en:{t:'Open robots.txt to AI crawlers',
+          b:'Remove rules that block AI bots at the site root. A blanket allow is often enough; sites with per-bot rules can state them explicitly.',
+          c:'User-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nSitemap: https://example.com/sitemap.xml'}},
+    q6: {pri:2,
+      ko:{t:'본문을 서버 응답 HTML에 두세요',
+          b:'`curl -sL 주소 | head -100` 으로 본문이 안 보이면, 그 페이지는 자바스크립트 없이 읽히지 않습니다. 핵심 페이지 1개부터 정적 HTML로 내보내거나 SSR/프리렌더를 붙이세요. 확인은 브라우저 자바스크립트 끄기로도 됩니다.',
+          c:'curl -sL https://example.com/product/1 | head -100\n# 본문 텍스트가 그대로 보이면 통과'},
+      en:{t:'Put the body in the server response',
+          b:'If `curl -sL URL | head -100` shows no body text, the page cannot be read without JavaScript. Start with one key page: static HTML, SSR or prerender. Disabling JavaScript in a browser works as a check too.',
+          c:'curl -sL https://example.com/product/1 | head -100\n# body text visible = pass'}},
+    q3: {pri:3,
+      ko:{t:'Organization JSON-LD를 넣으세요',
+          b:'모든 페이지(또는 최소 홈)에 아래 블록 하나를 넣고 값을 실제 값으로 바꿉니다. 이름은 사이트 title·푸터와 같은 표기로 맞춥니다.',
+          c:'<script type="application/ld+json">\n{"@context":"https://schema.org","@type":"Organization",\n "name":"브랜드명","url":"https://example.com",\n "logo":"https://example.com/logo.png","email":"you@example.com"}\n<\/script>'},
+      en:{t:'Add Organization JSON-LD',
+          b:'Put one block on every page (at least the home page) and replace the values with your own. Keep the name identical to your title and footer.',
+          c:'<script type="application/ld+json">\n{"@context":"https://schema.org","@type":"Organization",\n "name":"Brand name","url":"https://example.com",\n "logo":"https://example.com/logo.png","email":"you@example.com"}\n<\/script>'}},
+    q4: {pri:4,
+      ko:{t:'Offer 가격을 화면 값과 일치시키세요',
+          b:'화면에 19,000원이라 써 놓고 스키마 price가 19로 되어 있으면 신뢰 신호가 상쇄됩니다. 통화·가격·재고·URL 네 값을 화면과 같은 문자열로 맞춥니다.',
+          c:'{"@context":"https://schema.org","@type":"Product","name":"상품명",\n "offers":{"@type":"Offer","price":"19000","priceCurrency":"KRW",\n  "availability":"https://schema.org/InStock",\n  "url":"https://example.com/product/1"}}'},
+      en:{t:'Make the Offer price match the page',
+          b:'A page showing $19 while the schema says 19.00 in another currency cancels its own trust signal. Align currency, price, availability and URL with the visible values.',
+          c:'{"@context":"https://schema.org","@type":"Product","name":"Product name",\n "offers":{"@type":"Offer","price":"19.00","priceCurrency":"USD",\n  "availability":"https://schema.org/InStock",\n  "url":"https://example.com/product/1"}}'}},
+    q10: {pri:5,
+      ko:{t:'llms.txt를 최상위 경로에 두세요',
+          b:'가격·라이선스·연락·주요 페이지를 한 파일에 요약합니다. 아래 6줄에서 시작해 사실만 적고, 없는 것은 약속하지 않습니다.',
+          c:'# 브랜드명\n> 무엇을 누구에게 파는지 한 문장\n\n## 주요 페이지\n- 홈: https://example.com/\n- 가격: https://example.com/pricing\n\n## 연락\n- you@example.com'},
+      en:{t:'Serve llms.txt at the site root',
+          b:'One file summarising price, licence, contact and key pages. Start with these six lines; state only facts.',
+          c:'# Brand name\n> One sentence on what you sell and to whom\n\n## Key pages\n- Home: https://example.com/\n- Pricing: https://example.com/pricing\n\n## Contact\n- you@example.com'}},
+    q1: {pri:6,
+      ko:{t:'첫 화면 문장을 한 줄로 압축하세요',
+          b:'첫 화면 최상단에 `○○는 ○○를 위한 ○○입니다.` 한 문장을 넣고, 그 아래에 근거 2~3문장을 둡니다. 형용사보다 대상·결과를 씁니다.',
+          c:'예: “Monoframe Studio는 1인 사업자를 위한 오프라인 HTML 도구 36종을 만듭니다.”'},
+      en:{t:'Compress the first screen to one sentence',
+          b:'Put `X makes Y for Z.` at the top of the page, then two or three supporting sentences. Prefer audience and outcome over adjectives.',
+          c:'Example: “Monoframe Studio makes offline HTML tools for one-person businesses.”'}},
+    q2: {pri:7,
+      ko:{t:'가격·조건을 본문 텍스트로도 남기세요',
+          b:'이미지·표 안에만 있는 값은 읽히지 않을 수 있습니다. `가격: 19,000원 / 대상: 1인 사업자 / 지원: 한국어·영어` 처럼 한 줄씩 본문에 추가합니다.',
+          c:'가격: 19,000원\n대상: 1인 사업자·프리랜서\n지원: 한국어 · English · 日本語\n환불: 다운로드 후 제한'},
+      en:{t:'Repeat price and terms as page text',
+          b:'Values that exist only inside an image or table may not be read. Add one line each as body text.',
+          c:'Price: USD 19\nFor: one-person businesses and freelancers\nLanguages: Korean, English, Japanese\nRefunds: limited after download'}},
+    q9: {pri:8,
+      ko:{t:'이름 표기를 한 문자열로 통일하세요',
+          b:'title·og:site_name·Organization name·푸터를 같은 표기로 맞춥니다. 한글·영문 병기는 `(Korean: …)`처럼 한 번만 씁니다.',
+          c:'title: 브랜드명 — 한 줄 설명\nog:site_name: 브랜드명\nOrganization.name: 브랜드명\nfooter: 브랜드명 (Korean: 브랜드명)'},
+      en:{t:'Unify the name to one string',
+          b:'Make title, og:site_name, Organization name and footer identical. Add a transliteration once, in parentheses.',
+          c:'title: Brand — one-line description\nog:site_name: Brand\nOrganization.name: Brand\nfooter: Brand (Korean: …)'}},
+    q7: {pri:9,
+      ko:{t:'연락처·환불·약관 링크 3개를 살아 있게',
+          b:'푸터에 사업자명·연락 이메일·환불/이용약관 링크를 넣고 실제로 열리는지 확인합니다. 값이 비어 있는 페이지는 없는 것과 같습니다.',
+          c:'푸터: 상호 · 대표 이메일 · [이용약관] · [환불 정책]  → 3개 모두 200 확인'},
+      en:{t:'Keep contact, refund and terms links alive',
+          b:'Footer: business name, contact email, refund and terms links, each verified to open. An empty page is the same as no page.',
+          c:'Footer: business name · contact email · [Terms] · [Refund policy] → all three return 200'}},
+    q8: {pri:10,
+      ko:{t:'외부 프로필의 표기를 페이지와 맞추세요',
+          b:'지도 프로필·SNS·마켓 프로필의 상호·주소·소개를 페이지와 같은 문장으로 맞춥니다. 다른 표기는 기계에게 다른 회사입니다.',
+          c:'확인 목록: 지도 프로필 · 인스타그램 · 마켓 셀러 소개 · 뉴스레터 소개문'},
+      en:{t:'Match outside profiles to the page',
+          b:'Align map listing, social profiles and marketplace blurbs to the same name, address and sentence. A different spelling reads as a different company.',
+          c:'Check: map listing · Instagram · marketplace seller page · newsletter blurb'}}
+  };
+
+  var FILL = [
+    {ko:{t:'인용 문장을 다듬으세요', b:'기본기는 통과했습니다. 이제 첫 문단을 40자 이내 한 문장 + 근거 2~3문장으로 다듬고, 가격·조건 문장을 그 아래에 모읍니다.'},
+     en:{t:'Refine the sentences that get quoted', b:'The basics pass. Now cut the first paragraph to one sentence under ~25 words with two or three supporting sentences, and group price and terms just below.'}},
+    {ko:{t:'4주 뒤 같은 10문항으로 다시 재세요', b:'고친 날짜와 점수를 적어 두고, 같은 질문·같은 화면으로 4주 뒤 재측정합니다. 변화는 점수가 아니라 답이 바뀐 문항으로 봅니다.'},
+     en:{t:'Re-run the same ten questions in four weeks', b:'Record the date and score, then re-measure with the same questions and viewport. Track which answers changed, not just the number.'}},
+    {ko:{t:'20문항 전체판으로 축별 점수를 보세요', b:'공개하지 않은 나머지 10문항에는 축별 세부 점수와 llms.txt·JSON-LD 생성기가 붙습니다. 지금 점수가 80 이상이면 여기서 멈춰도 됩니다.'},
+     en:{t:'See per-axis scoring in the full 20-question set', b:'The other ten questions come with per-axis scoring plus the llms.txt and JSON-LD generators. Above 80, you can stop here.'}}
+  ];
+
+  function pct(v, total){ return total ? Math.round(v / total * 100) : 0; }
+
+  function gradeText(score){
+    var L = lang();
+    if (score === 100) return L === 'en' ? 'A+ — all ten pass, machine-readable base complete' : 'A+ — 10문항 전부 통과, 기계 판독 기본기 완료';
+    if (score >= 80) return L === 'en' ? 'A — basics pass, refine the sentences' : 'A — 기본기 통과, 문장을 다듬을 단계';
+    if (score >= 50) return L === 'en' ? 'B — fix the two weakest axes first' : 'B — 약한 축 2개부터 고치세요';
+    if (score >= 20) return L === 'en' ? 'C — large structural gap' : 'C — 구조 공백이 큽니다';
+    return L === 'en' ? 'D — hard to be cited as it stands' : 'D — 지금 상태로는 인용되기 어렵습니다';
+  }
+
+  function gradeClass(score){
+    if (score === 100) return 'grade a';
+    if (score >= 80) return 'grade a';
+    if (score >= 50) return 'grade b';
+    return 'grade c';
+  }
+
+  function render(){
+    var L = lang();
+    var answered = 0, score = 0;
+    var axScore = [0, 0, 0, 0, 0], axMax = [20, 20, 20, 20, 20];
+    var noList = [];
+
+    qs.forEach(function(seg){
+      var id = seg.getAttribute('data-q');
+      var v = state[id];
+      if (v === 'y' || v === 'n'){
+        answered++;
+        if (v === 'y'){ score += 10; axScore[QAX[id]] += 10; }
+        else { noList.push(id); }
+      }
+    });
+
+    el('score').textContent = score;
+    var g = el('grade');
+    g.className = gradeClass(score);
+    g.textContent = answered === 0 ? (L === 'en' ? 'Answer the ten questions' : '10문항에 답해 주세요') : gradeText(score);
+    el('prog').textContent = L === 'en'
+      ? answered + ' of 10 answered — the score updates as you answer'
+      : '10문항 중 ' + answered + '문항 답함 — 답할 때마다 갱신';
+
+    for (var i = 0; i < 5; i++){
+      var row = document.querySelector('.ax[data-ax="' + i + '"]');
+      if (!row) continue;
+      var nameEl = row.querySelector('[data-n="' + i + '"]');
+      var valEl = row.querySelector('[data-v="' + i + '"]');
+      var barEl = row.querySelector('.abar i');
+      if (nameEl) nameEl.textContent = AX[i][L];
+      if (valEl) valEl.textContent = axScore[i] + ' / ' + axMax[i];
+      if (barEl){
+        barEl.style.width = pct(axScore[i], axMax[i]) + '%';
+        barEl.className = axScore[i] >= 20 ? '' : (axScore[i] >= 10 ? 'mid' : 'low');
+      }
+    }
+
+    noList.sort(function(a, b){ return FIX[a].pri - FIX[b].pri; });
+    var picks = noList.slice(0, 3);
+    if (answered < 10 && picks.length === 0) picks.push('unanswered');
+    if (answered < 10 && picks.length < 3) picks.push('unanswered');
+    var fi = 0;
+    while (picks.length < 3){ picks.push('fill' + fi); fi++; }
+
+    var ol = el('presList');
+    while (ol.firstChild) ol.removeChild(ol.firstChild);
+    picks.forEach(function(key){
+      var d;
+      if (key === 'unanswered'){
+        d = L === 'en'
+          ? {t: (10 - answered) + ' questions still unanswered', b: 'Answer the rest and this list re-orders itself — the crawl answers carry the most weight.'}
+          : {t: '남은 ' + (10 - answered) + '문항', b: '남은 문항에 답하면 이 목록이 다시 정렬됩니다. 크롤링(3번 축) 답이 가장 큰 비중을 차지합니다.'};
+      } else if (key.indexOf('fill') === 0){
+        d = FILL[parseInt(key.replace('fill', ''), 10)][L];
+      } else {
+        d = FIX[key][L];
+      }
+      if (!d) return;
+      var li = document.createElement('li');
+      if (key === 'unanswered') li.style.borderStyle = 'dashed';
+      var b = document.createElement('b');
+      b.textContent = d.t;
+      li.appendChild(b);
+      var p = document.createElement('p');
+      p.style.margin = '0';
+      p.textContent = d.b;
+      li.appendChild(p);
+      if (d.c){
+        var pre = document.createElement('pre');
+        var code = document.createElement('code');
+        code.textContent = d.c;
+        pre.appendChild(code);
+        li.appendChild(pre);
+      }
+      ol.appendChild(li);
+    });
+  }
+
+  qs.forEach(function(seg){
+    seg.querySelectorAll('button').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var id = seg.getAttribute('data-q');
+        var v = btn.getAttribute('data-v');
+        state[id] = v;
+        seg.querySelectorAll('button').forEach(function(x){
+          x.setAttribute('aria-pressed', x === btn ? 'true' : 'false');
+        });
+        render();
+      });
+    });
+  });
+
+  el('resetBtn').addEventListener('click', function(){
+    state = {};
+    qs.forEach(function(seg){
+      seg.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', 'false'); });
+    });
+    el('copyNote').textContent = '';
+    render();
+  });
+
+  el('copyBtn').addEventListener('click', function(){
+    var L = lang();
+    var answered = 0, score = 0, miss = [];
+    qs.forEach(function(seg){
+      var id = seg.getAttribute('data-q'), v = state[id];
+      if (v === 'y' || v === 'n'){ answered++; if (v === 'y') score += 10; else miss.push(id); }
+    });
+    miss.sort(function(a, b){ return FIX[a].pri - FIX[b].pri; });
+    var lines = [];
+    lines.push(L === 'en' ? 'Monoframe Studio — AI-search citation self-check' : 'Monoframe Studio — AI 검색 인용 10문항 자가진단');
+    lines.push((L === 'en' ? 'Score: ' : '점수: ') + score + ' / 100 (' + answered + '/10)');
+    lines.push((L === 'en' ? 'Grade: ' : '등급: ') + (answered === 0 ? '—' : gradeText(score)));
+    lines.push(L === 'en' ? 'Fixes, in order:' : '처방 순서:');
+    miss.slice(0, 3).forEach(function(k, idx){ lines.push(' ' + (idx + 1) + '. ' + FIX[k][L].t); });
+    var text = lines.join('\n');
+    var done = function(ok){
+      el('copyNote').textContent = ok
+        ? (L === 'en' ? 'Copied to the clipboard.' : '결과를 클립보드에 복사했습니다.')
+        : (L === 'en' ? 'Copy blocked by the browser — select the text above manually.' : '브라우저가 복사를 막았습니다. 화면의 결과를 직접 선택해 주세요.');
+    };
+    try{
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(false); });
+      } else { done(false); }
+    }catch(e){ done(false); }
+  });
+
+  document.querySelectorAll('.langs button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var l = b.getAttribute('data-lang');
+      document.documentElement.lang = l;
+      document.querySelectorAll('.langs button').forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      render();
+    });
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

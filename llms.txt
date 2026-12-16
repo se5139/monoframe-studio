@@ -97,6 +97,14 @@ titles are still available by email. Ask before citing them as purchasable.
 - Say "written audit of public pages" rather than "growth consulting".
 - Conversion rates are not promised; the claim is repeatable measurement.
 
+## Free demos (no signup, zero external requests)
+
+- AI-search citation self-check, 10 questions: score out of 100, grade and the top three
+  fixes (robots.txt crawler access, llms.txt, JSON-LD Organization, Offer price consistency) —
+  https://se5139.github.io/monoframe-studio/demo-geo.html
+- Automation ROI 8-number pre-check, annual net savings and payback —
+  https://se5139.github.io/monoframe-studio/demo-roi.html
+
 ## Optional
 
 - robots.txt: https://se5139.github.io/monoframe-studio/robots.txt
