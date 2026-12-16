@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>무료 체험 — 콘텐츠 퍼널·RPM 1분 진단 · Monoframe Studio</title>
+<meta name="description" content="노출·클릭률·무료체험 시작률·구매율·객단가·광고 RPM·운영비를 넣으면 노출→클릭→무료체험→구매 네 단계 인원, 블렌디드 RPM(노출 1,000회당 수익), 손익분기 RPM, 월 순이익이 바로 나옵니다. 단계별 100점 진단과 고칠 순서 3가지, A4 리포트까지. 가입 없이 브라우저에서만 동작합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monoframe Studio">
+<meta property="og:title" content="Free demo — content funnel and RPM check">
+<meta property="og:description" content="Impressions, click rate, free-trial start rate, trial-to-paid rate, order value, ad RPM and running cost in; the people at each of the four stages, blended RPM per 1,000 impressions, break-even RPM, profit and ROI out — scored out of 100 with three fixes and an A4 report. Runs offline in your browser.">
+<meta property="og:url" content="https://se5139.github.io/monoframe-studio/demo-funnel.html">
+<link rel="canonical" href="https://se5139.github.io/monoframe-studio/demo-funnel.html">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://se5139.github.io/monoframe-studio/demo-funnel.html",
+      "url": "https://se5139.github.io/monoframe-studio/demo-funnel.html",
+      "name": "콘텐츠 퍼널·RPM 1분 진단 — 무료 체험 (Monoframe Studio)",
+      "inLanguage": "ko",
+      "isPartOf": {"@id": "https://se5139.github.io/monoframe-studio/#website"},
+      "description": "A free content-funnel and RPM diagnostic: impressions, click rate, free-trial start rate, trial-to-paid rate, order value, ad RPM and running cost produce the people at each stage, blended RPM per 1,000 impressions, break-even RPM, profit and ROI, scored out of 100 with an A4 report."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Monoframe Studio", "item": "https://se5139.github.io/monoframe-studio/"},
+        {"@type": "ListItem", "position": 2, "name": "Free demo — content funnel and RPM", "item": "https://se5139.github.io/monoframe-studio/demo-funnel.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What counts as an impression in this calculator?",
+          "acceptedAnswer": {"@type": "Answer", "text": "One impression is one time a thumbnail, a search result or a page card was shown, whether or not it was watched. On YouTube that is 'impressions' in the reach figures; on a blog it is a listing or feed view. Clicks are the people who acted on that impression, so the click rate is impressions to clicks, not views to clicks."}
+        },
+        {
+          "@type": "Question",
+          "name": "Is RPM the same as the ad RPM I type in?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. The figure you type is the ad RPM, what advertising alone pays per 1,000 impressions. The blended RPM the page returns adds product sales from the free trial funnel to that advertising revenue and divides the total by impressions, so it is the number to compare with your cost of production."}
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between this free demo and the paid app?",
+          "acceptedAnswer": {"@type": "Answer", "text": "This free page scores one funnel out of 100 and returns three fixes. Content Velocity & Funnel OS 2027, included in the All-in-One Business OS Bundle 2027 ($49), splits revenue by long-form, Shorts and blog RPM, builds a weekly production split and stores scenarios across sessions."}
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "Monoframe Studio All-in-One Business OS Bundle 2027",
+      "description": "One HTML launcher file embedding seven offline business apps for a one-person studio, including content funnel and RPM modelling.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Shorts Script OS 2027",
+      "description": "Offline HTML app: eight hook patterns, three-language scripts, subtitle cues and a retention check for short-form video.",
+      "brand": {"@type": "Brand", "name": "Monoframe Studio"},
+      "offers": {
+        "@type": "Offer",
+        "price": "19.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://snskwave.gumroad.com/l/shorts-script-os-2027"
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0a0a0b; --ink-2:#111113; --line:#26262a; --line-soft:#1b1b1f;
+    --paper:#f2efe7; --muted:#a9a49a; --muted-2:#7d7971;
+    --brass:#c9b48b; --sage:#93b0a2; --clay:#d79a90; --max:1060px;
+    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Apple SD Gothic Neo","Batang","바탕",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","Yu Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--paper);text-decoration:none}
+  a:hover{color:var(--brass)}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.site{border-bottom:1px solid var(--line-soft);background:var(--ink)}
+  .bar{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);letter-spacing:.14em;font-size:.8rem;
+    text-transform:uppercase}
+  .brand .mark{width:26px;height:26px;border:1px solid var(--brass);display:grid;place-items:center;
+    font-family:var(--serif);font-size:.7rem;color:var(--brass)}
+  .back{margin-left:auto;font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+  .langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px}
+  .langs button{appearance:none;background:transparent;border:0;color:var(--muted);font:inherit;font-size:.72rem;
+    letter-spacing:.08em;padding:.32rem .6rem;border-radius:999px;cursor:pointer}
+  .langs button[aria-pressed="true"]{background:var(--paper);color:#111}
+  .kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);
+    display:flex;align-items:center;gap:.7rem;margin:0 0 1rem}
+  .kicker::after{content:"";height:1px;background:var(--line);flex:1;max-width:120px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.12;margin:0}
+  h1{font-size:clamp(1.9rem,4.6vw,3rem)}
+  h2{font-size:clamp(1.24rem,2.3vw,1.6rem)}
+  h3{font-size:1rem;letter-spacing:0;font-family:var(--sans);font-weight:600}
+  p{margin:0}
+  .lead{color:var(--muted);font-size:1.02rem;max-width:66ch;margin-top:1rem}
+  main{padding:3.2rem 0 4rem}
+  .calc{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;margin-top:2.4rem;align-items:start}
+  @media (max-width:900px){.calc{grid-template-columns:1fr}}
+  .card{background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0}
+  .card.out{position:sticky;top:16px}
+  @media (max-width:900px){.card.out{position:static}}
+  .card h2{margin-bottom:.9rem}
+  .note{font-size:.74rem;color:var(--muted-2);margin-top:.9rem;max-width:62ch}
+  .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:1.1rem}
+  .btn{display:inline-block;background:var(--brass);color:#15130f;border-radius:999px;padding:.62rem 1.15rem;
+    font-size:.85rem;font-weight:600;letter-spacing:.02em;border:1px solid var(--brass);cursor:pointer;font-family:inherit}
+  .btn:hover{color:#15130f;filter:brightness(1.06)}
+  .btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+  .btn.ghost:hover{color:var(--paper);border-color:var(--muted-2)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:.2rem}
+  @media (max-width:600px){.row{grid-template-columns:1fr}}
+  label{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted-2);margin-bottom:.35rem}
+  input[type="number"]{width:100%;font:inherit;font-size:.92rem;color:var(--paper);background:#0d0d0f;
+    border:1px solid var(--line);border-radius:8px;padding:.55rem .65rem;min-width:0;
+    font-variant-numeric:tabular-nums}
+  input[type="number"]:focus{border-color:var(--brass);outline:none}
+  .unit{position:relative;display:block}
+  .unit input{padding-left:1.6rem}
+  .unit::before{content:"₩";position:absolute;left:.62rem;top:50%;transform:translateY(-50%);
+    font-size:.86rem;color:var(--muted-2);pointer-events:none}
+  html[lang="en"] .unit::before{content:"$"}
+  .field{margin-top:1rem;min-width:0}
+  .sub-h{margin:1.5rem 0 .2rem;padding-top:1.15rem;border-top:1px solid var(--line-soft);
+    font-family:var(--serif);font-size:1.02rem;font-weight:400;display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap}
+  .sub-h span.hint{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--muted-2);text-transform:uppercase}
+  .out .big{font-family:var(--serif);font-size:clamp(2.4rem,6vw,3.4rem);line-height:1;color:var(--paper);
+    font-variant-numeric:tabular-nums}
+  .out .big small{font-size:.32em;color:var(--muted-2);font-family:var(--mono);letter-spacing:.06em}
+  .grade{display:inline-block;margin:.7rem 0 .2rem;padding:.28rem .7rem;border-radius:999px;font-size:.78rem;
+    border:1px solid var(--sage);color:var(--sage)}
+  .grade.warn{border-color:var(--brass);color:var(--brass)}
+  .grade.bad{border-color:#b8695e;color:var(--clay)}
+  .axes{margin-top:1.1rem;display:grid;gap:8px}
+  .ax{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:.76rem;min-width:0}
+  .ax .n{color:var(--muted);overflow-wrap:anywhere}
+  .ax .v{font-family:var(--mono);color:var(--paper);font-variant-numeric:tabular-nums}
+  .abar{grid-column:1/-1;height:4px;background:#1b1b1f;border-radius:999px;overflow:hidden}
+  .abar i{display:block;height:100%;width:0;background:var(--brass);border-radius:999px;transition:width .18s ease}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:1.15rem;
+    border-top:1px solid var(--line-soft);padding-top:1rem}
+  .tile{border:1px solid var(--line-soft);border-radius:8px;padding:.55rem .6rem;min-width:0}
+  .tile b{display:block;font-family:var(--mono);font-size:.9rem;font-weight:500;font-variant-numeric:tabular-nums;
+    overflow-wrap:anywhere}
+  .tile span{font-size:.68rem;color:var(--muted-2)}
+  .verdict{margin-top:.9rem;font-size:.82rem;color:var(--brass)}
+  .verdict b{color:var(--paper);font-weight:600}
+  .pres{margin-top:1.4rem;border-top:1px solid var(--line-soft);padding-top:1rem}
+  .pres h3{margin-bottom:.5rem}
+  .pres ol{padding-left:1.1rem;margin:0;color:var(--muted);font-size:.82rem}
+  .pres li{margin:.5rem 0;overflow-wrap:anywhere}
+  .pres li b{color:var(--paper);font-weight:600}
+  section.scale{margin-top:2.4rem}
+  .tbl-wrap{margin-top:1rem;border:1px solid var(--line);border-radius:10px;overflow-x:auto;background:var(--ink-2)}
+  .fn{margin-top:1rem;border:1px solid var(--line);border-radius:10px;background:var(--ink-2);padding:18px}
+  .fnrow{display:grid;grid-template-columns:130px 1fr;gap:4px 14px;align-items:center;padding:.5rem 0;
+    border-bottom:1px solid var(--line-soft);min-width:0}
+  .fnrow:last-child{border-bottom:0}
+  .fnrow .nm{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;color:var(--muted)}
+  .fnrow .vl{font-family:var(--mono);font-size:.78rem;color:var(--paper);font-variant-numeric:tabular-nums;
+    display:flex;gap:.7rem;flex-wrap:wrap;justify-content:space-between}
+  .fbar{grid-column:1/-1;height:10px;background:#17171a;border-radius:3px;overflow:hidden}
+  .fbar i{display:block;height:100%;background:var(--brass);opacity:.8;transition:width .18s ease}
+  .fnrow.k2 .fbar i{background:var(--sage)}
+  .fnrow.k3 .fbar i{background:#b9a06a}
+  .fnrow.k4 .fbar i{background:var(--clay)}
+  .report{margin-top:2.7rem;background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:24px}
+  .report .rhead{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;
+    border-bottom:1px solid var(--line);padding-bottom:14px}
+  .report .rhead h2{font-family:var(--serif);font-size:1.15rem}
+  .report .rhead .rn{font-size:.76rem;color:var(--muted-2);font-family:var(--mono);letter-spacing:.06em}
+  .report .rbig{display:flex;align-items:baseline;gap:12px}
+  .report .rbig b{font-family:var(--serif);font-size:2.1rem;font-weight:400;font-variant-numeric:tabular-nums}
+  .report .rbig span{font-family:var(--mono);font-size:.72rem;color:var(--muted-2)}
+  .report h3{margin:1.4rem 0 .5rem;font-family:var(--serif);font-weight:400;font-size:1rem}
+  table{width:100%;border-collapse:collapse;font-size:.8rem;table-layout:fixed}
+  th,td{text-align:left;padding:.42rem .5rem;border-bottom:1px solid var(--line-soft);vertical-align:top;
+    overflow-wrap:anywhere}
+  th{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-2);
+    font-weight:500}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .rlist{padding-left:1.1rem;margin:0;font-size:.82rem;color:var(--muted)}
+  .rlist li{margin:.4rem 0;overflow-wrap:anywhere}
+  .rlist li b{color:var(--paper)}
+  .how{margin-top:2.7rem}
+  .how ol{padding-left:1.2rem;color:var(--muted);font-size:.9rem;max-width:74ch}
+  .how li{margin:.35rem 0}
+  .how b{color:var(--paper);font-weight:600}
+  .how code{font-family:var(--mono);font-size:.8rem;color:#cfc9bd;background:#0d0d0f;border:1px solid #202024;
+    border-radius:4px;padding:.05rem .3rem;overflow-wrap:anywhere}
+  .ctas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:2.4rem}
+  @media (max-width:760px){.ctas{grid-template-columns:1fr}}
+  .cta{border:1px solid var(--line);border-radius:10px;padding:20px;background:var(--ink-2);display:flex;
+    flex-direction:column;gap:10px;min-width:0}
+  .cta h3{font-family:var(--serif);font-size:1.02rem;font-weight:400;color:var(--paper)}
+  .cta p{color:var(--muted);font-size:.84rem}
+  .cta .price{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;color:var(--brass)}
+  .cta .btn{align-self:flex-start;margin-top:auto}
+  footer{border-top:1px solid var(--line);padding:1.6rem 0 2.4rem;color:var(--muted-2);font-size:.78rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  .en{display:none}
+  html[lang="en"] .en{display:inline}
+  html[lang="en"] .ko{display:none}
+  @page{size:A4;margin:11mm}
+  @media print{
+    body{background:#fff;color:#000;font-size:9.4pt;line-height:1.36}
+    .noprint,header.site,footer,.ctas,.how,section.scale{display:none!important}
+    main{padding:0}
+    .wrap{max-width:none;padding:0}
+    .report{background:#fff;border:0;border-radius:0;padding:0;margin:0}
+    .report .rhead{border-bottom:1px solid #444;padding-bottom:6px}
+    h1,h2,h3,.report .rhead h2,.report .rbig b{color:#000}
+    .report .rbig span,.report .rhead .rn,th{color:#333}
+    th,td{border-bottom:1px solid #bbb}
+    .rlist{color:#000}
+    a{color:#000;text-decoration:none}
+    tr{page-break-inside:avoid}
+    .report h3{margin:.55rem 0 .22rem;font-size:10.2pt}
+    .report .rbig b{font-size:18pt}
+    .rlist{font-size:8.6pt}
+    .rlist li{margin:.14rem 0}
+    th,td{padding:.16rem .34rem;font-size:8.2pt}
+    .note{font-size:7.2pt;margin-top:.35rem}
+  }
+</style>
+</head>
+<body>
+<header class="site noprint">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mark">MF</span> Monoframe Studio</a>
+    <span class="back"><a href="index.html"><span class="ko">← 랜딩으로</span><span class="en">← Back to landing</span></a></span>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker noprint"><span class="ko">무료 체험 · 가입 없음 · 저장 없음</span><span class="en">Free demo · no signup · nothing saved</span></p>
+  <h1 class="noprint"><span class="ko">콘텐츠 퍼널, 어디서 새고 있나요?<br>1분이면 단계별 인원과 RPM이 나옵니다.</span><span class="en">Where does your content funnel leak?<br>A minute gives you each stage and your RPM.</span></h1>
+  <p class="lead noprint"><span class="ko">노출수·클릭률·무료체험 시작률·구매율·객단가·광고 RPM·운영비, 일곱 개만 넣으면 <b>노출→클릭→무료체험→구매</b> 네 단계의 인원과 <b>블렌디드 RPM(노출 1,000회당 수익)</b>·<b>손익분기 RPM</b>·<b>월 순이익</b>이 바로 나옵니다. 세 단계 100점 진단과 고칠 순서 3가지, A4 리포트까지. 브라우저에서만 계산하고 어디에도 전송하지 않습니다.</span><span class="en">Impressions, click rate, free-trial start rate, trial-to-paid rate, order value, ad RPM and running cost — seven inputs and you get the people at each of the four stages (impression, click, free trial, purchase), blended RPM per 1,000 impressions, break-even RPM and monthly profit, scored across three stages with three fixes in order and an A4 report. Computed in your browser only; nothing is sent anywhere.</span></p>
+
+  <div class="calc">
+    <form class="card noprint" id="funnelForm" novalidate aria-label="Content funnel and RPM diagnostic">
+      <h2><span class="ko">숫자 넣기</span><span class="en">Your numbers</span></h2>
+
+      <p class="sub-h"><span class="ko">도달</span><span class="en">Reach</span></p>
+      <div class="row">
+        <div class="field" style="margin-top:.2rem">
+          <label for="imp"><span class="ko">① 월 콘텐츠 노출수</span><span class="en">① Impressions / month</span></label>
+          <input id="imp" type="number" min="0" step="1000" value="90000" inputmode="numeric">
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="ctr"><span class="ko">② 노출→클릭률 (%)</span><span class="en">② Impression-to-click rate (%)</span></label>
+          <input id="ctr" type="number" min="0" max="100" step="0.1" value="2.1" inputmode="decimal">
+        </div>
+      </div>
+      <p class="note" style="margin-top:.6rem"><span class="ko">노출은 썸네일·검색 결과가 화면에 한 번 뜬 횟수입니다(조회수 아님). 클릭은 그 노출을 누른 사람입니다.</span><span class="en">One impression is one showing of a thumbnail or result, not a view. A click is a person who acted on that impression.</span></p>
+
+      <p class="sub-h"><span class="ko">무료체험</span><span class="en">Free trial</span></p>
+      <div class="row">
+        <div class="field" style="margin-top:.2rem">
+          <label for="trial"><span class="ko">③ 클릭→체험 시작률 (%)</span><span class="en">③ Click-to-trial start rate (%)</span></label>
+          <input id="trial" type="number" min="0" max="100" step="0.1" value="13" inputmode="decimal">
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="buy"><span class="ko">④ 체험→구매 전환율 (%)</span><span class="en">④ Trial-to-paid rate (%)</span></label>
+          <input id="buy" type="number" min="0" max="100" step="0.1" value="9" inputmode="decimal">
+        </div>
+      </div>
+      <p class="note" style="margin-top:.6rem"><span class="ko">③은 클릭한 사람 중 체험을 <b>시작한</b> 비율, ④는 체험을 시작한 사람 중 <b>결제한</b> 비율입니다. 둘을 곱하면 클릭→구매 전환율입니다.</span><span class="en">③ is the share of clickers who <b>start</b> a trial; ④ is the share of trial starters who <b>pay</b>. Their product is the click-to-purchase rate.</span></p>
+
+      <p class="sub-h"><span class="ko">돈</span><span class="en">Money</span></p>
+      <div class="row">
+        <div class="field" style="margin-top:.2rem">
+          <label for="aov"><span class="ko">⑤ 평균 판매 객단가</span><span class="en">⑤ Average order value</span></label>
+          <span class="unit"><input id="aov" type="number" min="0" step="100" value="69000" inputmode="decimal" aria-label="평균 판매 객단가"></span>
+        </div>
+        <div class="field" style="margin-top:.2rem">
+          <label for="adRpm"><span class="ko">⑥ 광고 RPM (노출 1,000회당)</span><span class="en">⑥ Ad RPM per 1,000 impressions</span></label>
+          <span class="unit"><input id="adRpm" type="number" min="0" step="10" value="1100" inputmode="decimal" aria-label="광고 RPM"></span>
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="cost"><span class="ko">⑦ 월 제작·운영비</span><span class="en">⑦ Monthly production cost</span></label>
+          <span class="unit"><input id="cost" type="number" min="0" step="10000" value="500000" inputmode="decimal" aria-label="월 제작·운영비"></span>
+        </div>
+      </div>
+      <p class="note" style="margin-top:.5rem"><span class="ko">⑥은 광고만으로 버는 노출 1,000회당 수익입니다. 광고가 없으면 0으로 두세요. ⑤는 실제 판매가를 넣으세요 — 번들 $49는 원화 약 69,000원입니다.</span><span class="en">⑥ is what advertising alone pays per 1,000 impressions; leave it at zero if you run no ads. Use your real sale price in ⑤ — the $49 bundle is about 69,000 won.</span></p>
+
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="resetBtn"><span class="ko">전체 초기화</span><span class="en">Clear all</span></button>
+      </div>
+      <noscript><p class="note">이 페이지의 계산은 자바스크립트로 동작합니다. 스크립트를 켜면 결과가 나옵니다. / The calculation needs JavaScript.</p></noscript>
+      <p class="note"><span class="ko">※ 예시값: 월 90,000노출 · 클릭률 2.1% · 체험 시작 13% · 구매 9% · 객단가 69,000원 · 광고 RPM 1,100원 · 운영비 500,000원.</span><span class="en">Sample: 90,000 impressions a month, a 2.1% click rate, 13% trial starts, 9% trial-to-paid, a 69,000 won order value, an ad RPM of 1,100 won and 500,000 won of running cost.</span></p>
+    </form>
+
+    <div class="card out noprint" aria-live="polite">
+      <h2><span class="ko">진단 점수</span><span class="en">Score</span></h2>
+      <p class="big"><span id="score">0</span> <small>/ 100</small></p>
+      <span class="grade" id="grade">—</span>
+      <div class="axes" id="axes">
+        <div class="ax"><span class="n"><span class="ko">도달 (노출→클릭)</span><span class="en">Reach (impression→click)</span></span><span class="v" id="axv0">0 / 30</span><span class="abar"><i></i></span></div>
+        <div class="ax"><span class="n"><span class="ko">체험 (클릭→체험)</span><span class="en">Trial (click→trial)</span></span><span class="v" id="axv1">0 / 30</span><span class="abar"><i></i></span></div>
+        <div class="ax"><span class="n"><span class="ko">구매 (체험→구매)</span><span class="en">Purchase (trial→paid)</span></span><span class="v" id="axv2">0 / 40</span><span class="abar"><i></i></span></div>
+      </div>
+      <div class="tiles">
+        <div class="tile"><b id="kClicks">—</b><span class="ko">월 클릭수</span><span class="en">Clicks / month</span></div>
+        <div class="tile"><b id="kTrials">—</b><span class="ko">체험 시작</span><span class="en">Trial starts</span></div>
+        <div class="tile"><b id="kPurch">—</b><span class="ko">구매</span><span class="en">Purchases</span></div>
+        <div class="tile"><b id="kRev">—</b><span class="ko">월 총매출</span><span class="en">Revenue / month</span></div>
+        <div class="tile"><b id="kRpm">—</b><span class="ko">블렌디드 RPM</span><span class="en">Blended RPM</span></div>
+        <div class="tile"><b id="kBeRpm">—</b><span class="ko">손익분기 RPM</span><span class="en">Break-even RPM</span></div>
+        <div class="tile"><b id="kProfit">—</b><span class="ko">월 순이익</span><span class="en">Profit / month</span></div>
+        <div class="tile"><b id="kRoi">—</b><span class="ko">ROI</span><span class="en">ROI</span></div>
+      </div>
+      <p class="verdict" id="verdict"></p>
+      <div class="pres">
+        <h3><span class="ko">고칠 순서 3가지</span><span class="en">Three fixes, in order</span></h3>
+        <ol id="presList"></ol>
+      </div>
+      <div class="btnrow">
+        <button class="btn ghost" type="button" id="printBtn"><span class="ko">A4로 인쇄·PDF 저장</span><span class="en">Print or save as A4 PDF</span></button>
+      </div>
+    </div>
+  </div>
+
+  <section class="scale noprint" id="fnSec" aria-labelledby="fn-h">
+    <p class="kicker"><span class="ko">퍼널 한눈에</span><span class="en">The funnel at a glance</span></p>
+    <h2 id="fn-h"><span class="ko">네 단계, 어디서 가장 많이 빠지는가</span><span class="en">Four stages — where the most people drop out</span></h2>
+    <div class="fn" id="fnRows">
+      <div class="fnrow"><span class="nm"><span class="ko">노출</span><span class="en">Impressions</span></span><span class="vl"><span id="f0v">—</span><span id="f0p">100%</span></span><span class="fbar"><i id="f0b" style="width:100%"></i></span></div>
+      <div class="fnrow k2"><span class="nm"><span class="ko">클릭</span><span class="en">Clicks</span></span><span class="vl"><span id="f1v">—</span><span id="f1p">—</span></span><span class="fbar"><i id="f1b" style="width:0%"></i></span></div>
+      <div class="fnrow k3"><span class="nm"><span class="ko">무료체험</span><span class="en">Free trial</span></span><span class="vl"><span id="f2v">—</span><span id="f2p">—</span></span><span class="fbar"><i id="f2b" style="width:0%"></i></span></div>
+      <div class="fnrow k4"><span class="nm"><span class="ko">구매</span><span class="en">Purchase</span></span><span class="vl"><span id="f3v">—</span><span id="f3p">—</span></span><span class="fbar"><i id="f3b" style="width:0%"></i></span></div>
+    </div>
+    <p class="note"><span class="ko">※ 막대 길이는 바로 위 단계 대비 남은 비율입니다. 오른쪽 %는 그 단계의 전환율(노출은 100%)입니다.</span><span class="en">Bar length is the share kept from the stage above; the % on the right is that stage's conversion rate (100% for impressions).</span></p>
+  </section>
+
+  <section class="scale noprint" id="sensSec" aria-labelledby="sens-h">
+    <p class="kicker"><span class="ko">단계 하나만 고치면</span><span class="en">Fix one stage</span></p>
+    <h2 id="sens-h"><span class="ko">각 단계를 기준선까지 올렸을 때의 RPM</span><span class="en">RPM if each stage reaches its benchmark</span></h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th><span class="ko">단계</span><span class="en">Stage</span></th>
+            <th class="num"><span class="ko">지금 → 기준선</span><span class="en">Now → benchmark</span></th>
+            <th class="num"><span class="ko">월 총매출</span><span class="en">Revenue / month</span></th>
+            <th class="num"><span class="ko">블렌디드 RPM</span><span class="en">Blended RPM</span></th>
+          </tr>
+        </thead>
+        <tbody id="sensBody"></tbody>
+      </table>
+    </div>
+    <p class="note"><span class="ko">※ 한 번에 한 단계만 기준선(클릭률 3.0% · 체험 시작 20% · 구매 15%)까지 올렸다고 가정합니다. 나머지 단계와 광고 RPM·운영비는 그대로입니다.</span><span class="en">One stage at a time is lifted to its benchmark (3.0% click rate, 20% trial starts, 15% trial-to-paid), with the other stages, ad RPM and running cost unchanged.</span></p>
+  </section>
+
+  <section class="report" id="report" aria-labelledby="rep-h">
+    <div class="rhead">
+      <div>
+        <p class="kicker" style="margin-bottom:.4rem"><span class="ko">진단 리포트</span><span class="en">Diagnostic report</span></p>
+        <h2 id="rep-h"><span class="ko">콘텐츠 퍼널 · 블렌디드 RPM 진단</span><span class="en">Content funnel and blended RPM</span></h2>
+        <p class="rn">Monoframe Studio · demo-funnel</p>
+      </div>
+      <div class="rbig"><b id="repScore">0</b><span>/ 100 · <span id="repGrade">—</span></span></div>
+    </div>
+
+    <h3><span class="ko">핵심 숫자</span><span class="en">Key numbers</span></h3>
+    <table>
+      <tbody id="repKpi"></tbody>
+    </table>
+
+    <h3><span class="ko">세 단계 점수</span><span class="en">Three stages</span></h3>
+    <table>
+      <thead>
+        <tr>
+          <th><span class="ko">단계</span><span class="en">Stage</span></th>
+          <th class="num"><span class="ko">점수</span><span class="en">Score</span></th>
+          <th><span class="ko">지금 값</span><span class="en">Current</span></th>
+          <th><span class="ko">만점 기준</span><span class="en">Full marks when</span></th>
+        </tr>
+      </thead>
+      <tbody id="repAxes"></tbody>
+    </table>
+
+    <h3><span class="ko">고칠 순서</span><span class="en">Fixes, in order</span></h3>
+    <ol class="rlist" id="repPres"></ol>
+
+    <p class="note"><span class="ko">가정: 노출·클릭률·체험 시작률·구매율·객단가·광고 RPM·운영비는 모두 입력값이며 실제 수익을 보장하지 않습니다. 세금·플랫폼 수수료·환불은 빼고 계산했습니다. 이 리포트는 브라우저에서만 계산되었고 서버로 전송된 값은 없습니다.</span><span class="en">Assumptions: every figure is your input and no revenue is guaranteed. Tax, platform fees and refunds are left out. This report was computed in the browser only; nothing was sent to a server.</span></p>
+  </section>
+
+  <section class="how noprint" aria-labelledby="how-h">
+    <p class="kicker"><span class="ko">이렇게 계산합니다</span><span class="en">How it is calculated</span></p>
+    <h2 id="how-h"><span class="ko">세 단계, 여섯 줄</span><span class="en">Three stages, six lines</span></h2>
+    <ol>
+      <li><span class="ko"><b>클릭</b> = <code>노출 × 클릭률</code> · <b>체험 시작</b> = <code>클릭 × 체험 시작률</code> · <b>구매</b> = <code>체험 × 구매율</code></span><span class="en"><b>Clicks</b> = <code>impressions × click rate</code> · <b>trial starts</b> = <code>clicks × trial rate</code> · <b>purchases</b> = <code>trials × paid rate</code></span></li>
+      <li><span class="ko"><b>상품 매출</b> = <code>구매 × 객단가</code> · <b>광고 매출</b> = <code>노출 ÷ 1,000 × 광고 RPM</code> · <b>총매출</b> = 둘의 합</span><span class="en"><b>Product revenue</b> = <code>purchases × order value</code> · <b>ad revenue</b> = <code>impressions ÷ 1,000 × ad RPM</code> · <b>total</b> = the sum</span></li>
+      <li><span class="ko"><b>블렌디드 RPM</b> = <code>총매출 ÷ 노출 × 1,000</code> — 노출 1,000회가 벌어다 준 돈입니다.</span><span class="en"><b>Blended RPM</b> = <code>total revenue ÷ impressions × 1,000</code> — what 1,000 impressions earned.</span></li>
+      <li><span class="ko"><b>손익분기 RPM</b> = <code>운영비 ÷ 노출 × 1,000</code>. 블렌디드 RPM이 이보다 낮으면 노출을 늘릴수록 손실도 늘어납니다.</span><span class="en"><b>Break-even RPM</b> = <code>cost ÷ impressions × 1,000</code>. Below it, more impressions mean more loss.</span></li>
+      <li><span class="ko"><b>ROI</b> = <code>(총매출 − 운영비) ÷ 운영비</code> · <b>노출→구매 전환율</b> = <code>구매 ÷ 노출</code></span><span class="en"><b>ROI</b> = <code>(revenue − cost) ÷ cost</code> · <b>impression-to-purchase rate</b> = <code>purchases ÷ impressions</code></span></li>
+      <li><span class="ko"><b>도달 축(30)</b> = <code>클릭률 ÷ 3.0% × 30</code> · <b>체험 축(30)</b> = <code>체험 시작률 ÷ 20% × 30</code> · <b>구매 축(40)</b> = <code>구매율 ÷ 15% × 40</code>, 각각 상한. 총점 85 A · 70 B · 50 C. <b>저장은 없습니다.</b></span><span class="en"><b>Reach (30)</b> = <code>click rate ÷ 3.0% × 30</code> · <b>trial (30)</b> = <code>trial rate ÷ 20% × 30</code> · <b>purchase (40)</b> = <code>paid rate ÷ 15% × 40</code>, each capped. Total: A from 85, B from 70, C from 50. <b>Nothing is stored.</b></span></li>
+    </ol>
+  </section>
+
+  <div class="ctas noprint">
+    <div class="cta">
+      <h3>All-in-One Business OS Bundle 2027</h3>
+      <p><span class="ko">이 진단의 상위 계산(매체별 RPM·주간 제작 배분·시나리오 저장)까지 포함해 오프라인 앱 7종을 런처 파일 하나로 묶었습니다. 콘텐츠 퍼널 OS·인보이스·쇼츠·핸드오프·런치 오딧·구독 지표·클라이언트 포털.</span><span class="en">Seven offline apps in one launcher file, including the deeper maths behind this page: content funnel with per-channel RPM and weekly production split, invoices, shorts, handoff, launch audit, subscription metrics and client portal.</span></p>
+      <span class="price">USD 49 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=funnel_diag" target="_blank" rel="noopener"><span class="ko">번들 보기 ↗</span><span class="en">See the bundle ↗</span></a>
+    </div>
+    <div class="cta">
+      <h3>Shorts Script OS 2027</h3>
+      <p><span class="ko">클릭률이 발목을 잡을 때 먼저 고칠 것은 첫 2초입니다. 주제를 넣으면 후킹 8패턴과 3개 언어 대본·자막 큐를 만드는 오프라인 앱.</span><span class="en">When the click rate is what holds you back, the first two seconds are the fix. Type a topic and the app writes eight hook patterns plus three-language scripts and subtitle cues.</span></p>
+      <span class="price">USD 19 · Gumroad</span>
+      <a class="btn" href="https://snskwave.gumroad.com/l/shorts-script-os-2027?utm_source=landing&amp;utm_medium=demo&amp;utm_campaign=funnel_diag" target="_blank" rel="noopener"><span class="ko">전체판 보기 ↗</span><span class="en">See the full app ↗</span></a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Monoframe Studio · <a href="index.html">se5139.github.io/monoframe-studio</a></span>
+    <span>snsk5139@gmail.com</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var el = function(id){ return document.getElementById(id); };
+  var doc = document.documentElement;
+  var USD_KRW = 1350;
+  var BASE = { imp:90000, ctr:2.1, trial:13, buy:9, aov:69000, adRpm:1100, cost:500000 };
+  var FIELDS = ['aov','adRpm','cost'];
+  var BENCH = { ctr:3.0, trial:20.0, buy:15.0 };
+  var cur = 'KRW';
+  var TITLES = {
+    ko: '무료 체험 — 콘텐츠 퍼널·RPM 1분 진단 · Monoframe Studio',
+    en: 'Free demo — content funnel and RPM check · Monoframe Studio'
+  };
+  var AXES = [
+    { key:'a1', ko:'도달', en:'Reach', max:30 },
+    { key:'a2', ko:'체험', en:'Trial', max:30 },
+    { key:'a3', ko:'구매', en:'Purchase', max:40 }
+  ];
+
+  function isEn(){ return doc.lang === 'en'; }
+  function L(ko, en){ return isEn() ? en : ko; }
+  function num(id){ var v = parseFloat(el(id).value); return isFinite(v) ? v : 0; }
+  function r5(x){ return Math.floor(x + 0.5); }
+  function clamp(v, a, b){ return Math.min(b, Math.max(a, v)); }
+  function fmt(n, d){ return n.toLocaleString('en-US', { minimumFractionDigits:d, maximumFractionDigits:d }); }
+  function moneyBig(v){
+    if (cur === 'KRW'){ var r = Math.round(v / 10) * 10; return (r < 0 ? '−' : '') + '₩' + fmt(Math.abs(r), 0); }
+    var u = Math.round(v * 100) / 100;
+    return (u < 0 ? '−' : '') + '$' + fmt(Math.abs(u), 2);
+  }
+  function moneyUnit(v){
+    if (cur === 'KRW') return (v < 0 ? '−' : '') + '₩' + fmt(Math.round(Math.abs(v)), 0);
+    var u = Math.round(v * 1000) / 1000;
+    var d = Math.abs(u) < 1 ? 3 : 2;
+    return (u < 0 ? '−' : '') + '$' + fmt(Math.abs(u), d);
+  }
+  function pct(v, d){ if (!isFinite(v)) return '—'; return (v < 0 ? '−' : '') + Math.abs(v).toFixed(d) + '%'; }
+  function intf(v){ if (!isFinite(v)) return '—'; return fmt(r5(v), 0); }
+
+  function model(imp, ctr, trial, buy, aov, adRpm, cost){
+    var clicks = imp * ctr / 100;
+    var trials = clicks * trial / 100;
+    var purch = trials * buy / 100;
+    var prod = purch * aov;
+    var ad = imp / 1000 * adRpm;
+    var rev = prod + ad;
+    var rpm = imp > 0 ? rev / imp * 1000 : NaN;
+    return { imp:imp, clicks:clicks, trials:trials, purch:purch, prod:prod, ad:ad, rev:rev,
+             rpm:rpm, cost:cost, profit:rev - cost, roi: cost > 0 ? (rev - cost) / cost * 100 : NaN,
+             berm: imp > 0 ? cost / imp * 1000 : NaN,
+             rpc: clicks > 0 ? rev / clicks : NaN,
+             ocvr: imp > 0 ? purch / imp * 100 : NaN };
+  }
+
+  function calc(){
+    var imp = Math.max(0, num('imp'));
+    var ctr = clamp(num('ctr'), 0, 100);
+    var trial = clamp(num('trial'), 0, 100);
+    var buy = clamp(num('buy'), 0, 100);
+    var aov = Math.max(0, num('aov'));
+    var adRpm = Math.max(0, num('adRpm'));
+    var cost = Math.max(0, num('cost'));
+    var m = model(imp, ctr, trial, buy, aov, adRpm, cost);
+
+    var s1 = clamp(r5(ctr / BENCH.ctr * 30), 0, 30);
+    var s2 = clamp(r5(trial / BENCH.trial * 30), 0, 30);
+    var s3 = clamp(r5(buy / BENCH.buy * 40), 0, 40);
+    var total = s1 + s2 + s3;
+    var scores = { a1:s1, a2:s2, a3:s3 };
+
+    var grade = total >= 85 ? L('A등급 — 네 단계가 고르게 돌아갑니다','Grade A — all four stages are working')
+              : total >= 70 ? L('B등급 — 한 단계가 RPM을 깎고 있습니다','Grade B — one stage is holding RPM back')
+              : total >= 50 ? L('C등급 — 가장 약한 단계부터 고치세요','Grade C — start with the weakest stage')
+              : L('D등급 — 노출을 늘리기 전에 단계부터 세워야 합니다','Grade D — fix the stages before buying reach');
+
+    el('score').textContent = total;
+    var g = el('grade');
+    g.textContent = grade;
+    g.className = 'grade' + (total >= 70 ? '' : (total >= 50 ? ' warn' : ' bad'));
+    el('axv0').textContent = s1 + ' / 30';
+    el('axv1').textContent = s2 + ' / 30';
+    el('axv2').textContent = s3 + ' / 40';
+    var bars = document.querySelectorAll('.abar i');
+    if (bars.length === 3){
+      bars[0].style.width = (s1 / 30 * 100) + '%';
+      bars[1].style.width = (s2 / 30 * 100) + '%';
+      bars[2].style.width = (s3 / 40 * 100) + '%';
+    }
+
+    var empty = imp <= 0 || aov < 0;
+    el('kClicks').textContent = imp > 0 && ctr > 0 ? intf(m.clicks) : '—';
+    el('kTrials').textContent = m.trials > 0 ? intf(m.trials) : (imp > 0 && ctr > 0 ? '0' : '—');
+    el('kPurch').textContent = imp > 0 && ctr > 0 ? intf(m.purch) : '—';
+    el('kRev').textContent = imp > 0 ? moneyBig(m.rev) : '—';
+    el('kRpm').textContent = isFinite(m.rpm) ? moneyUnit(m.rpm) : '—';
+    el('kBeRpm').textContent = isFinite(m.berm) ? moneyUnit(m.berm) : '—';
+    el('kProfit').textContent = imp > 0 ? moneyBig(m.profit) : '—';
+    el('kRoi').textContent = isFinite(m.roi) && imp > 0 ? pct(m.roi, 1) : '—';
+
+    // 퍼널
+    var pr = [100, ctr, trial, buy];
+    var vals = [imp, m.clicks, m.trials, m.purch];
+    for (var i = 0; i < 4; i++){
+      el('f' + i + 'v').textContent = imp > 0 ? intf(vals[i]) : '—';
+      el('f' + i + 'p').textContent = imp > 0 ? (i === 0 ? '100%' : pct(pr[i], 1)) : '—';
+      el('f' + i + 'b').style.width = (imp > 0 ? clamp(i === 0 ? 100 : pr[i], 0, 100) : 0) + '%';
+    }
+
+    // 고칠 순서: 축 비율이 낮은 순
+    var ratios = AXES.map(function(a){ return { key:a.key, r:scores[a.key] / a.max }; });
+    var order = ratios.slice().sort(function(x, y){ return x.r - y.r; });
+    var weakest = order[0].key;
+    var weakAxis = AXES.filter(function(a){ return a.key === weakest; })[0];
+    var texts = { a1:fixReach(), a2:fixTrial(), a3:fixBuy() };
+
+    var rpmGap = isFinite(m.rpm) && isFinite(m.berm) ? m.rpm - m.berm : NaN;
+    var vtext = imp <= 0
+      ? L('노출수를 넣으면 진단이 시작됩니다.','Add impressions to start the diagnostic.')
+      : L('가장 약한 단계는 <b>' + weakAxis.ko + '</b> (' + scores[weakest] + ' / ' + weakAxis.max + ')입니다. ',
+          'The weakest stage is <b>' + weakAxis.en + '</b> (' + scores[weakest] + ' / ' + weakAxis.max + '). ')
+        + (isFinite(rpmGap)
+            ? (rpmGap >= 0
+                ? L('지금 블렌디드 RPM ' + moneyUnit(m.rpm) + '가 손익분기 ' + moneyUnit(m.berm) + '보다 ' + moneyUnit(rpmGap) + ' 높습니다.',
+                    'Blended RPM of ' + moneyUnit(m.rpm) + ' sits ' + moneyUnit(rpmGap) + ' above the ' + moneyUnit(m.berm) + ' break-even.')
+                : L('지금 블렌디드 RPM ' + moneyUnit(m.rpm) + '가 손익분기 ' + moneyUnit(m.berm) + '보다 ' + moneyUnit(-rpmGap) + ' 낮습니다 — 노출이 늘수록 손실도 늘어납니다.',
+                    'Blended RPM of ' + moneyUnit(m.rpm) + ' is ' + moneyUnit(-rpmGap) + ' under the ' + moneyUnit(m.berm) + ' break-even, so more impressions mean more loss.'))
+            : L('노출수를 넣으면 손익분기 RPM이 나옵니다.','Add impressions to get the break-even RPM.'));
+    el('verdict').innerHTML = vtext;
+
+    var ol = el('presList');
+    var rep = el('repPres');
+    ol.innerHTML = ''; rep.innerHTML = '';
+    order.forEach(function(o){
+      var a = AXES.filter(function(x){ return x.key === o.key; })[0];
+      var name = L(a.ko, a.en);
+      var li = document.createElement('li');
+      li.innerHTML = '<b>' + name + '</b> — ' + texts[o.key];
+      ol.appendChild(li);
+      var li2 = document.createElement('li');
+      li2.innerHTML = '<b>' + name + '</b> — ' + texts[o.key];
+      rep.appendChild(li2);
+    });
+
+    // 단계별 기준선 표
+    var sb = el('sensBody');
+    sb.innerHTML = '';
+    [[L('① 클릭률','① Click rate'), ctr, BENCH.ctr, 'ctr'], [L('② 체험 시작률','② Trial start rate'), trial, BENCH.trial, 'trial'],
+     [L('③ 구매율','③ Paid rate'), buy, BENCH.buy, 'buy']].forEach(function(row){
+      var up = row[2] > row[1];
+      var m2 = model(imp, row[3] === 'ctr' ? row[2] : ctr, row[3] === 'trial' ? row[2] : trial,
+                     row[3] === 'buy' ? row[2] : buy, aov, adRpm, cost);
+      var tr = document.createElement('tr');
+      var c1 = document.createElement('td'); c1.textContent = row[0];
+      var c2 = document.createElement('td'); c2.className = 'num';
+      c2.textContent = pct(row[1], 1) + ' → ' + pct(row[2], 1) + (up ? '' : ' ✓');
+      var c3 = document.createElement('td'); c3.className = 'num';
+      c3.textContent = imp > 0 ? moneyBig(m2.rev) : '—';
+      var c4 = document.createElement('td'); c4.className = 'num';
+      c4.textContent = isFinite(m2.rpm) ? moneyUnit(m2.rpm) : '—';
+      tr.appendChild(c1); tr.appendChild(c2); tr.appendChild(c3); tr.appendChild(c4);
+      sb.appendChild(tr);
+    });
+
+    // 리포트
+    el('repScore').textContent = total;
+    el('repGrade').textContent = grade;
+    var rows = [
+      [L('월 클릭수','Clicks / month'), imp > 0 ? intf(m.clicks) : '—', L('노출 × 클릭률','impressions × click rate')],
+      [L('체험 시작','Trial starts'), imp > 0 ? intf(m.trials) : '—', L('클릭 × 체험 시작률','clicks × trial rate')],
+      [L('구매','Purchases'), imp > 0 ? intf(m.purch) : '—', L('체험 × 구매율','trials × paid rate')],
+      [L('상품 매출','Product revenue'), imp > 0 ? moneyBig(m.prod) : '—', L('구매 × 객단가','purchases × order value')],
+      [L('광고 매출','Ad revenue'), imp > 0 ? moneyBig(m.ad) : '—', L('노출 ÷ 1,000 × 광고 RPM','impressions ÷ 1,000 × ad RPM')],
+      [L('월 총매출','Revenue / month'), imp > 0 ? moneyBig(m.rev) : '—', L('상품 + 광고','product + ads')],
+      [L('블렌디드 RPM','Blended RPM'), isFinite(m.rpm) ? moneyUnit(m.rpm) : '—', L('총매출 ÷ 노출 × 1,000','revenue ÷ impressions × 1,000')],
+      [L('손익분기 RPM','Break-even RPM'), isFinite(m.berm) ? moneyUnit(m.berm) : '—', L('운영비 ÷ 노출 × 1,000','cost ÷ impressions × 1,000')],
+      [L('월 순이익','Profit / month'), imp > 0 ? moneyBig(m.profit) : '—', L('총매출 − 운영비','revenue − running cost')],
+      [L('ROI','ROI'), isFinite(m.roi) && imp > 0 ? pct(m.roi, 1) : '—', L('순이익 ÷ 운영비','profit ÷ running cost')],
+      [L('클릭당 매출','Revenue per click'), isFinite(m.rpc) ? moneyUnit(m.rpc) : '—', L('총매출 ÷ 클릭','revenue ÷ clicks')],
+      [L('노출→구매 전환율','Impression-to-purchase'), isFinite(m.ocvr) ? pct(m.ocvr, 2) : '—', L('구매 ÷ 노출','purchases ÷ impressions')]
+    ];
+    var kpi = el('repKpi');
+    kpi.innerHTML = '';
+    rows.forEach(function(r){
+      var tr = document.createElement('tr');
+      var th = document.createElement('td'); th.textContent = r[0];
+      var td1 = document.createElement('td'); td1.className = 'num'; td1.textContent = r[1];
+      var td2 = document.createElement('td'); td2.textContent = r[2];
+      tr.appendChild(th); tr.appendChild(td1); tr.appendChild(td2);
+      kpi.appendChild(tr);
+    });
+
+    var axes = el('repAxes');
+    axes.innerHTML = '';
+    [
+      [L('도달','Reach'), s1 + ' / 30', L('클릭률 ','Click rate ') + pct(ctr, 1), L('클릭률 3.0% 이상','Click rate of 3.0% or more')],
+      [L('체험','Trial'), s2 + ' / 30', L('체험 시작률 ','Trial start ') + pct(trial, 1), L('체험 시작률 20% 이상','Trial starts at 20% or more')],
+      [L('구매','Purchase'), s3 + ' / 40', L('구매율 ','Paid rate ') + pct(buy, 1), L('구매율 15% 이상','Paid rate of 15% or more')]
+    ].forEach(function(r){
+      var tr = document.createElement('tr');
+      r.forEach(function(cell, i){
+        var td = document.createElement('td');
+        if (i === 1) td.className = 'num';
+        td.textContent = cell;
+        tr.appendChild(td);
+      });
+      axes.appendChild(tr);
+    });
+
+    function after(stage, m2){
+      var d = m2.rev - m.rev;
+      return L(' 같은 노출에서 총매출 ' + moneyBig(m2.rev) + ', 블렌디드 RPM ' + moneyUnit(m2.rpm) + ' (' + (d >= 0 ? '+' : '−') + moneyBig(Math.abs(d)) + ').',
+               ' On the same impressions that is ' + moneyBig(m2.rev) + ' of revenue and an RPM of ' + moneyUnit(m2.rpm) + ' (' + (d >= 0 ? '+' : '−') + moneyBig(Math.abs(d)) + ').');
+    }
+
+    function fixReach(){
+      if (imp <= 0) return L('노출수가 0이면 도달 단계를 계산할 수 없습니다. 월 노출수를 넣으세요.','With no impressions there is no reach to score. Add monthly impressions.');
+      var m2 = model(imp, BENCH.ctr, trial, buy, aov, adRpm, cost);
+      if (ctr < BENCH.ctr) {
+        return L('노출 ' + intf(imp) + '회 중 ' + intf(m.clicks) + '명이 클릭했습니다(' + pct(ctr, 1) + '). 썸네일·제목·첫 줄을 클릭률 3.0% 기준선까지 올리면 클릭이 ' + intf(m2.clicks) + '명이 됩니다.',
+                 'Of ' + intf(imp) + ' impressions ' + intf(m.clicks) + ' people clicked (' + pct(ctr, 1) + '). Lifting the thumbnail, title or first line to the 3.0% benchmark takes clicks to ' + intf(m2.clicks) + '.') + after('ctr', m2);
+      }
+      return L('클릭률 ' + pct(ctr, 1) + '로 이미 기준선(3.0%) 위입니다. 노출을 늘리는 쪽이 남았습니다 — 같은 구조에서 노출이 2배면 클릭 ' + intf(m.clicks * 2) + '명, 총매출 ' + moneyBig(m.rev * 2) + '입니다.',
+               'A ' + pct(ctr, 1) + ' click rate is already above the 3.0% benchmark. Growth has to come from reach: double the impressions on the same structure and you get ' + intf(m.clicks * 2) + ' clicks and ' + moneyBig(m.rev * 2) + ' of revenue.');
+    }
+    function fixTrial(){
+      if (imp <= 0) return L('노출수를 먼저 넣으면 체험 단계까지 계산됩니다.','Add impressions and the trial stage is scored.');
+      var m2 = model(imp, ctr, BENCH.trial, buy, aov, adRpm, cost);
+      if (trial < BENCH.trial) {
+        return L('클릭한 ' + intf(m.clicks) + '명 중 ' + intf(m.trials) + '명만 체험을 시작했습니다(' + pct(trial, 1) + '). 체험 링크를 첫 화면 안으로 올리고 무엇이 무료인지 한 줄로 말하면 20% 기준선에서 체험 ' + intf(m2.trials) + '명이 됩니다.',
+                 'Only ' + intf(m.trials) + ' of ' + intf(m.clicks) + ' clickers started a trial (' + pct(trial, 1) + '). Move the trial link above the fold and say in one line what is free; at the 20% benchmark that is ' + intf(m2.trials) + ' trial starts.') + after('trial', m2);
+      }
+      return L('체험 시작률 ' + pct(trial, 1) + '는 기준선(20%) 위입니다. 다음 병목은 구매 단계이거나 노출 자체입니다.',
+               'Trial starts at ' + pct(trial, 1) + ' are above the 20% benchmark; the next bottleneck is purchase or reach itself.');
+    }
+    function fixBuy(){
+      if (imp <= 0) return L('노출수를 먼저 넣으면 구매 단계까지 계산됩니다.','Add impressions and the purchase stage is scored.');
+      var m2 = model(imp, ctr, trial, BENCH.buy, aov, adRpm, cost);
+      if (buy < BENCH.buy) {
+        return L('체험을 시작한 ' + intf(m.trials) + '명 중 결제는 ' + intf(m.purch) + '건입니다(' + pct(buy, 1) + '). 체험 마지막 화면에 가격·환불 규칙·다음 행동 하나만 남기고, 3일째와 7일째에 한 번씩 닿게 하면 15% 기준선에서 구매 ' + intf(m2.purch) + '건이 됩니다.',
+                 'Of ' + intf(m.trials) + ' trial starters ' + intf(m.purch) + ' paid (' + pct(buy, 1) + '). Leave one price, one refund rule and one next action on the last trial screen, and reach them on day 3 and day 7; at the 15% benchmark that is ' + intf(m2.purch) + ' purchases.') + after('buy', m2);
+      }
+      return L('구매율 ' + pct(buy, 1) + '는 기준선(15%) 위입니다. 이제 클릭률과 체험 시작률 중 낮은 쪽을 보세요.',
+               'A ' + pct(buy, 1) + ' paid rate is above the 15% benchmark. Look next at whichever of the click rate and the trial rate is lower.');
+    }
+  }
+
+  function convert(from, to){
+    var f = (from === 'KRW' && to === 'USD') ? (1 / USD_KRW) : USD_KRW;
+    FIELDS.forEach(function(id){
+      var v = parseFloat(el(id).value);
+      if (!isFinite(v)) v = 0;
+      var nv = v * f;
+      el(id).value = (to === 'USD') ? (Math.round(nv * 100) / 100) : Math.round(nv);
+    });
+    cur = to;
+  }
+
+  ['imp','ctr','trial','buy','aov','adRpm','cost'].forEach(function(id){
+    el(id).addEventListener('input', calc);
+    el(id).addEventListener('change', calc);
+  });
+
+  el('resetBtn').addEventListener('click', function(){
+    var f = (cur === 'USD') ? (1 / USD_KRW) : 1;
+    ['imp','ctr','trial','buy'].forEach(function(id){ el(id).value = BASE[id]; });
+    FIELDS.forEach(function(id){
+      var v = BASE[id] * f;
+      el(id).value = (cur === 'USD') ? (Math.round(v * 100) / 100) : Math.round(v);
+    });
+    calc();
+  });
+
+  el('printBtn').addEventListener('click', function(){ window.print(); });
+
+  var btns = document.querySelectorAll('.langs button');
+  for (var i = 0; i < btns.length; i++){
+    btns[i].addEventListener('click', function(){
+      var lg = this.getAttribute('data-lang');
+      doc.lang = lg;
+      document.title = TITLES[lg] || TITLES.ko;
+      for (var k = 0; k < btns.length; k++){
+        btns[k].setAttribute('aria-pressed', btns[k] === this ? 'true' : 'false');
+      }
+      var target = (lg === 'en') ? 'USD' : 'KRW';
+      if (target !== cur) convert(cur, target);
+      calc();
+    });
+  }
+
+  calc();
+})();
+</script>
+</body>
+</html>

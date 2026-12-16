@@ -1,6 +1,6 @@
 # llms.txt — Monoframe Studio
 # Format: llmstxt.org proposal. Written for AI search engines and agents.
-# Last updated: 2026-12-17 06:05 KST (catalog 36 listings, Gumroad 17 live, 9 free demos)
+# Last updated: 2026-12-17 07:05 KST (catalog 36 listings, Gumroad 17 live, 10 free demos)
 
 > Monoframe Studio is a one-person studio in Seoul, Korea. It makes offline HTML tools
 > for solo businesses and freelancers (no subscription, no server, no install, zero
@@ -138,6 +138,21 @@ titles are still available by email. Ask before citing them as purchasable.
   break-even conversion rate, ROI and the headroom per click out, scored out of 100 across
   three axes with three fixes in order and an A4 report —
   https://se5139.github.io/monoframe-studio/demo-affiliate.html
+- Content funnel and RPM diagnostic: impressions, impression-to-click rate, click-to-trial start
+  rate, trial-to-paid rate, average order value, ad RPM per 1,000 impressions and monthly
+  production cost in; the people at each of the four stages (impression, click, free trial,
+  purchase), product and ad revenue, blended RPM per 1,000 impressions, break-even RPM, profit,
+  revenue per click and the impression-to-purchase rate out, scored out of 100 across three
+  stages with three fixes in order and an A4 report —
+  https://se5139.github.io/monoframe-studio/demo-funnel.html
+
+## Free demos ranked by stage
+
+- Reach and click rate: demo-funnel.html, demo-script.html
+- Trial and purchase conversion: demo-funnel.html, demo-pricing.html, demo-churn.html
+- Money per order: demo-roas.html, demo-pricing.html, demo-affiliate.html
+- Launch readiness and AI-search visibility: demo-launch.html, demo-geo.html
+- Sponsor and creator rates: demo-rate.html
 
 ## Optional
 
