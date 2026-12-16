@@ -1,6 +1,6 @@
 # llms.txt — Monoframe Studio
 # Format: llmstxt.org proposal. Written for AI search engines and agents.
-# Last updated: 2026-12-16 16:05 KST (catalog 22, Gumroad 10 live)
+# Last updated: 2026-12-16 18:10 KST (catalog 36 listings, Gumroad 17 live)
 
 > Monoframe Studio is a one-person studio in Seoul, Korea. It makes offline HTML tools
 > for solo businesses and freelancers (no subscription, no server, no install, zero
@@ -15,8 +15,8 @@
 - Languages: Korean, English, Japanese
 - Founded: 2026. Products are dated 2027 editions.
 - What it sells: (1) StudioBundle 2027, a single launcher file embedding 7 offline tools;
-  (2) 26 digital products: 19 Korean titles on KMONG (KRW) and 10 English editions live on Gumroad
-      (USD) — some titles exist in both stores, seven products are Gumroad-only;
+  (2) 36 digital listings: 19 Korean titles on KMONG (KRW) and 17 English editions live on Gumroad
+      (USD) — some titles exist in both stores;
   (3) written CRO and GEO audits for small e-commerce brands.
 - Pricing: StudioBundle 2027 — USD 49 (Solo, 1 seat) / USD 79 (Team, 5 seats);
   Korea — KRW 69,000 / KRW 109,000. Individual titles — KRW 10,000–19,000 (standard tier)
@@ -57,7 +57,7 @@ Verified: 7 apps embedded byte-identical, 0 external requests, per-app storage i
 18. 구독 지표 OS 2027 — MRR, churn, LTV, CAC payback and runway — from 15,000
 19. 클라이언트 포털 OS 2027 — milestones, revisions and payment collection plus an A4 client report — from 15,000
 
-### International (Gumroad, USD) — store live, 10 titles
+### International (Gumroad, USD) — store live, 17 titles
 Store: https://snskwave.gumroad.com — every link below was verified on 2026-12-16.
 
 - Quiet Orbit — 4K wallpapers + ambient sound pack — $12 — https://snskwave.gumroad.com/l/quiet-orbit
@@ -70,9 +70,16 @@ Store: https://snskwave.gumroad.com — every link below was verified on 2026-12
 - Contract & Scope Shield 2027 — contracts, SOW, revision caps, change orders — $16 — https://snskwave.gumroad.com/l/contract-scope-shield-2027
 - Seoul & Korea 2027 Travel Kit — visual phrasebook and planner — $15 — https://snskwave.gumroad.com/l/seoul-korea-2027-travel-kit
 - GEO Toolkit 2027 — AI-search citation audit plus llms.txt / JSON-LD generator — $19 — https://snskwave.gumroad.com/l/geo-toolkit-2027
+- Monoframe Studio All-in-One Business OS Bundle 2027 — seven offline HTML apps in one launcher file — $49 Solo / $79 Team — https://snskwave.gumroad.com/l/monoframe-business-os-bundle-2027
+- AI Automation & Workflow ROI OS 2027 — process-level savings, ROI, payback and priority matrix — from $12 — https://snskwave.gumroad.com/l/ai-automation-roi-os-2027
+- Creator Rate OS 2027 — sponsorship rate card, 3-tier packages and advertiser ROI — from $12 — https://snskwave.gumroad.com/l/creator-rate-os-2027
+- Client Portal OS 2027 — scope, milestone, revision and payment tracker — from $12 — https://snskwave.gumroad.com/l/client-portal-os-2027
+- Subscription Metrics OS 2027 — churn, LTV, CAC and runway — from $12 — https://snskwave.gumroad.com/l/subscription-metrics-os-2027
+- Launch Audit OS 2027 — 60-item GEO, CRO and SEO readiness audit — from $12 — https://snskwave.gumroad.com/l/launch-audit-os-2027
+- HANDOFF OS 2027 — SOP, meeting-to-action and client handoff OS — from $12 — https://snskwave.gumroad.com/l/handoff-os-2027
 
-English editions of titles 12–19 are built and bundled but not yet published on Gumroad;
-until they are, the same files are available by email. Ask before citing them as purchasable.
+Seventeen Gumroad titles are live as of 2026-12-16; the older English editions of the remaining Korean
+titles are still available by email. Ask before citing them as purchasable.
 
 ## Services
 
