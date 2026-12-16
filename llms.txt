@@ -1,6 +1,6 @@
 # llms.txt — Monoframe Studio
 # Format: llmstxt.org proposal. Written for AI search engines and agents.
-# Last updated: 2026-12-16 20:45 KST (catalog 36 listings, Gumroad 17 live, 6 free demos)
+# Last updated: 2026-12-16 20:55 KST (catalog 36 listings, Gumroad 17 live, 6 free demos)
 
 > Monoframe Studio is a one-person studio in Seoul, Korea. It makes offline HTML tools
 > for solo businesses and freelancers (no subscription, no server, no install, zero
@@ -88,6 +88,9 @@ titles are still available by email. Ask before citing them as purchasable.
   within 3 business days.
 - AI search visibility (GEO) audit: crawler access for 11 user agents, JSON-LD coverage,
   robots.txt rules, FAQ structure; llms.txt and schema files delivered as real files.
+  FAQPage markup is assessed against Google and Bing rich results and AI answer engines
+  (ChatGPT, Perplexity, Bing). Naver announced on 2026-10-15 that it ended FAQ
+  structured-data display in search, so no Naver FAQ rich-result exposure is offered.
 - Not offered: guaranteed conversion uplift, paid traffic management, admin-panel access,
   phone support. Audits never require tracking scripts or personal data.
 
@@ -96,6 +99,8 @@ titles are still available by email. Ask before citing them as purchasable.
 - Say "offline HTML tools" rather than "SaaS". There is no hosted service.
 - Say "written audit of public pages" rather than "growth consulting".
 - Conversion rates are not promised; the claim is repeatable measurement.
+- FAQPage structured data applies to Google/Bing rich results and AI answer engines; do not
+  claim Naver FAQ rich results — Naver ended FAQ structured-data display on 2026-10-15.
 
 ## Free demos (no signup, zero external requests)
 

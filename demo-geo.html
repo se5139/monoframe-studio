@@ -50,6 +50,11 @@
           "@type": "Question",
           "name": "What is the difference between this free demo and the GEO Toolkit 2027?",
           "acceptedAnswer": {"@type": "Answer", "text": "The free demo asks 10 of 20 questions and prints the top three fixes. The paid toolkit adds the other ten questions, per-axis scoring, an llms.txt generator, six JSON-LD schema generators and A4 guides in Korean, English and Japanese."}
+        },
+        {
+          "@type": "Question",
+          "name": "Does FAQPage structured data still show in Naver search?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. Naver announced on 2026-10-15 that it ended display of FAQ structured data. FAQPage markup still applies to Google and Bing rich results and to AI answer engines such as ChatGPT and Perplexity."}
         }
       ]
     },
@@ -236,7 +241,7 @@
         </div>
         <div class="q">
           <p class="txt"><span class="ko">4. Offer·Product·FAQ 스키마의 값(가격 포함)이 화면 내용과 같은가?</span><span class="en">4. Do the Offer / Product / FAQ schema values match what the page shows, price included?</span></p>
-          <p class="hint"><span class="ko">화면은 19,000원인데 스키마 price가 19000이 아니면 신뢰 신호가 상쇄됩니다.</span><span class="en">A page that says $19 while the schema says 19.00 in another currency cancels its own trust signal.</span></p>
+          <p class="hint"><span class="ko">화면은 19,000원인데 스키마 price가 19000이 아니면 신뢰 신호가 상쇄됩니다. FAQPage는 Google·Bing 리치 결과와 AI 검색 기준이며, 네이버는 2026-10-15 공지로 FAQ 구조화 데이터 노출을 종료했습니다.</span><span class="en">A page that says $19 while the schema says 19.00 in another currency cancels its own trust signal. FAQPage applies to Google/Bing rich results and AI search; Naver ended FAQ structured-data display on 2026-10-15.</span></p>
           <div class="seg" data-q="q4"><button type="button" data-v="y" aria-pressed="false" aria-label="Q4 · 예 / Yes"><span class="ko">예</span><span class="en">Yes</span></button><button type="button" data-v="n" aria-pressed="false" aria-label="Q4 · 아니오 / No"><span class="ko">아니오</span><span class="en">No</span></button></div>
         </div>
       </div>
@@ -307,7 +312,7 @@
         <h3><span class="ko">최우선 처방 3가지</span><span class="en">Top three fixes</span></h3>
         <ol id="presList"></ol>
       </div>
-      <p class="note"><span class="ko">※ 이 점검은 공개 표준(JSON-LD·robots.txt·llms.txt)을 기준으로 한 실무 지침입니다. 검색 노출·AI 인용·매출을 보장하지 않으며, 각 서비스 정책과 스키마 사양은 바뀔 수 있습니다.</span><span class="en">A practical checklist based on open standards (JSON-LD, robots.txt, llms.txt). No ranking, citation or revenue outcome is guaranteed; platform policies and schema specs change.</span></p>
+      <p class="note"><span class="ko">※ 이 점검은 공개 표준(JSON-LD·robots.txt·llms.txt)을 기준으로 한 실무 지침입니다. 검색 노출·AI 인용·매출을 보장하지 않으며, 각 서비스 정책과 스키마 사양은 바뀔 수 있습니다. FAQPage 구조화 데이터는 Google·Bing 리치 결과와 ChatGPT·Perplexity 같은 AI 검색 문맥에 쓰이며, 네이버는 2026-10-15 공지로 FAQ 구조화 데이터 노출을 종료했습니다.</span><span class="en">A practical checklist based on open standards (JSON-LD, robots.txt, llms.txt). No ranking, citation or revenue outcome is guaranteed; platform policies and schema specs change. FAQPage structured data feeds Google/Bing rich results and AI answer engines such as ChatGPT and Perplexity; Naver ended FAQ structured-data display on 2026-10-15.</span></p>
     </div>
   </div>
 
