@@ -158,3 +158,4 @@ titles are still available by email. Ask before citing them as purchasable.
 
 - robots.txt: https://se5139.github.io/monoframe-studio/robots.txt
 - sitemap: https://se5139.github.io/monoframe-studio/sitemap.xml
+- privacy policy (browser extension Monoframe GEO & AI Readiness Checker; collects no data, no network requests; Korean and English): https://se5139.github.io/monoframe-studio/privacy.html

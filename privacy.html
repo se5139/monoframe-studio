@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 — Monoframe GEO &amp; AI Readiness Checker · Monoframe Studio</title>
+<meta name="description" content="Monoframe GEO &amp; AI Readiness Checker 브라우저 확장 프로그램의 개인정보처리방침(한국어·English). 어떤 개인정보도 수집·저장·전송하지 않으며, 외부 네트워크 요청이 없습니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monoframe Studio">
+<meta property="og:title" content="Privacy Policy — Monoframe GEO &amp; AI Readiness Checker">
+<meta property="og:description" content="The browser extension collects, stores and transmits no personal data. No network requests. Read the policy in Korean and English.">
+<meta property="og:url" content="https://se5139.github.io/monoframe-studio/privacy.html">
+<meta property="og:image" content="https://se5139.github.io/monoframe-studio/assets/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://se5139.github.io/monoframe-studio/privacy.html">
+<link rel="icon" type="image/png" href="assets/logo-512.png">
+<link rel="apple-touch-icon" href="assets/logo-512.png">
+<style>
+  :root{
+    --ink:#0a0a0b; --ink-2:#111113; --line:#26262a; --line-soft:#1b1b1f;
+    --paper:#f2efe7; --muted:#a9a49a; --muted-2:#7d7971;
+    --brass:#c9b48b; --sage:#93b0a2; --max:1000px;
+    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo","Apple SD Gothic Neo","Batang","바탕",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Hiragino Sans","Yu Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a{color:var(--paper);text-decoration:none}
+  a:hover{color:var(--brass)}
+  :focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:2px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.site{border-bottom:1px solid var(--line-soft);background:var(--ink)}
+  .bar{display:flex;align-items:center;gap:18px;min-height:64px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);letter-spacing:.14em;font-size:.8rem;
+    text-transform:uppercase;white-space:nowrap}
+  .brand .mark{width:26px;height:26px;flex:0 0 26px;border:1px solid var(--brass);display:grid;place-items:center;
+    font-family:var(--serif);font-size:.7rem;color:var(--brass)}
+  .back{margin-left:auto;font-size:.8rem;color:var(--muted);letter-spacing:.04em}
+  main{padding:3rem 0 4rem}
+  .kicker{font-family:var(--mono);font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);
+    display:flex;align-items:center;gap:.7rem;margin:0 0 1rem}
+  .kicker::after{content:"";height:1px;background:var(--line);flex:1;max-width:120px}
+  h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.12;margin:0}
+  h1{font-size:clamp(1.9rem,5vw,3.1rem)}
+  h1 .en{display:block;font-size:.46em;color:var(--muted);letter-spacing:.01em;margin-top:.45rem}
+  h2{font-size:clamp(1.2rem,2.4vw,1.55rem)}
+  p{margin:0 0 .8rem;color:#d9d4c9;overflow-wrap:anywhere}
+  .lead{color:var(--muted);font-size:1.0rem;max-width:66ch;margin-top:1rem}
+  .meta{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin:1.3rem 0 0;padding:0;list-style:none;
+    font-size:.8rem;color:var(--muted)}
+  .meta li{overflow-wrap:anywhere}
+  .meta b{color:var(--paper);font-weight:500}
+  .summary{margin:2rem 0 0;padding:1.1rem 1.2rem;border:1px solid var(--line);border-radius:10px;background:var(--ink-2)}
+  .summary strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.15rem;margin-bottom:.25rem}
+  .summary p{margin:0;color:var(--muted);font-size:.9rem}
+  .policy{margin:2.4rem 0 0;display:grid;gap:1.4rem}
+  section.term{border:1px solid var(--line);border-radius:10px;background:var(--ink-2);padding:1.3rem 1.35rem}
+  .term h2{margin-bottom:.9rem}
+  .term .num{font-family:var(--mono);font-size:.72rem;color:var(--muted-2);letter-spacing:.12em;margin-right:.5rem;vertical-align:.12em}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+  .cols .ko,.cols .en{min-width:0}
+  .cols .en p,.cols .en li{color:#c9c4b9}
+  .lang-tag{display:inline-block;font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--brass);border:1px solid var(--line);border-radius:999px;padding:.08rem .5rem;margin-bottom:.45rem}
+  ul{margin:.2rem 0 .8rem;padding-left:1.2rem;color:#d9d4c9}
+  li{margin:.22rem 0;overflow-wrap:anywhere}
+  code{font-family:var(--mono);font-size:.86em;background:#0d0d0f;border:1px solid var(--line);border-radius:4px;padding:.05rem .3rem}
+  .contact a{color:var(--brass);border-bottom:1px solid var(--line)}
+  footer{padding:28px 0 48px;border-top:1px solid var(--line-soft);color:var(--muted);font-size:.8rem}
+  footer .foot{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+  footer a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+  @media (max-width:820px){
+    .cols{grid-template-columns:1fr;gap:1.1rem}
+    .cols .en{border-top:1px solid var(--line-soft);padding-top:1rem}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 16px}
+    .term{padding:1.05rem 1rem}
+    main{padding:2rem 0 3rem}
+  }
+  @media print{
+    body{background:#fff;color:#111}
+    header.site,footer{display:none}
+    section.term{border-color:#bbb;background:#fff;break-inside:avoid}
+    p,li,.cols .en p,.cols .en li{color:#222}
+  }
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://se5139.github.io/monoframe-studio/#org",
+      "name": "Monoframe Studio",
+      "alternateName": "모노프레임 스튜디오",
+      "url": "https://se5139.github.io/monoframe-studio/",
+      "logo": "https://se5139.github.io/monoframe-studio/assets/logo-512.png",
+      "email": "snsk5139@gmail.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://se5139.github.io/monoframe-studio/#site",
+      "url": "https://se5139.github.io/monoframe-studio/",
+      "name": "Monoframe Studio",
+      "inLanguage": ["ko", "en", "ja"],
+      "publisher": {"@id": "https://se5139.github.io/monoframe-studio/#org"}
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://se5139.github.io/monoframe-studio/privacy.html#page",
+      "url": "https://se5139.github.io/monoframe-studio/privacy.html",
+      "name": "Privacy Policy — Monoframe GEO & AI Readiness Checker",
+      "description": "Privacy policy of the Monoframe GEO & AI Readiness Checker browser extension (Korean and English). The extension collects, stores and transmits no personal data and makes no network requests.",
+      "inLanguage": ["ko", "en"],
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "isPartOf": {"@id": "https://se5139.github.io/monoframe-studio/#site"},
+      "about": {"@id": "https://se5139.github.io/monoframe-studio/#org"},
+      "publisher": {"@id": "https://se5139.github.io/monoframe-studio/#org"},
+      "mainEntity": {
+        "@type": "FAQPage",
+        "@id": "https://se5139.github.io/monoframe-studio/privacy.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Monoframe GEO & AI Readiness Checker collect any personal data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The extension collects, stores and transmits no personal data. It reads only the active tab's H1, canonical, meta description, JSON-LD, Open Graph tags and image alt counts in memory when the toolbar icon is clicked, shows them in the popup, then discards them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the extension send any network requests?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The extension itself makes no network requests of any kind and bundles no CDN, remote script, analytics or advertising SDK. The two Gumroad links at the bottom of the popup open a new tab only when the user clicks them."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}</script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Monoframe Studio 홈"><span class="mark" aria-hidden="true">M</span>MONOFRAME STUDIO</a>
+    <a class="back" href="index.html">← Monoframe Studio</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="kicker">Privacy Policy · 개인정보처리방침</p>
+  <h1>개인정보처리방침<span class="en" lang="en">Privacy Policy — Monoframe GEO &amp; AI Readiness Checker</span></h1>
+  <p class="lead">브라우저 확장 프로그램 <b>Monoframe GEO &amp; AI Readiness Checker</b>(v1.0.0)가 어떻게 정보를 다루는지 한국어와 영어로 적었습니다. 이 확장은 <b>어떤 개인정보도 수집하지 않습니다</b>.<br><span lang="en">How the Monoframe GEO &amp; AI Readiness Checker browser extension (v1.0.0) handles information, in Korean and English. This extension <b>collects no personal data</b>.</span></p>
+  <ul class="meta">
+    <li><b>최종 수정 / Last updated</b> · 2026-12-17</li>
+    <li><b>제공 / Provider</b> · Monoframe Studio (박세영 / Park Seyeong)</li>
+    <li><b>문의 / Contact</b> · <a href="mailto:snsk5139@gmail.com">snsk5139@gmail.com</a></li>
+    <li><b>배포 / Distribution</b> · Microsoft Edge Add-ons · Opera Add-ons · Firefox AMO · Chrome Web Store</li>
+  </ul>
+
+  <div class="summary">
+    <strong>요약 — 데이터 수집 없음 · 외부 요청 없음</strong>
+    <p lang="en">Summary — no data collected, no external requests. The extension runs entirely from the installed package and the values it reads are discarded when the popup closes.</p>
+  </div>
+
+  <div class="policy">
+    <section class="term" aria-labelledby="t1">
+      <h2 id="t1"><span class="num">01</span>수집하는 정보</h2>
+      <div class="cols">
+        <div class="ko">
+          <span class="lang-tag">한국어</span>
+          <p>이 확장 프로그램은 <b>어떤 개인정보도 수집·저장·전송하지 않습니다.</b> 계정, 로그인, 이메일, 위치, 방문 기록, 쿠키, 기기 식별자를 요구하거나 읽지 않습니다.</p>
+        </div>
+        <div class="en" lang="en">
+          <span class="lang-tag">English</span>
+          <p>This extension <b>collects, stores and transmits no personal data.</b> There is no account, no login, and no reading of email, location, browsing history, cookies or device identifiers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="term" aria-labelledby="t2">
+      <h2 id="t2"><span class="num">02</span>페이지 내용 처리</h2>
+      <div class="cols">
+        <div class="ko">
+          <span class="lang-tag">한국어</span>
+          <p>사용자가 툴바 아이콘을 누른 순간, <b>그 탭의 페이지에서</b> 다음 항목만 메모리에서 읽습니다: H1 개수, canonical 태그, 메타 설명 길이, JSON-LD 블록 수와 유형, Open Graph 태그, 이미지 alt 개수.</p>
+          <ul>
+            <li>읽은 값은 팝업 화면에 표시한 뒤 즉시 사라지며, 디스크·브라우저 저장소·서버 어디에도 남지 않습니다.</li>
+            <li>다른 탭, 방문 기록, 입력 폼, 쿠키에는 접근하지 않습니다.</li>
+            <li>페이지를 수정하지 않습니다.</li>
+          </ul>
+        </div>
+        <div class="en" lang="en">
+          <span class="lang-tag">English</span>
+          <p>When you click the toolbar icon, the extension reads only the following from <b>that tab</b>, in memory: the number of H1s, the canonical tag, the meta description length, JSON-LD block count and types, Open Graph tags, and the number of image alt attributes.</p>
+          <ul>
+            <li>The values are rendered in the popup and then discarded. They are never written to disk, browser storage or a server.</li>
+            <li>No other tab, history, form field or cookie is accessed.</li>
+            <li>The page is never modified.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="term" aria-labelledby="t3">
+      <h2 id="t3"><span class="num">03</span>네트워크 통신</h2>
+      <div class="cols">
+        <div class="ko">
+          <span class="lang-tag">한국어</span>
+          <p>이 확장 프로그램은 자체적으로 <b>어떤 서버로도 요청을 보내지 않습니다.</b> 외부 CDN, 원격 스크립트, 분석 도구, 광고 SDK를 포함하지 않습니다. 모든 코드는 설치된 패키지 안에 있습니다.</p>
+          <p>팝업 하단의 두 링크(Gumroad)는 사용자가 직접 눌렀을 때만 새 탭으로 열리며, 그 시점부터는 Gumroad의 개인정보처리방침이 적용됩니다.</p>
+        </div>
+        <div class="en" lang="en">
+          <span class="lang-tag">English</span>
+          <p>The extension makes <b>no network requests of any kind.</b> It bundles no CDN, no remote script, no analytics and no advertising SDK. All code ships inside the installed package.</p>
+          <p>The two Gumroad links at the bottom of the popup open a new tab only when you click them; from that point Gumroad's own privacy policy applies.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="term" aria-labelledby="t4">
+      <h2 id="t4"><span class="num">04</span>권한</h2>
+      <div class="cols">
+        <div class="ko">
+          <span class="lang-tag">한국어</span>
+          <ul>
+            <li><code>activeTab</code> — 사용자가 아이콘을 누른 그 탭만 읽기 위해 사용합니다.</li>
+            <li><code>scripting</code> — 위 진단 함수 1개를 그 탭에서 한 번 실행하기 위해 사용합니다.</li>
+            <li>호스트 권한은 요청하지 않습니다.</li>
+          </ul>
+        </div>
+        <div class="en" lang="en">
+          <span class="lang-tag">English</span>
+          <ul>
+            <li><code>activeTab</code> — to read only the tab you activated the extension on.</li>
+            <li><code>scripting</code> — to run that one read-only check function in the tab.</li>
+            <li>No host permissions are requested.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="term" aria-labelledby="t5">
+      <h2 id="t5"><span class="num">05</span>아동</h2>
+      <div class="cols">
+        <div class="ko">
+          <span class="lang-tag">한국어</span>
+          <p>이 확장 프로그램은 아동을 대상으로 하지 않으며, 아동의 정보를 수집하지 않습니다.</p>
+        </div>
+        <div class="en" lang="en">
+          <span class="lang-tag">English</span>
+          <p>The extension is not directed to children and collects no data from them.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="term" aria-labelledby="t6">
+      <h2 id="t6"><span class="num">06</span>변경</h2>
+      <div class="cols">
+        <div class="ko">
+          <span class="lang-tag">한국어</span>
+          <p>이 방침이 바뀌면 이 문서와 스토어 등록 정보에 반영하고 최종 수정일을 갱신합니다.</p>
+        </div>
+        <div class="en" lang="en">
+          <span class="lang-tag">English</span>
+          <p>If this policy changes, the document and the store listing will be updated with a new date.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="term contact" aria-labelledby="t7">
+      <h2 id="t7"><span class="num">07</span>문의</h2>
+      <div class="cols">
+        <div class="ko">
+          <span class="lang-tag">한국어</span>
+          <p><a href="mailto:snsk5139@gmail.com">snsk5139@gmail.com</a></p>
+        </div>
+        <div class="en" lang="en">
+          <span class="lang-tag">English</span>
+          <p><a href="mailto:snsk5139@gmail.com">snsk5139@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2027 Monoframe Studio · Monoframe GEO &amp; AI Readiness Checker v1.0.0</span>
+    <span><a href="index.html">Monoframe Studio 홈</a> · <a href="llms.txt">llms.txt</a></span>
+  </div>
+</footer>
+</body>
+</html>
