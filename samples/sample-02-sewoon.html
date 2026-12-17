@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>세운테크 SEWOON TECH — 산업용 센서·계측</title>
+<meta name="description" content="반도체·2차전지 장비 라인에 들어가는 압력·유량·진동 센서를 설계·제조합니다. 현장 조건 진단부터 양산 납품까지, Lot별 교정 성적서와 함께.">
+<meta name="theme-color" content="#f5f7f8">
+<meta property="og:title" content="세운테크 — 측정이 정확하면 공정이 멈추지 않습니다">
+<meta property="og:description" content="산업용 압력·유량·진동 센서 제조. 현장 진단 · 규격 설계 · 시제품 검증 · 양산 납품.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f1619'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%231e5f7a' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f5f7f8; --card:#fff; --ink:#0e1418; --sub:#4c5a62; --mut:#87939a;
+    --line:#dae1e4; --accent:#1e5f7a; --accent-2:#b4663a; --dark:#0f1619; --tint:#e8eef1;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --serif:"Iowan Old Style","Source Serif 4","Noto Serif KR",Georgia,serif;
+    --max:1200px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.68;
+    -webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .skip{position:absolute;left:-9999px;background:var(--accent);color:#fff;padding:.7rem 1rem;z-index:200}
+  .skip:focus{left:1rem;top:1rem}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px}
+  .kicker{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;
+    font-size:.82rem;letter-spacing:.06em;padding:.9rem 1.6rem;border:1px solid var(--accent);cursor:pointer;
+    transition:background .2s,color .2s}
+  .btn:hover{background:var(--dark);border-color:var(--dark)}
+  .btn.ghost{background:transparent;color:var(--accent)}
+  .btn.ghost:hover{background:var(--accent);color:#fff}
+  .link{font-size:.8rem;color:var(--accent);letter-spacing:.04em}
+  .link::after{content:" →"}
+
+  header.site{position:sticky;top:0;z-index:60;background:rgba(245,247,248,.94);backdrop-filter:blur(10px);
+    border-bottom:1px solid transparent;transition:border-color .25s}
+  header.site.stuck{border-bottom-color:var(--line)}
+  .bar{display:flex;align-items:center;gap:26px;min-height:74px}
+  .brand{font-size:.86rem;font-weight:700;letter-spacing:.3em}
+  .brand small{display:block;font-weight:400;font-size:.6rem;letter-spacing:.14em;color:var(--mut);margin-top:.28rem}
+  nav.main{margin-left:auto;display:flex;gap:22px;font-size:.8rem;color:var(--sub)}
+  nav.main a{padding:.3rem 0;border-bottom:1px solid transparent}
+  nav.main a:hover{border-bottom-color:var(--accent);color:var(--ink)}
+  .menu-btn{display:none;background:none;border:0;font:inherit;font-size:.8rem;cursor:pointer;margin-left:auto}
+
+  .hero{display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:start;padding:52px 0 40px}
+  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,4vw,3.4rem);line-height:1.16;
+    letter-spacing:-.025em;margin:1rem 0 0}
+  .hero .lede{color:var(--sub);max-width:30em;margin:1.4rem 0 0;font-size:.95rem;line-height:1.9}
+  .hero .cta{display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap}
+
+  .spec{background:var(--dark);color:#eaf0f2;padding:28px 30px}
+  .spec .top{display:flex;justify-content:space-between;align-items:baseline;
+    border-bottom:1px solid #232f35;padding-bottom:.9rem}
+  .spec .top span{font-size:.6rem;letter-spacing:.22em;color:#7e8f97}
+  .spec h2{font-family:var(--serif);font-weight:400;font-size:1.12rem;margin:.6rem 0 0}
+  .spec dl{margin:1.2rem 0 0}
+  .spec .row{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid #1e2a2f;padding:.62rem 0}
+  .spec dt{font-size:.78rem;color:#7e8f97;margin:0}
+  .spec dd{margin:0;font-family:var(--mono);font-size:.78rem;color:#eaf0f2}
+  .spec .note{font-size:.64rem;color:#5d6c73;margin:1rem 0 0;letter-spacing:.04em}
+
+  .numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;border-top:1px solid var(--line);
+    padding:26px 0 30px}
+  .numbers b{display:block;font-family:var(--serif);font-weight:400;font-size:1.9rem;letter-spacing:-.03em}
+  .numbers span{font-size:.72rem;color:var(--mut);letter-spacing:.08em}
+
+  section{padding:62px 0;border-top:1px solid var(--line)}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:2.2rem}
+  h2.big{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,2.5vw,2.1rem);letter-spacing:-.02em;margin:.7rem 0 0}
+
+  .products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .prod{background:var(--card);border:1px solid var(--line);padding:24px;transition:border-color .2s,transform .2s}
+  .prod:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .prod .code{font-family:var(--mono);font-size:.7rem;color:var(--accent);letter-spacing:.08em}
+  .prod h3{font-family:var(--serif);font-weight:400;font-size:1.2rem;margin:.5rem 0 0}
+  .prod .dial{width:34px;height:34px;border:1px solid var(--accent);border-radius:50%;position:relative;
+    float:right;margin-top:-1.6rem}
+  .prod .dial::after{content:"";position:absolute;inset:10px;background:var(--accent);border-radius:50%}
+  .prod table{width:100%;border-collapse:collapse;margin:1rem 0 0;font-size:.76rem}
+  .prod th{text-align:left;font-weight:400;color:var(--mut);padding:.34rem 0;border-top:1px solid var(--line)}
+  .prod td{text-align:right;font-family:var(--mono);font-size:.74rem;padding:.34rem 0;border-top:1px solid var(--line)}
+  .prod p{margin:1rem 0 0;font-size:.78rem;color:var(--sub)}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .step{border-top:2px solid var(--line);padding-top:1rem}
+  .step b{font-family:var(--mono);font-size:.7rem;color:var(--accent-2)}
+  .step h4{font-family:var(--serif);font-weight:400;font-size:1.05rem;margin:.4rem 0 .3rem}
+  .step p{margin:0;font-size:.78rem;color:var(--sub);line-height:1.75}
+
+  .certs{background:var(--tint);padding:26px 30px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .certs .label{font-size:.68rem;letter-spacing:.2em;color:var(--mut);margin-right:6px}
+  .certs span{border:1px solid var(--line);background:var(--card);color:var(--accent);
+    font-size:.74rem;padding:.36rem .8rem}
+
+  .rfq{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+  .rfq p{color:var(--sub);font-size:.9rem;line-height:1.85}
+  form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .field{display:flex;flex-direction:column;gap:.4rem}
+  .field.full{grid-column:1/-1}
+  label{font-size:.7rem;letter-spacing:.1em;color:var(--mut)}
+  input,select,textarea{font:inherit;font-size:.86rem;padding:.7rem .8rem;border:1px solid var(--line);
+    background:var(--card);color:var(--ink);border-radius:0}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
+  textarea{min-height:96px;resize:vertical}
+  .form-note{grid-column:1/-1;font-size:.72rem;color:var(--mut);margin:0}
+  .ok{grid-column:1/-1;background:#e6f2ec;border:1px solid #b9d9c9;color:#175c3f;
+    font-size:.82rem;padding:.8rem 1rem;display:none}
+  .ok.show{display:block}
+
+  footer.site{padding:40px 0 32px;border-top:1px solid var(--line)}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.74rem;color:var(--mut)}
+  .notice{margin-top:1.1rem;font-size:.72rem;color:var(--mut);max-width:66ch}
+
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .65s ease,transform .65s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:980px){
+    .hero,.rfq{grid-template-columns:1fr;gap:34px}
+    .products,.steps{grid-template-columns:1fr 1fr}
+    .numbers{grid-template-columns:1fr 1fr}
+    nav.main{display:none}
+    nav.main.open{display:flex;position:absolute;left:0;right:0;top:74px;background:var(--bg);
+      flex-direction:column;padding:1rem 28px;gap:12px;border-bottom:1px solid var(--line)}
+    .menu-btn{display:block}
+  }
+  @media (max-width:620px){
+    .products,.steps,form{grid-template-columns:1fr}
+    section{padding:44px 0}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+    .reveal{opacity:1 !important;transform:none !important}
+  }
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<header class="site" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">SEWOON TECH<small>세운테크 · 산업용 센서</small></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">메뉴</button>
+    <nav class="main" id="nav" aria-label="주요 메뉴">
+      <a href="#about">회사소개</a>
+      <a href="#products">제품</a>
+      <a href="#process">기술</a>
+      <a href="#certs">인증</a>
+      <a href="#rfq">견적문의</a>
+    </nav>
+    <a class="btn" href="#rfq" style="margin-left:24px">견적 문의</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero" id="about">
+    <div>
+      <p class="kicker">Industrial sensing · since 2004</p>
+      <h1>측정이 정확하면<br>공정이 멈추지 않습니다</h1>
+      <p class="lede">반도체·2차전지 장비 라인에 들어가는 압력·유량·진동 센서를 만듭니다.
+        현장 조건을 먼저 재고, 규격을 맞춰 납품합니다.</p>
+      <div class="cta">
+        <a class="btn" href="#products">제품 카탈로그</a>
+        <a class="btn ghost" href="#rfq">견적 요청</a>
+      </div>
+    </div>
+    <div class="spec">
+      <div class="top"><span>FIELD RECORD</span><span class="mono">2026.12</span></div>
+      <h2>납품 규격 요약</h2>
+      <dl>
+        <div class="row"><dt>정밀도</dt><dd>±0.02 % F.S.</dd></div>
+        <div class="row"><dt>응답 시간</dt><dd>2.4 ms</dd></div>
+        <div class="row"><dt>동작 온도</dt><dd>-40 – 125 ℃</dd></div>
+        <div class="row"><dt>보호 등급</dt><dd>IP67 · IP69K</dd></div>
+        <div class="row"><dt>출력</dt><dd>4–20 mA · RS-485</dd></div>
+      </dl>
+      <p class="note">예시 데이터 · 모델별 상이</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="numbers">
+      <div><b>12종</b><span>센서 라인업</span></div>
+      <div><b>38개국</b><span>수출 국가</span></div>
+      <div><b>0.3 %</b><span>현장 재작업률</span></div>
+      <div><b>24시간</b><span>기술 대응</span></div>
+    </div>
+  </div>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">01 — 제품</p>
+          <h2 class="big">라인에 맞춰 고르는 세 가지</h2>
+        </div>
+        <a class="link" href="#rfq">규격 상담</a>
+      </div>
+      <div class="products">
+        <article class="prod reveal">
+          <span class="dial"></span>
+          <span class="code">SW-P300</span>
+          <h3>압력 센서</h3>
+          <table>
+            <tr><th>측정 범위</th><td>0 – 400 bar</td></tr>
+            <tr><th>재질</th><td>316L</td></tr>
+            <tr><th>적용</th><td>유압 · 수압</td></tr>
+          </table>
+          <p>고압 세척 라인에서도 드리프트를 억제하는 스테인리스 다이어프램.</p>
+        </article>
+        <article class="prod reveal">
+          <span class="dial"></span>
+          <span class="code">SW-F120</span>
+          <h3>유량 센서</h3>
+          <table>
+            <tr><th>측정 범위</th><td>0.2 – 20 L/min</td></tr>
+            <tr><th>정밀도</th><td>±1 %</td></tr>
+            <tr><th>적용</th><td>냉각수 · 약액</td></tr>
+          </table>
+          <p>약액 농도 변화에 둔감한 비접촉 측정 방식.</p>
+        </article>
+        <article class="prod reveal">
+          <span class="dial"></span>
+          <span class="code">SW-V80</span>
+          <h3>진동 센서</h3>
+          <table>
+            <tr><th>주파수</th><td>10 – 1,000 Hz</td></tr>
+            <tr><th>축</th><td>3축</td></tr>
+            <tr><th>적용</th><td>회전기 · 펌프</td></tr>
+          </table>
+          <p>베어링 이상을 조기에 잡는 대역 분해 출력.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">02 — 적용 공정</p>
+          <h2 class="big">네 단계로 납품합니다</h2>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><b>01</b><h4>현장 진단</h4><p>압력·유량·진동 조건과 설치 공간을 먼저 확인합니다.</p></div>
+        <div class="step reveal"><b>02</b><h4>규격 설계</h4><p>포트 규격·케이블·신호 방식을 라인에 맞춰 정합니다.</p></div>
+        <div class="step reveal"><b>03</b><h4>시제품 검증</h4><p>2주 현장 테스트 후 재현성과 드리프트를 확인합니다.</p></div>
+        <div class="step reveal"><b>04</b><h4>양산 납품</h4><p>Lot별 교정 성적서와 함께 출고합니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certs" style="padding-top:0;border-top:0">
+    <div class="wrap">
+      <div class="certs">
+        <span class="label">품질 · 인증</span>
+        <span>ISO 9001</span><span>IECEx</span><span>CE</span><span>RoHS</span><span>교정 성적서</span>
+        <span style="border:0;background:none;color:var(--mut);font-size:.68rem;margin-left:auto">예시 표기</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="rfq">
+    <div class="wrap rfq">
+      <div>
+        <p class="kicker">03 — 견적 문의</p>
+        <h2 class="big">모델과 환경을 알려 주세요</h2>
+        <p>모델·수량·사용 환경을 적어 주시면 24시간 안에 규격과 단가를 회신합니다.
+          정해진 규격이 없으면 현장 조건부터 함께 정리해 드립니다.</p>
+        <p style="font-size:.8rem;color:var(--mut)">이 폼은 포트폴리오용 예시이며, 전송된 내용은 어디에도 저장되지 않습니다.</p>
+      </div>
+      <form id="rfqForm" novalidate>
+        <div class="field"><label for="co">회사명</label><input id="co" name="co" required autocomplete="organization"></div>
+        <div class="field"><label for="who">담당자 · 연락처</label><input id="who" name="who" required></div>
+        <div class="field"><label for="model">모델</label>
+          <select id="model" name="model">
+            <option>SW-P300 · 압력</option>
+            <option>SW-F120 · 유량</option>
+            <option>SW-V80 · 진동</option>
+            <option>미정 · 상담 필요</option>
+          </select>
+        </div>
+        <div class="field"><label for="qty">수량</label><input id="qty" name="qty" inputmode="numeric" placeholder="예: 20"></div>
+        <div class="field full"><label for="env">사용 환경</label>
+          <textarea id="env" name="env" placeholder="예: 냉각수 배관 6bar, 실내 40℃, 월 2회 세척"></textarea></div>
+        <p class="form-note">필수 항목: 회사명, 담당자 · 연락처</p>
+        <div class="ok" id="ok" role="status">접수 예시가 완료되었습니다. 실제 상품에서는 지정한 메일로 전달됩니다.</div>
+        <div class="field full"><button class="btn" type="submit">견적 요청 보내기</button></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <span>SEWOON TECH</span>
+      <span>경기 안산 · 시화공단 · 기술문의 · 납품 · A/S</span>
+    </div>
+    <p class="notice">이 페이지는 홈페이지 제작 서비스의 포트폴리오용으로 만든 가상 기업 샘플입니다.
+      실존하는 회사가 아니며, 규격·실적·인증 표기는 모두 구성 예시입니다.</p>
+  </div>
+</footer>
+
+<script>
+  const head = document.querySelector('header.site');
+  addEventListener('scroll', () => head.classList.toggle('stuck', scrollY > 8), {passive:true});
+
+  const btn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+  nav.addEventListener('click', e => { if (e.target.tagName === 'A') nav.classList.remove('open'); });
+
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  const form = document.getElementById('rfqForm'), ok = document.getElementById('ok');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const need = ['co', 'who'].map(id => document.getElementById(id));
+    const bad = need.find(el => !el.value.trim());
+    if (bad) {
+      bad.focus();
+      bad.style.borderColor = '#b4663a';
+      ok.classList.remove('show');
+      return;
+    }
+    ok.classList.add('show');
+    form.reset();
+    ok.scrollIntoView({block:'nearest', behavior:'smooth'});
+  });
+</script>
+</body>
+</html>

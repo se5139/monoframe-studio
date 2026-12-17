@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>결담 GYEOLDAM — 한 알에 계절을 담습니다</title>
+<meta name="description" content="쌀과 꿀로 반죽해 두 번 튀기고 계절 과일로 마무리하는 한과 공방, 결담. 선물 상자와 정기구독 안내.">
+<meta name="theme-color" content="#fbf7f0">
+<meta property="og:title" content="결담 GYEOLDAM — 한 알에 계절을 담습니다">
+<meta property="og:description" content="한과 공방 결담. 이번 달 여섯 알, 선물 포장, 계절 정기구독.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23211d18'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%239a5b3c' stroke-width='1.5'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#fbf7f0; --bg-2:#f5eee2; --ink:#211d18; --sub:#57503f; --mut:#8c8271;
+    --line:#e3dac9; --accent:#9a5b3c; --dark:#26211b;
+    --t1:#efe4d2; --t2:#e7d8c0; --t3:#dcc9ae;
+    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo",Georgia,serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --max:1180px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  img{max-width:100%}
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:.7rem 1rem;z-index:200}
+  .skip:focus{left:1rem;top:1rem}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px}
+  .kicker{font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--accent)}
+  .rule{height:1px;background:var(--line);border:0;margin:0}
+
+  /* header */
+  header.site{position:sticky;top:0;z-index:60;background:rgba(251,247,240,.92);backdrop-filter:blur(12px);
+    border-bottom:1px solid transparent;transition:border-color .3s}
+  header.site.stuck{border-bottom-color:var(--line)}
+  .bar{display:flex;align-items:center;gap:28px;min-height:78px}
+  .brand{font-family:var(--serif);font-size:1.3rem;letter-spacing:.14em;line-height:1.1}
+  .brand small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.22em;color:var(--mut);margin-top:.34rem}
+  nav.main{margin-left:auto;display:flex;gap:26px;font-size:.82rem;color:var(--sub);letter-spacing:.06em}
+  nav.main a{padding:.3rem 0;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+  nav.main a:hover{border-bottom-color:var(--accent);color:var(--ink)}
+  .cart{display:flex;align-items:center;gap:.4rem;font-size:.76rem;color:var(--mut);white-space:nowrap}
+  .cart b{font-family:var(--mono);font-size:.72rem;color:var(--ink);background:var(--t2);border-radius:999px;padding:.1rem .42rem}
+  .cart.pop b{animation:pop .4s ease}
+  @keyframes pop{50%{transform:scale(1.35)}}
+  .menu-btn{display:none;appearance:none;background:none;border:0;font-size:.8rem;color:var(--ink);cursor:pointer}
+
+  /* hero */
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start;padding:56px 0 44px}
+  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.6vw,4.1rem);line-height:1.12;
+    letter-spacing:-.03em;margin:1rem 0 0}
+  .hero p.lede{color:var(--sub);max-width:27em;margin:1.6rem 0 0;font-size:.98rem;line-height:1.95}
+  .cta{display:flex;align-items:center;gap:1.4rem;margin-top:2.2rem}
+  .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--dark);color:var(--bg);
+    font-size:.82rem;letter-spacing:.08em;padding:.95rem 1.7rem;border:1px solid var(--dark);cursor:pointer;
+    transition:background .2s,color .2s,transform .2s}
+  .btn:hover{background:transparent;color:var(--ink);transform:translateY(-1px)}
+  .btn.line{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn.line:hover{border-color:var(--ink)}
+  .link-arrow{font-size:.82rem;letter-spacing:.06em;color:var(--accent)}
+  .link-arrow::after{content:" →";transition:content .2s}
+  .still{background:var(--t1);padding:28px;position:relative}
+  .still .frame{border:1px solid rgba(154,91,60,.35);padding:26px}
+  .boxrow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .box{aspect-ratio:1;background:var(--t2);border:1px solid rgba(154,91,60,.22);display:grid;place-items:center}
+  .box.alt{background:var(--t3)}
+  .box span{width:34%;aspect-ratio:1;border:1px solid rgba(154,91,60,.5);border-radius:50%}
+  .box.wide{grid-column:1/-1;aspect-ratio:auto;height:76px;background:var(--t2);
+    display:flex;align-items:center;justify-content:space-between;padding:0 18px;
+    font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--accent)}
+  .still .cap{font-size:.66rem;letter-spacing:.14em;color:var(--accent);margin-top:18px}
+
+  /* facts */
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:26px 0 30px;border-top:1px solid var(--line)}
+  .facts div span{display:block;font-size:.64rem;letter-spacing:.2em;color:var(--mut);margin-bottom:.4rem}
+  .facts div b{font-weight:500;font-size:.9rem;letter-spacing:.02em}
+
+  /* products */
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:2.4rem}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,2.6vw,2.3rem);letter-spacing:-.02em;margin:.7rem 0 0}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .card{display:flex;flex-direction:column}
+  .card .shot{background:var(--t1);aspect-ratio:4/3;position:relative;overflow:hidden}
+  .card:nth-child(2) .shot{background:var(--t2)}
+  .card:nth-child(3) .shot{background:var(--t3)}
+  .shot i{position:absolute;inset:22% 30%;border:1px solid rgba(90,72,52,.55);display:block}
+  .shot i.ring{inset:32% 38%;border-radius:50%}
+  .shot i.stack{inset:30% 34%;box-shadow:-8px -8px 0 -1px rgba(90,72,52,.25),-16px -16px 0 -1px rgba(90,72,52,.14)}
+  .card .tag{position:absolute;left:14px;top:14px;background:var(--bg);color:var(--accent);
+    font-size:.6rem;letter-spacing:.14em;padding:.28rem .55rem}
+  .card h3{font-family:var(--serif);font-weight:400;font-size:1.15rem;margin:1rem 0 .2rem}
+  .card p{margin:0;color:var(--mut);font-size:.82rem}
+  .card .buy{display:flex;align-items:baseline;justify-content:space-between;margin-top:.9rem;
+    border-top:1px solid var(--line);padding-top:.8rem}
+  .card .price{font-family:var(--mono);font-size:.86rem;color:var(--accent)}
+  .card button{appearance:none;background:none;border:0;color:var(--sub);font:inherit;font-size:.76rem;
+    letter-spacing:.06em;cursor:pointer;padding:0}
+  .card button:hover{color:var(--accent)}
+
+  /* story */
+  .story{display:grid;grid-template-columns:.92fr 1fr;gap:56px;align-items:center}
+  .story .photo{background:var(--t2);aspect-ratio:4/3;position:relative}
+  .story .photo::after{content:"";position:absolute;inset:26%;border:1px solid rgba(90,72,52,.45);border-radius:50%}
+  .story .photo span{position:absolute;left:18px;bottom:16px;font-size:.62rem;letter-spacing:.16em;color:var(--sub)}
+  .story p{color:var(--sub);font-size:.95rem;line-height:1.95}
+  .milestones{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:2.2rem;
+    border-top:1px solid var(--line);padding-top:1.4rem}
+  .milestones b{display:block;font-family:var(--mono);font-size:.78rem;color:var(--accent)}
+  .milestones span{font-size:.72rem;color:var(--mut)}
+
+  /* subscribe */
+  .sub{background:var(--dark);color:var(--bg);padding:44px 48px;display:flex;align-items:center;
+    justify-content:space-between;gap:32px;flex-wrap:wrap}
+  .sub h2{color:var(--bg);margin-top:.9rem}
+  .sub .kicker{color:#c6b8a3}
+  .sub p{color:#b8ab98;font-size:.84rem;margin:.8rem 0 0}
+  .sub .btn{background:var(--bg);color:var(--dark);border-color:var(--bg)}
+  .sub .btn:hover{background:transparent;color:var(--bg)}
+
+  /* store */
+  .store{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  .hours{list-style:none;margin:1.4rem 0 0;padding:0;font-size:.88rem}
+  .hours li{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:.72rem 0}
+  .hours li span:last-child{font-family:var(--mono);font-size:.8rem;color:var(--sub)}
+  .map{background:var(--bg-2);aspect-ratio:16/10;position:relative;background-image:
+    linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+    background-size:56px 56px;display:grid;place-items:center}
+  .map .pin{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 10px rgba(154,91,60,.16)}
+  .map .lbl{position:absolute;left:16px;bottom:14px;font-size:.68rem;letter-spacing:.1em;color:var(--sub)}
+
+  footer.site{padding:44px 0 34px;border-top:1px solid var(--line)}
+  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:.74rem;color:var(--mut)}
+  .foot .notice{margin-top:1.2rem;font-size:.72rem;color:var(--mut);max-width:60ch}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:960px){
+    .hero,.story,.store{grid-template-columns:1fr;gap:36px}
+    .grid3{grid-template-columns:1fr 1fr}
+    .facts{grid-template-columns:1fr 1fr;gap:18px}
+    nav.main{display:none}
+    nav.main.open{display:flex;position:absolute;left:0;right:0;top:78px;flex-direction:column;
+      background:var(--bg);border-bottom:1px solid var(--line);padding:1rem 28px;gap:14px}
+    .menu-btn{display:block;margin-left:auto}
+    .cart{margin-left:0}
+  }
+  @media (max-width:620px){
+    .grid3{grid-template-columns:1fr}
+    .sub{padding:32px 24px}
+    section{padding:48px 0}
+    .cta{flex-wrap:wrap;gap:1rem}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+    .reveal{opacity:1 !important;transform:none !important}
+  }
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<header class="site" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">결담<small>GYEOLDAM · 한과 공방</small></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">메뉴</button>
+    <nav class="main" id="nav" aria-label="주요 메뉴">
+      <a href="#craft">공방</a>
+      <a href="#products">제품</a>
+      <a href="#subscribe">정기구독</a>
+      <a href="#store">매장</a>
+    </nav>
+    <span class="cart" id="cart">장바구니 <b id="cartN">0</b></span>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <div>
+      <p class="kicker">Han-gwa atelier · since 2019</p>
+      <h1>한 알에,<br>계절을 담습니다</h1>
+      <p class="lede">쌀과 꿀로 반죽해 두 번 튀기고, 계절 과일로 마무리합니다.
+        여섯 알이 든 상자 하나에 한 달의 기념일을 담아 보내 드립니다.</p>
+      <div class="cta">
+        <a class="btn" href="#products">제품 보기</a>
+        <a class="link-arrow" href="#subscribe">정기구독 안내</a>
+      </div>
+    </div>
+    <div class="still">
+      <div class="frame">
+        <div class="boxrow">
+          <div class="box"><span></span></div>
+          <div class="box alt"><span></span></div>
+          <div class="box wide"><em>SEASON 01 · 유자 · 밤 · 대추</em><em>6구 · 24,000</em></div>
+        </div>
+        <p class="cap">선물 상자 · 리본 · 손글씨 카드 포함</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="facts">
+      <div><span>재료</span><b>국내산 쌀 · 무첨가</b></div>
+      <div><span>수령</span><b>성수 공방 · 당일 픽업</b></div>
+      <div><span>배송</span><b>전국 · 2일 이내</b></div>
+      <div><span>보관</span><b>상온 14일</b></div>
+    </div>
+  </div>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">01 — 제품</p>
+          <h2>이번 달 여섯 알</h2>
+        </div>
+        <a class="link-arrow" href="#products">전체 9종 보기</a>
+      </div>
+      <div class="grid3">
+        <article class="card reveal">
+          <div class="shot"><span class="tag">선물세트</span><i></i></div>
+          <h3>유자 정과</h3>
+          <p>유자청에 일주일 절인 뒤 말린 정과</p>
+          <div class="buy"><span class="price">24,000원</span><button data-add>담기 +</button></div>
+        </article>
+        <article class="card reveal">
+          <div class="shot"><span class="tag">시즌한정</span><i class="ring"></i></div>
+          <h3>밤 약과</h3>
+          <p>국산 밤을 갈아 넣은 겨울 한정</p>
+          <div class="buy"><span class="price">18,000원</span><button data-add>담기 +</button></div>
+        </article>
+        <article class="card reveal">
+          <div class="shot"><span class="tag">상시</span><i class="stack"></i></div>
+          <h3>대추 강정</h3>
+          <p>현미를 튀겨 대추 시럽에 버무린 강정</p>
+          <div class="buy"><span class="price">16,000원</span><button data-add>담기 +</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap story">
+      <div class="photo reveal"><span>공방 · 성수동</span></div>
+      <div>
+        <p class="kicker">02 — 공방 이야기</p>
+        <h2>두 번 튀기고,<br>사흘을 기다립니다</h2>
+        <p>한과는 빠르게 만들 수 없습니다. 반죽을 쉬게 하고, 기름 온도를 맞추고,
+          시럽이 굳기를 기다립니다. 그 시간이 식감이 됩니다.</p>
+        <div class="milestones">
+          <div><b>2019</b><span>공방 개업</span></div>
+          <div><b>2023</b><span>정기구독 시작</span></div>
+          <div><b>2026</b><span>8,400 상자 출고</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" style="padding-top:0">
+    <div class="wrap">
+      <div class="sub reveal">
+        <div>
+          <p class="kicker">정기구독</p>
+          <h2>계절 한과 · 3개월 배송</h2>
+          <p>매달 다른 구성 · 선물 포장 무료 · 언제든 일시정지</p>
+        </div>
+        <button class="btn" data-add>월 39,000원 시작</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="store">
+    <div class="wrap store">
+      <div>
+        <p class="kicker">03 — 매장</p>
+        <h2>오시는 길</h2>
+        <ul class="hours">
+          <li><span>월 – 금</span><span>09:00 – 19:00</span></li>
+          <li><span>토 – 일</span><span>10:00 – 18:00</span></li>
+          <li><span>휴무</span><span>매월 첫째 주 월요일</span></li>
+          <li><span>주차</span><span>건물 뒤 2대</span></li>
+        </ul>
+      </div>
+      <div class="map reveal"><span class="pin"></span><span class="lbl">서울 성동구 성수이로 · 도보 6분</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <span>결담 · GYEOLDAM</span>
+      <span>서울 성동구 성수이로 00 · 사업자 정보 · 이용약관 · 개인정보 처리방침</span>
+    </div>
+    <p class="notice">이 페이지는 홈페이지 제작 서비스의 포트폴리오용으로 만든 가상 브랜드 샘플입니다.
+      실존하는 가게가 아니며, 가격·실적·주소는 모두 예시입니다.</p>
+  </div>
+</footer>
+
+<script>
+  // 헤더 테두리
+  const head = document.querySelector('header.site');
+  addEventListener('scroll', () => head.classList.toggle('stuck', scrollY > 8), {passive:true});
+
+  // 모바일 메뉴
+  const btn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+  nav.addEventListener('click', e => { if (e.target.tagName === 'A') nav.classList.remove('open'); });
+
+  // 스크롤 등장
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {threshold:.18});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // 장바구니 (데모)
+  const cart = document.getElementById('cart'), n = document.getElementById('cartN');
+  let count = 0;
+  document.querySelectorAll('[data-add]').forEach(b => b.addEventListener('click', () => {
+    n.textContent = String(++count);
+    cart.classList.remove('pop'); void cart.offsetWidth; cart.classList.add('pop');
+    b.textContent = '담김 ✓';
+    setTimeout(() => { b.textContent = '담기 +'; }, 1200);
+  }));
+</script>
+</body>
+</html>

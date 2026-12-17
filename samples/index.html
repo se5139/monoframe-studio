@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>홈페이지 샘플 3종 — MONOFRAME STUDIO</title>
+<meta name="description" content="소상공인·중소기업·대기업 홈페이지 제작 샘플. 결담(로컬 커머스), 세운테크(B2B 제조), 한빛에너지(IR·ESG·글로벌) 세 사이트를 직접 열어볼 수 있습니다.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0b'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23c9b48b' stroke-width='1.4'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0a0a0b; --card:#111113; --ink:#f2efe7; --sub:#a9a49a; --dim:#7d7971;
+    --line:#26262a; --brass:#c9b48b; --sage:#93b0a2;
+    --serif:"Iowan Old Style","Source Serif 4","Noto Serif KR",Georgia,serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;
+    -webkit-font-smoothing:antialiased}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;
+    background:radial-gradient(1000px 560px at 80% -10%,rgba(201,180,139,.10),transparent 62%)}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:64px 28px 80px;position:relative}
+  .kicker{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--brass)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,3.6vw,2.9rem);letter-spacing:-.03em;
+    line-height:1.2;margin:1rem 0 0}
+  .lede{color:var(--sub);max-width:44em;margin:1.2rem 0 0;font-size:.94rem}
+  .grid{display:grid;gap:1px;background:var(--line);margin-top:3rem;border:1px solid var(--line)}
+  .item{background:var(--bg);padding:1.6rem 1.8rem;display:grid;grid-template-columns:7rem 1fr auto;
+    gap:.4rem 1.4rem;align-items:baseline;transition:background .2s}
+  .item:hover{background:var(--card)}
+  .item .tier{font-size:.66rem;letter-spacing:.2em;color:var(--brass)}
+  .item h2{font-family:var(--serif);font-weight:400;font-size:1.25rem;margin:0}
+  .item p{margin:.35rem 0 0;color:var(--sub);font-size:.82rem;grid-column:2}
+  .item .open{font-size:.76rem;color:var(--sage);white-space:nowrap}
+  .item .open::after{content:" →"}
+  .meta{display:flex;gap:2.4rem;flex-wrap:wrap;margin-top:2.6rem;font-size:.76rem;color:var(--dim)}
+  .meta b{display:block;color:var(--ink);font-weight:400;font-size:.84rem;margin-top:.2rem}
+  footer{border-top:1px solid var(--line);margin-top:3.4rem;padding-top:1.4rem;font-size:.72rem;color:var(--dim)}
+  @media (max-width:640px){
+    .item{grid-template-columns:1fr;gap:.5rem}
+    .item p,.item .open{grid-column:1}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Monoframe Studio · Samples</p>
+  <h1>같은 기준으로 만든 세 사이트</h1>
+  <p class="lede">소상공인 · 중소기업 · 대기업. 규모에 따라 페이지 수와 언어가 달라질 뿐, 구조 설계 → 디자인 시스템 →
+    퍼블리싱 → 검색 세팅 → 인수인계의 순서는 같습니다. 아래 세 페이지는 모두 실제로 열리는 샘플입니다.</p>
+
+  <div class="grid">
+    <a class="item" href="sample-01-gyeoldam.html">
+      <span class="tier">01 소상공인</span>
+      <h2>결담 — 한과 공방 · 로컬 커머스</h2>
+      <p>단일 페이지 8구간 · 상품 카드 · 정기구독 배너 · 모바일 하단 고정 버튼</p>
+      <span class="open">열어 보기</span>
+    </a>
+    <a class="item" href="sample-02-sewoon.html">
+      <span class="tier">02 중소기업</span>
+      <h2>세운테크 — 산업용 센서 제조</h2>
+      <p>6페이지 구성 · 규격 표 · 적용 공정 4단계 · 견적 접수 폼</p>
+      <span class="open">열어 보기</span>
+    </a>
+    <a class="item" href="sample-03-hanbit.html">
+      <span class="tier">03 대기업</span>
+      <h2>한빛에너지 — 코퍼레이트 · IR · ESG</h2>
+      <p>10~12페이지 · 주가 카드 · 공시 목록 · ESG 지표 · 한국어 / 영어 전환</p>
+      <span class="open">열어 보기</span>
+    </a>
+  </div>
+
+  <div class="meta">
+    <div>만든 방식<b>HTML · CSS · JavaScript (외부 요청 0)</b></div>
+    <div>화면 폭<b>360 · 768 · 1280 · 1920</b></div>
+    <div>납품 형태<b>소스 파일 · 구독 없음</b></div>
+  </div>
+
+  <footer>
+    세 사이트는 포트폴리오용으로 만든 가상 브랜드입니다. 실존하는 가게·회사가 아니며, 가격·실적·인증·주가 표기는 모두 예시입니다.
+  </footer>
+</div>
+</body>
+</html>

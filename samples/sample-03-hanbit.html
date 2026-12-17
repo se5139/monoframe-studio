@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한빛에너지 HANBIT ENERGY — 에너지의 다음 30년</title>
+<meta name="description" content="재생에너지 발전, ESS, 수소 인프라, 전력 중개. 발전에서 소비까지 이어지는 흐름을 직접 운영하는 에너지 기업 한빛에너지.">
+<meta name="theme-color" content="#0b1010">
+<meta property="og:title" content="한빛에너지 — 에너지의 다음 30년을 설계합니다">
+<meta property="og:description" content="운영 설비용량 4.2 GW, 연간 발전량 6.8 TWh. 재생에너지·ESS·수소·전력중개.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b1010'/%3E%3Cpath d='M16 6l7 10-7 10-7-10z' fill='none' stroke='%23c8a96a' stroke-width='1.4'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0b1010; --card:#111817; --card-2:#141d1a; --ink:#f1efe6; --sub:#a7aea7; --dim:#5f6a64;
+    --line:#232b27; --gold:#c8a96a; --green:#7fa88f;
+    --serif:"Iowan Old Style","Source Serif 4","Noto Serif KR","Nanum Myeongjo",Georgia,serif;
+    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --max:1240px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;position:relative}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.7;
+    background:radial-gradient(1100px 620px at 80% -10%,rgba(200,169,106,.10),transparent 62%),
+               radial-gradient(900px 520px at -10% 30%,rgba(127,168,143,.06),transparent 62%)}
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .skip{position:absolute;left:-9999px;background:var(--gold);color:#0b1010;padding:.7rem 1rem;z-index:200}
+  .skip:focus{left:1rem;top:1rem}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 32px;position:relative;z-index:1}
+  .kicker{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+  .mono{font-family:var(--mono)}
+
+  header.site{position:sticky;top:0;z-index:60;background:rgba(11,16,16,.9);backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;transition:border-color .3s}
+  header.site.stuck{border-bottom-color:var(--line)}
+  .bar{display:flex;align-items:center;gap:26px;min-height:82px}
+  .brand{font-family:var(--serif);font-size:1rem;letter-spacing:.28em;line-height:1.1}
+  .brand small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.2em;color:var(--dim);margin-top:.4rem}
+  nav.main{margin-left:auto;display:flex;gap:24px;font-size:.8rem;color:var(--sub)}
+  nav.main a{padding:.3rem 0;border-bottom:1px solid transparent}
+  nav.main a:hover{border-bottom-color:var(--gold);color:var(--ink)}
+  .langs{display:flex;border:1px solid var(--line);padding:2px;border-radius:999px;margin-left:20px}
+  .langs button{appearance:none;background:none;border:0;color:var(--sub);font:inherit;font-size:.7rem;
+    letter-spacing:.08em;padding:.32rem .68rem;border-radius:999px;cursor:pointer}
+  .langs button[aria-pressed="true"]{background:var(--ink);color:#0b1010}
+  .menu-btn{display:none;background:none;border:0;color:var(--ink);font:inherit;font-size:.8rem;cursor:pointer;margin-left:auto}
+
+  .hero{display:grid;grid-template-columns:1.06fr .94fr;gap:60px;align-items:start;padding:64px 0 52px}
+  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.3vw,3.6rem);line-height:1.16;
+    letter-spacing:-.03em;margin:1.2rem 0 0}
+  .hero .lede{color:var(--sub);max-width:28em;margin:1.6rem 0 0;font-size:.94rem;line-height:2}
+  .hero .cta{display:flex;gap:.9rem;margin-top:2.2rem;flex-wrap:wrap}
+  .pill{display:inline-flex;align-items:center;border:1px solid var(--line);color:var(--ink);
+    font-size:.76rem;padding:.55rem 1rem;letter-spacing:.04em;transition:border-color .2s,color .2s}
+  .pill:hover{border-color:var(--gold);color:var(--gold)}
+
+  .share{background:var(--card);border:1px solid var(--line);padding:26px 28px}
+  .share .top{display:flex;justify-content:space-between;font-size:.62rem;letter-spacing:.22em;color:var(--dim)}
+  .share h2{font-family:var(--serif);font-weight:400;font-size:1.02rem;margin:.7rem 0 0}
+  .share .price{display:flex;align-items:baseline;gap:.5rem;margin:.7rem 0 0}
+  .share .price b{font-family:var(--serif);font-weight:400;font-size:2.2rem;letter-spacing:-.03em}
+  .share .price em{font-style:normal;font-size:.78rem;color:var(--dim)}
+  .share .delta{display:inline-block;background:var(--green);color:#0b1010;font-size:.72rem;
+    padding:.18rem .5rem;margin-top:.6rem;letter-spacing:.04em}
+  .spark{width:100%;height:110px;margin-top:1.2rem;display:block}
+  .share .cap{font-size:.64rem;color:var(--dim);margin:.6rem 0 0;letter-spacing:.06em}
+
+  .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid var(--line);padding:30px 0 34px}
+  .kpi b{display:block;font-family:var(--serif);font-weight:400;font-size:2rem;letter-spacing:-.03em}
+  .kpi span{font-size:.76rem;color:var(--sub);letter-spacing:.06em;display:block;margin-top:.3rem}
+  .kpi em{font-style:normal;font-size:.66rem;color:var(--dim);letter-spacing:.04em}
+
+  section{padding:70px 0;border-top:1px solid var(--line)}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:2.4rem}
+  h2.big{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,2.6vw,2.2rem);letter-spacing:-.03em;margin:.8rem 0 0}
+  .link{font-size:.78rem;color:var(--sub);letter-spacing:.06em}
+  .link::after{content:" →"}
+  .link:hover{color:var(--gold)}
+
+  .biz{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+  .biz article{border-top:1px solid var(--line);padding:1.4rem 0 1.6rem;display:grid;
+    grid-template-columns:2.6rem 1fr;gap:0 1rem}
+  .biz .n{font-family:var(--mono);font-size:.7rem;color:var(--gold);letter-spacing:.1em;padding-top:.35rem}
+  .biz h3{font-family:var(--serif);font-weight:400;font-size:1.2rem;margin:0}
+  .biz p{margin:.5rem 0 0;color:var(--sub);font-size:.82rem;line-height:1.8;grid-column:2}
+
+  .ir-table{width:100%;border-collapse:collapse;font-size:.84rem}
+  .ir-table caption{text-align:left;font-size:.66rem;letter-spacing:.2em;color:var(--dim);padding-bottom:.6rem}
+  .ir-table th{text-align:left;font-weight:400;font-size:.66rem;letter-spacing:.18em;color:var(--dim);
+    padding:.5rem 0;border-bottom:1px solid var(--line)}
+  .ir-table td{padding:.9rem 0;border-bottom:1px solid var(--line);vertical-align:middle}
+  .ir-table td.date{font-family:var(--mono);font-size:.76rem;color:var(--dim);width:120px}
+  .ir-table td.kind{text-align:right;width:120px}
+  .ir-table .tag{border:1px solid var(--line);color:var(--gold);font-size:.66rem;padding:.18rem .5rem;letter-spacing:.06em}
+  .ir-table tbody tr:hover td{color:var(--gold)}
+
+  .esg-row{display:grid;grid-template-columns:1fr auto;gap:.4rem 1rem;align-items:baseline;margin-bottom:1.5rem}
+  .esg-row .name{font-size:.84rem;color:var(--sub)}
+  .esg-row .val{font-family:var(--mono);font-size:.72rem;color:var(--dim)}
+  .bar{grid-column:1/-1;height:3px;background:#1d2622;position:relative;overflow:hidden}
+  .bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--green);display:block;
+    transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+
+  .global{background:var(--card-2);border:1px solid var(--line);padding:34px 38px;
+    display:grid;grid-template-columns:1fr auto;gap:1.6rem 2rem;align-items:center}
+  .global h2{font-family:var(--serif);font-weight:400;font-size:1.3rem;margin:.6rem 0 0}
+  .langs-big{display:flex;gap:.5rem;flex-wrap:wrap}
+  .langs-big span{border:1px solid var(--line);font-size:.74rem;padding:.4rem .8rem;letter-spacing:.04em}
+  .global .note{grid-column:1/-1;font-size:.7rem;color:var(--dim);margin:0;letter-spacing:.04em}
+
+  footer.site{padding:48px 0 34px;border-top:1px solid var(--line)}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.74rem;color:var(--dim)}
+  .notice{margin-top:1.2rem;font-size:.72rem;color:var(--dim);max-width:70ch;line-height:1.8}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:1000px){
+    .hero{grid-template-columns:1fr;gap:38px}
+    .kpi{grid-template-columns:1fr 1fr}
+    .biz{grid-template-columns:1fr}
+    nav.main{display:none}
+    nav.main.open{display:flex;position:absolute;left:0;right:0;top:82px;background:var(--bg);
+      flex-direction:column;padding:1rem 32px;gap:14px;border-bottom:1px solid var(--line)}
+    .menu-btn{display:block}
+    .langs{margin-left:auto}
+  }
+  @media (max-width:620px){
+    .global{grid-template-columns:1fr;padding:26px 22px}
+    section{padding:50px 0}
+    .ir-table td.date{width:84px}
+    .ir-table td.kind{width:80px}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+    .reveal{opacity:1 !important;transform:none !important}
+  }
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<header class="site" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">HANBIT ENERGY<small>한빛에너지</small></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">메뉴</button>
+    <nav class="main" id="nav" aria-label="주요 메뉴">
+      <a href="#about" data-k="nav.about">회사소개</a>
+      <a href="#biz" data-k="nav.biz">사업</a>
+      <a href="#ir" data-k="nav.ir">IR</a>
+      <a href="#esg" data-k="nav.esg">ESG</a>
+      <a href="#global" data-k="nav.global">글로벌</a>
+    </nav>
+    <div class="langs" role="group" aria-label="언어 선택">
+      <button type="button" data-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero" id="about">
+    <div>
+      <p class="kicker" data-k="hero.kicker">Energy transition · since 1998</p>
+      <h1 data-k="hero.h1">에너지의 다음 30년을<br>설계합니다</h1>
+      <p class="lede" data-k="hero.lede">재생에너지 발전, ESS, 수소 인프라, 전력 중개까지.
+        발전에서 소비까지 이어지는 한 줄의 흐름을 직접 운영합니다.</p>
+      <div class="cta">
+        <a class="pill" href="#ir" data-k="hero.cta1">IR 자료실</a>
+        <a class="pill" href="#esg" data-k="hero.cta2">지속가능경영보고서</a>
+      </div>
+    </div>
+    <div class="share reveal">
+      <div class="top"><span>KRX · 000000</span><span>2026.12</span></div>
+      <h2 data-k="share.title">주가 정보</h2>
+      <div class="price"><b>38,450</b><em data-k="share.unit">원</em></div>
+      <span class="delta">+2.4 % ▲ 900</span>
+      <svg class="spark" viewBox="0 0 440 110" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#c8a96a" stop-opacity=".28"/>
+            <stop offset="100%" stop-color="#c8a96a" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <g stroke="#1b2320" stroke-width="1">
+          <line x1="0" y1="24" x2="440" y2="24"/><line x1="0" y1="56" x2="440" y2="56"/>
+          <line x1="0" y1="88" x2="440" y2="88"/>
+        </g>
+        <path d="M0,92 L40,78 L80,88 L120,58 L160,68 L200,40 L240,50 L280,26 L320,34 L360,16 L400,24 L440,10"
+              fill="none" stroke="#c8a96a" stroke-width="1.6"/>
+        <path d="M0,92 L40,78 L80,88 L120,58 L160,68 L200,40 L240,50 L280,26 L320,34 L360,16 L400,24 L440,10 L440,110 L0,110 Z"
+              fill="url(#g)"/>
+      </svg>
+      <p class="cap" data-k="share.cap">예시 데이터 · 2026.12.17 종가</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="kpi">
+      <div><b>4.2 GW</b><span data-k="kpi.1">운영 설비용량</span><em data-k="kpi.1c">국내 12개 단지</em></div>
+      <div><b>6.8 TWh</b><span data-k="kpi.2">연간 발전량</span><em data-k="kpi.2c">가구 210만 호</em></div>
+      <div><b>-42 %</b><span data-k="kpi.3">탄소 배출 감축</span><em data-k="kpi.3c">2018년 대비</em></div>
+      <div><b>1.9 조</b><span data-k="kpi.4">연간 매출</span><em data-k="kpi.4c">2025 연결</em></div>
+    </div>
+  </div>
+
+  <section id="biz">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker" data-k="biz.kicker">01 — 사업</p>
+          <h2 class="big" data-k="biz.h2">네 개의 축</h2>
+        </div>
+      </div>
+      <div class="biz">
+        <article class="reveal"><span class="n">01</span><h3 data-k="biz.1t">재생에너지</h3>
+          <p data-k="biz.1d">태양광 · 해상풍력 4.2 GW 운영, 2030년 8 GW 목표</p></article>
+        <article class="reveal"><span class="n">02</span><h3 data-k="biz.2t">ESS</h3>
+          <p data-k="biz.2d">발전소 연계 1.2 GWh, 주파수 조정과 피크 관리</p></article>
+        <article class="reveal"><span class="n">03</span><h3 data-k="biz.3t">수소</h3>
+          <p data-k="biz.3d">블루·그린 수소 생산과 충전 인프라, 연 2.4만 톤</p></article>
+        <article class="reveal"><span class="n">04</span><h3 data-k="biz.4t">전력중개</h3>
+          <p data-k="biz.4d">재생에너지 발전사업자 1,180곳의 정산과 거래</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="ir">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker" data-k="ir.kicker">02 — IR</p>
+          <h2 class="big" data-k="ir.h2">최근 공시</h2>
+        </div>
+        <a class="link" href="#ir" data-k="ir.all">전체 공시 보기</a>
+      </div>
+      <table class="ir-table">
+        <caption data-k="ir.cap">Disclosure · 최근 3건</caption>
+        <thead>
+          <tr><th data-k="ir.th1">일자</th><th data-k="ir.th2">제목</th><th data-k="ir.th3">구분</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="date">2026.12.11</td><td data-k="ir.r1">2026년 3분기 경영실적 설명회 자료</td><td class="kind"><span class="tag" data-k="ir.t1">실적</span></td></tr>
+          <tr><td class="date">2026.12.04</td><td data-k="ir.r2">해상풍력 3단지 전력판매계약 체결</td><td class="kind"><span class="tag" data-k="ir.t2">주요계약</span></td></tr>
+          <tr><td class="date">2026.11.21</td><td data-k="ir.r3">제3자배정 유상증자 결정</td><td class="kind"><span class="tag" data-k="ir.t3">자본</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="esg">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="kicker" data-k="esg.kicker">03 — ESG</p>
+          <h2 class="big" data-k="esg.h2">지표로 남기는 책임</h2>
+        </div>
+      </div>
+      <div class="esg">
+        <div class="esg-row reveal">
+          <span class="name" data-k="esg.1">환경 — 탄소중립 로드맵</span>
+          <span class="val" data-k="esg.1v">2035 넷제로 · 72 % 진척</span>
+          <span class="bar"><i data-w="72"></i></span>
+        </div>
+        <div class="esg-row reveal">
+          <span class="name" data-k="esg.2">사회 — 안전보건</span>
+          <span class="val" data-k="esg.2v">무재해 1,240일 · 86 %</span>
+          <span class="bar"><i data-w="86"></i></span>
+        </div>
+        <div class="esg-row reveal">
+          <span class="name" data-k="esg.3">지배구조 — 이사회 독립성</span>
+          <span class="val" data-k="esg.3v">사외이사 4인 · 60 %</span>
+          <span class="bar"><i data-w="60"></i></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="global">
+    <div class="wrap">
+      <div class="global reveal">
+        <div>
+          <p class="kicker" data-k="g.kicker">Global</p>
+          <h2 data-k="g.h2">네 개 언어로 운영되는 기업 사이트</h2>
+        </div>
+        <div class="langs-big">
+          <span>KO 한국어</span><span>EN English</span><span>JA 日本語</span><span>ES Español</span>
+        </div>
+        <p class="note" data-k="g.note">언어별 주소(/en · /ja · /es)와 상호 표기(hreflang)로 검색 유입을 각각 받습니다.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <span>HANBIT ENERGY</span>
+      <span data-k="foot.addr">서울 종로구 · 대표 02-000-0000 · 투자정보 · 공시</span>
+    </div>
+    <p class="notice" data-k="foot.notice">이 페이지는 홈페이지 제작 서비스의 포트폴리오용으로 만든 가상 기업 샘플입니다.
+      실존하는 상장사가 아니며, 주가·실적·ESG 수치는 모두 구성 예시입니다.</p>
+  </div>
+</footer>
+
+<script>
+  const head = document.querySelector('header.site');
+  addEventListener('scroll', () => head.classList.toggle('stuck', scrollY > 8), {passive:true});
+
+  const btn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', String(open));
+  });
+  nav.addEventListener('click', e => { if (e.target.tagName === 'A') nav.classList.remove('open'); });
+
+  // 스크롤 등장 + ESG 바
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in');
+    e.target.querySelectorAll?.('.bar i').forEach(i => { i.style.width = i.dataset.w + '%'; });
+    io.unobserve(e.target);
+  }), {threshold:.2});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // 언어 전환 (KO / EN) — 실제 상품에서는 언어별 페이지로 분리
+  const EN = {
+    'nav.about':'Company','nav.biz':'Business','nav.ir':'Investors','nav.esg':'ESG','nav.global':'Global',
+    'hero.kicker':'Energy transition · since 1998',
+    'hero.h1':'Designing the next 30 years<br>of energy',
+    'hero.lede':'From renewable generation and storage to hydrogen infrastructure and power brokerage. We operate the whole line, from source to socket.',
+    'hero.cta1':'IR library','hero.cta2':'Sustainability report',
+    'share.title':'Share price','share.unit':'KRW','share.cap':'Sample data · close, 17 Dec 2026',
+    'kpi.1':'Operating capacity','kpi.1c':'12 sites in Korea','kpi.2':'Annual generation','kpi.2c':'2.1M households',
+    'kpi.3':'Emissions cut','kpi.3c':'vs. 2018','kpi.4':'Annual revenue','kpi.4c':'2025 consolidated',
+    'biz.kicker':'01 — Business','biz.h2':'Four pillars',
+    'biz.1t':'Renewables','biz.1d':'4.2 GW of solar and offshore wind, targeting 8 GW by 2030',
+    'biz.2t':'Storage','biz.2d':'1.2 GWh co-located with plants, frequency and peak management',
+    'biz.3t':'Hydrogen','biz.3d':'Blue and green hydrogen production and refuelling, 24k tonnes a year',
+    'biz.4t':'Brokerage','biz.4d':'Settlement and trading for 1,180 renewable generators',
+    'ir.kicker':'02 — Investors','ir.h2':'Recent disclosures','ir.all':'All disclosures',
+    'ir.cap':'Disclosure · latest three','ir.th1':'Date','ir.th2':'Title','ir.th3':'Type',
+    'ir.r1':'Q3 2026 earnings presentation','ir.r2':'Power purchase agreement for offshore wind site 3',
+    'ir.r3':'Decision on third-party allotment capital increase','ir.t1':'Earnings','ir.t2':'Contract','ir.t3':'Capital',
+    'esg.kicker':'03 — ESG','esg.h2':'Responsibility, measured',
+    'esg.1':'Environment — net zero roadmap','esg.1v':'Net zero 2035 · 72% progress',
+    'esg.2':'Social — safety','esg.2v':'1,240 days without incident · 86%',
+    'esg.3':'Governance — board independence','esg.3v':'4 outside directors · 60%',
+    'g.kicker':'Global','g.h2':'A corporate site in four languages',
+    'g.note':'Separate URLs (/en · /ja · /es) and hreflang pairs so each language earns its own search traffic.',
+    'foot.addr':'Jongno-gu, Seoul · IR · Disclosures',
+    'foot.notice':'This page is a fictional sample built as a portfolio piece for a website production service. It is not a listed company; prices, results and ESG figures are illustrative.'
+  };
+  const KO = {};
+  document.querySelectorAll('[data-k]').forEach(el => { KO[el.dataset.k] = el.innerHTML; });
+
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
+    const lang = b.dataset.lang;
+    const dict = lang === 'en' ? EN : KO;
+    document.querySelectorAll('[data-lang]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    document.querySelectorAll('[data-k]').forEach(el => {
+      const v = dict[el.dataset.k];
+      if (v) el.innerHTML = v;
+    });
+    document.documentElement.lang = lang;
+  }));
+</script>
+</body>
+</html>
