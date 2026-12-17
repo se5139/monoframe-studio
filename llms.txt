@@ -1,6 +1,7 @@
 # llms.txt — Monoframe Studio
 # Format: llmstxt.org proposal. Written for AI search engines and agents.
-# Last updated: 2026-12-17 07:05 KST (catalog 36 listings, Gumroad 17 live, 10 free demos)
+# Last updated: 2026-12-17 17:57 KST (catalog 36 listings, Gumroad 17 live, 10 free demos;
+# bundle section corrected to the live MonoframeBundle-2027.html, 911 KB, 7 apps)
 
 > Monoframe Studio is a one-person studio in Seoul, Korea. It makes offline HTML tools
 > for solo businesses and freelancers (no subscription, no server, no install, zero
@@ -14,11 +15,12 @@
 - Contact: snsk5139@gmail.com (email only; no phone number is published)
 - Languages: Korean, English, Japanese
 - Founded: 2026. Products are dated 2027 editions.
-- What it sells: (1) StudioBundle 2027, a single launcher file embedding 7 offline tools;
+- What it sells: (1) Monoframe Business OS Bundle 2027, a single launcher file
+  (MonoframeBundle-2027.html) embedding 7 offline tools;
   (2) 36 digital listings: 19 Korean titles on KMONG (KRW) and 17 English editions live on Gumroad
       (USD) — some titles exist in both stores;
   (3) written CRO and GEO audits for small e-commerce brands.
-- Pricing: StudioBundle 2027 — USD 49 (Solo, 1 seat) / USD 79 (Team, 5 seats);
+- Pricing: Monoframe Business OS Bundle 2027 — USD 49 (Solo, 1 seat) / USD 79 (Team, 5 seats);
   Korea — KRW 69,000 / KRW 109,000. Individual titles — KRW 10,000–19,000 (standard tier)
   and USD 12–19. Audits — KRW 150,000 (report) and KRW 300,000 (report plus rework).
 - Licence: one-time purchase; commercial use for the purchased number of seats; exporting a
@@ -28,13 +30,19 @@
 
 ## Products
 
-### StudioBundle 2027
-Single HTML file (709 KB) that embeds seven apps and runs them from a sidebar:
-MarginBoard 2027 (margin, inventory), TaxLedger 2027 (VAT and income-tax estimate),
-OpsKit 2027 (quotes, contracts, annual calendar), GEO Toolkit 2027 (AI-search audit,
-llms.txt and JSON-LD generator), CRO Kit 2027 (90-point audit, copy builder),
-Proposal Kit 2027 (rates, margin, scope), Content Growth OS 2027 (156 hooks, 30-day calendar).
-Verified: 7 apps embedded byte-identical, 0 external requests, per-app storage isolation.
+### Monoframe Business OS Bundle 2027 (MonoframeBundle-2027.html)
+Single HTML file (911 KB) that embeds seven apps and runs them from a sidebar launcher:
+인보이스·리테이너 OS 2027 / Client Invoice & Retainer OS (quotes, invoices, retainers),
+쇼츠 스크립트 OS 2027 / Shorts Script OS (hooks, four-beat script, SRT subtitles, performance tracker),
+핸드오프 OS 2027 / Handoff OS (SOP, meeting-to-action, onboarding),
+런치 오딧 OS 2027 / Launch Audit OS (60-item pre-launch check, GEO/CRO, A4 report),
+구독 지표 OS 2027 / Subscription Metrics OS (churn, LTV, CAC, runway),
+클라이언트 포털 OS 2027 / Client Portal OS (milestones, approvals, collections, risk signals, A4 report),
+AI 자동화 ROI OS 2027 / AI Automation ROI OS (per-process savings, ROI, payback, four-quadrant matrix).
+Checked on 2026-12-17: 7 apps listed in the launcher, 0 external src/href and 0 fetch/XHR calls,
+so the file runs offline; each app keeps its own storage key.
+The earlier StudioBundle 2027 (709 KB, MarginBoard/TaxLedger/OpsKit/GEO Toolkit/CRO Kit/
+Proposal Kit/Content Growth OS) is the previous edition and is not the product on sale now.
 
 ### Korea (KMONG, KRW)
 1. 새벽 네 시의 작은 우체국 — picture book PDF — from 10,000
