@@ -5,371 +5,1137 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>한빛에너지 HANBIT ENERGY — 에너지의 다음 30년</title>
 <meta name="description" content="재생에너지 발전, ESS, 수소 인프라, 전력 중개. 발전에서 소비까지 이어지는 흐름을 직접 운영하는 에너지 기업 한빛에너지.">
-<meta name="theme-color" content="#0b1010">
+<meta name="theme-color" content="#050e0c">
 <meta property="og:title" content="한빛에너지 — 에너지의 다음 30년을 설계합니다">
 <meta property="og:description" content="운영 설비용량 4.2 GW, 연간 발전량 6.8 TWh. 재생에너지·ESS·수소·전력중개.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b1010'/%3E%3Cpath d='M16 6l7 10-7 10-7-10z' fill='none' stroke='%23c8a96a' stroke-width='1.4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23050e0c'/%3E%3Cpath d='M6 21a10 10 0 0 1 20 0z' fill='none' stroke='%23d3b06a' stroke-width='1.6'/%3E%3Cpath d='M4 25h24' stroke='%2374cfa9' stroke-width='1.6'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"한빛에너지 HANBIT ENERGY","description":"재생에너지·ESS·수소·전력중개를 운영하는 에너지 기업. 포트폴리오용 가상 기업 예시.","address":{"@type":"PostalAddress","addressLocality":"서울 종로구","addressCountry":"KR"}}
+</script>
 <style>
   :root{
-    --bg:#0b1010; --card:#111817; --card-2:#141d1a; --ink:#f1efe6; --sub:#a7aea7; --dim:#5f6a64;
-    --line:#232b27; --gold:#c8a96a; --green:#7fa88f;
-    --serif:"Iowan Old Style","Source Serif 4","Noto Serif KR","Nanum Myeongjo",Georgia,serif;
-    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
-    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    --max:1240px;
+    --bg:#050e0c; --bg-2:#091713; --surface:#0c1e19; --surface-2:#102520;
+    --ink:#f0eee2; --ink-2:#d4d4c6; --sub:#a2b3a8; --mut:#6a7e74;
+    --line:rgba(240,238,226,.14); --line-2:rgba(240,238,226,.07);
+    --gold:#d3b06a; --gold-2:#e8cf97; --mint:#74cfa9; --sky:#7ab8e0;
+    --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua","Noto Serif KR","Nanum Myeongjo",Georgia,serif;
+    --sans:"Pretendard","Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+    --max:1320px; --ease:cubic-bezier(.16,1,.3,1);
   }
   *,*::before,*::after{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;
-    -webkit-font-smoothing:antialiased;position:relative}
-  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.7;
-    background:radial-gradient(1100px 620px at 80% -10%,rgba(200,169,106,.10),transparent 62%),
-               radial-gradient(900px 520px at -10% 30%,rgba(127,168,143,.06),transparent 62%)}
+    -webkit-font-smoothing:antialiased;overflow-x:hidden}
+  ::selection{background:var(--gold);color:#0b1512}
+  img,svg{max-width:100%;display:block}
   a{color:inherit;text-decoration:none}
+  button,input,select,textarea{font:inherit;color:inherit}
+  button{background:none;border:0;cursor:pointer}
   :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-  .skip{position:absolute;left:-9999px;background:var(--gold);color:#0b1010;padding:.7rem 1rem;z-index:200}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:#0b1512;padding:.7rem 1rem;z-index:300}
   .skip:focus{left:1rem;top:1rem}
-  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 32px;position:relative;z-index:1}
-  .kicker{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 36px}
+  .kicker{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600}
   .mono{font-family:var(--mono)}
-
-  header.site{position:sticky;top:0;z-index:60;background:rgba(11,16,16,.9);backdrop-filter:blur(14px);
-    border-bottom:1px solid transparent;transition:border-color .3s}
-  header.site.stuck{border-bottom-color:var(--line)}
-  .bar{display:flex;align-items:center;gap:26px;min-height:82px}
-  .brand{font-family:var(--serif);font-size:1rem;letter-spacing:.28em;line-height:1.1}
-  .brand small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.2em;color:var(--dim);margin-top:.4rem}
-  nav.main{margin-left:auto;display:flex;gap:24px;font-size:.8rem;color:var(--sub)}
-  nav.main a{padding:.3rem 0;border-bottom:1px solid transparent}
-  nav.main a:hover{border-bottom-color:var(--gold);color:var(--ink)}
-  .langs{display:flex;border:1px solid var(--line);padding:2px;border-radius:999px;margin-left:20px}
-  .langs button{appearance:none;background:none;border:0;color:var(--sub);font:inherit;font-size:.7rem;
-    letter-spacing:.08em;padding:.32rem .68rem;border-radius:999px;cursor:pointer}
-  .langs button[aria-pressed="true"]{background:var(--ink);color:#0b1010}
-  .menu-btn{display:none;background:none;border:0;color:var(--ink);font:inherit;font-size:.8rem;cursor:pointer;margin-left:auto}
-
-  .hero{display:grid;grid-template-columns:1.06fr .94fr;gap:60px;align-items:start;padding:64px 0 52px}
-  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.3vw,3.6rem);line-height:1.16;
-    letter-spacing:-.03em;margin:1.2rem 0 0}
-  .hero .lede{color:var(--sub);max-width:28em;margin:1.6rem 0 0;font-size:.94rem;line-height:2}
-  .hero .cta{display:flex;gap:.9rem;margin-top:2.2rem;flex-wrap:wrap}
-  .pill{display:inline-flex;align-items:center;border:1px solid var(--line);color:var(--ink);
-    font-size:.76rem;padding:.55rem 1rem;letter-spacing:.04em;transition:border-color .2s,color .2s}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.03em}
+  h2.big{font-size:clamp(2rem,3.6vw,3.3rem);line-height:1.12;margin:.9rem 0 0}
+  .sub-lede{color:var(--sub);font-size:.95rem;line-height:1.9;max-width:38em;margin:1rem 0 0}
+  .progress{position:fixed;left:0;right:0;top:0;height:2px;z-index:200;background:linear-gradient(90deg,var(--mint),var(--gold));
+    transform-origin:0 50%;transform:scaleX(0)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-size:.82rem;letter-spacing:.05em;
+    padding:.95rem 1.6rem;border:1px solid var(--gold);background:var(--gold);color:#0b1512;cursor:pointer;
+    transition:background .3s var(--ease),color .3s var(--ease),border-color .3s,transform .3s var(--ease)}
+  .btn:hover{background:var(--gold-2);border-color:var(--gold-2);transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn.ghost:hover{border-color:var(--gold);color:var(--gold);background:transparent}
+  .btn .arr{transition:transform .3s var(--ease)}
+  .btn:hover .arr{transform:translateX(4px)}
+  .pill{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line);padding:.6rem 1.05rem;font-size:.78rem;
+    letter-spacing:.03em;color:var(--ink-2);transition:border-color .25s,color .25s,background .25s}
   .pill:hover{border-color:var(--gold);color:var(--gold)}
+  .pill[aria-pressed="true"],.pill[aria-selected="true"]{background:var(--ink);color:#0b1512;border-color:var(--ink)}
 
-  .share{background:var(--card);border:1px solid var(--line);padding:26px 28px}
-  .share .top{display:flex;justify-content:space-between;font-size:.62rem;letter-spacing:.22em;color:var(--dim)}
-  .share h2{font-family:var(--serif);font-weight:400;font-size:1.02rem;margin:.7rem 0 0}
-  .share .price{display:flex;align-items:baseline;gap:.5rem;margin:.7rem 0 0}
-  .share .price b{font-family:var(--serif);font-weight:400;font-size:2.2rem;letter-spacing:-.03em}
-  .share .price em{font-style:normal;font-size:.78rem;color:var(--dim)}
-  .share .delta{display:inline-block;background:var(--green);color:#0b1010;font-size:.72rem;
-    padding:.18rem .5rem;margin-top:.6rem;letter-spacing:.04em}
-  .spark{width:100%;height:110px;margin-top:1.2rem;display:block}
-  .share .cap{font-size:.64rem;color:var(--dim);margin:.6rem 0 0;letter-spacing:.06em}
+  /* header */
+  header.site{position:fixed;left:0;right:0;top:0;z-index:100;border-bottom:1px solid transparent;transition:background .35s,border-color .35s}
+  header.site.stuck{background:rgba(5,14,12,.86);backdrop-filter:blur(16px);border-bottom-color:var(--line-2)}
+  header .bar{display:flex;align-items:center;gap:28px;min-height:86px}
+  .brand{display:flex;align-items:center;gap:.75rem;flex:none}
+  .brand svg{width:34px;height:34px}
+  .brand-word{font-family:var(--serif);font-size:1.02rem;letter-spacing:.2em;line-height:1.1}
+  .brand-word small{display:block;font-family:var(--sans);font-size:.56rem;letter-spacing:.28em;color:var(--mut);margin-top:.3rem}
+  nav.main{margin-left:auto;display:flex;gap:1.9rem;font-size:.8rem;color:var(--sub)}
+  nav.main a{position:relative;padding:.4rem 0;transition:color .25s}
+  nav.main a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);
+    transform-origin:left;transition:transform .4s var(--ease)}
+  nav.main a:hover{color:var(--ink)}
+  nav.main a:hover::after{transform:scaleX(1)}
+  .head-right{display:flex;align-items:center;gap:.7rem}
+  .langs{display:flex;border:1px solid var(--line);padding:2px}
+  .langs button{font-size:.66rem;letter-spacing:.1em;padding:.34rem .62rem;color:var(--sub);transition:background .25s,color .25s}
+  .langs button[aria-pressed="true"]{background:var(--ink);color:#0b1512}
+  .head-cta{padding:.62rem 1.05rem;font-size:.76rem}
+  .menu-btn{display:none;width:40px;height:40px;border:1px solid var(--line);place-items:center}
+  .menu-btn span{display:block;width:16px;height:1px;background:var(--ink);position:relative}
+  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:16px;height:1px;background:var(--ink)}
 
-  .kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid var(--line);padding:30px 0 34px}
-  .kpi b{display:block;font-family:var(--serif);font-weight:400;font-size:2rem;letter-spacing:-.03em}
-  .kpi span{font-size:.76rem;color:var(--sub);letter-spacing:.06em;display:block;margin-top:.3rem}
-  .kpi em{font-style:normal;font-size:.66rem;color:var(--dim);letter-spacing:.04em}
+  /* hero */
+  .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
+  .scene{position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,#030a09 0%,#07130f 42%,#0d241d 72%,#123028 100%)}
+  .scene svg{position:absolute;left:0;bottom:0;width:100%;height:100%}
+  #particles{position:absolute;inset:0;z-index:-1;width:100%;height:100%;opacity:.85}
+  .hero::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+    background:linear-gradient(90deg,rgba(4,11,10,.82) 0%,rgba(4,11,10,.5) 42%,rgba(4,11,10,.1) 78%),
+               linear-gradient(0deg,rgba(5,14,12,.92) 0%,transparent 34%)}
+  .hero-inner{position:relative;z-index:1;padding:150px 0 46px}
+  .hero h1{font-size:clamp(2.7rem,5.8vw,5.3rem);line-height:1.08;letter-spacing:-.045em;margin:1.4rem 0 0}
+  .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+  .hero h1 .ln > span{display:block;transform:translateY(110%);transition:transform 1.15s var(--ease);transition-delay:calc(var(--i,0) * 120ms + 150ms)}
+  body.loaded .hero h1 .ln > span{transform:none}
+  .hero h1 em{font-style:italic;color:var(--gold-2);letter-spacing:-.02em}
+  .hero .sub-lede{color:#c3cec7;opacity:0;transform:translateY(14px);transition:all .9s var(--ease) .5s;font-size:1rem}
+  body.loaded .hero .sub-lede{opacity:1;transform:none}
+  .hero .cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2.2rem;opacity:0;transform:translateY(14px);transition:all .9s var(--ease) .64s}
+  body.loaded .hero .cta{opacity:1;transform:none}
+  .hero-live{position:absolute;right:36px;top:50%;transform:translateY(-50%);z-index:1;width:250px;border-left:1px solid var(--line);padding-left:24px;
+    display:grid;gap:1.3rem;opacity:0;transition:opacity 1s var(--ease) .9s}
+  body.loaded .hero-live{opacity:1}
+  .hero-live div > span{display:block;font-family:var(--mono);font-size:.58rem;letter-spacing:.16em;color:var(--mut);margin-bottom:.25rem}
+  .hero-live div b{font-family:var(--mono);font-size:1.15rem;font-weight:500;color:var(--ink)}
+  .hero-live div b small{font-size:.6rem;color:var(--sub);margin-left:.25rem}
+  .hero-strip{position:relative;z-index:1;border-top:1px solid var(--line);background:rgba(5,14,12,.55);backdrop-filter:blur(8px)}
+  .hero-strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .hero-strip div{padding:16px 0;border-left:1px solid var(--line-2);padding-left:22px}
+  .hero-strip div:first-child{border-left:0;padding-left:0}
+  .hero-strip span{display:block;font-size:.62rem;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+  .hero-strip b{font-family:var(--mono);font-size:.86rem;font-weight:500;color:var(--ink-2)}
+  .scroll-cue{position:absolute;left:50%;bottom:92px;z-index:2;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.5rem;
+    font-family:var(--mono);font-size:.56rem;letter-spacing:.24em;color:var(--mut)}
+  .scroll-cue i{display:block;width:1px;height:42px;background:linear-gradient(var(--gold),transparent);animation:cue 2.2s ease-in-out infinite;transform-origin:top}
+  @keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(0);transform-origin:bottom}}
 
-  section{padding:70px 0;border-top:1px solid var(--line)}
-  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:2.4rem}
-  h2.big{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,2.6vw,2.2rem);letter-spacing:-.03em;margin:.8rem 0 0}
-  .link{font-size:.78rem;color:var(--sub);letter-spacing:.06em}
-  .link::after{content:" →"}
-  .link:hover{color:var(--gold)}
+  /* turbines */
+  .blades{transform-box:fill-box;transform-origin:center;animation:rot 14s linear infinite}
+  .b2{animation-duration:18s}.b3{animation-duration:11s}.b4{animation-duration:16s}
+  @keyframes rot{to{transform:rotate(360deg)}}
 
-  .biz{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
-  .biz article{border-top:1px solid var(--line);padding:1.4rem 0 1.6rem;display:grid;
-    grid-template-columns:2.6rem 1fr;gap:0 1rem}
-  .biz .n{font-family:var(--mono);font-size:.7rem;color:var(--gold);letter-spacing:.1em;padding-top:.35rem}
-  .biz h3{font-family:var(--serif);font-weight:400;font-size:1.2rem;margin:0}
-  .biz p{margin:.5rem 0 0;color:var(--sub);font-size:.82rem;line-height:1.8;grid-column:2}
+  /* kpi */
+  .kpi{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .kpi > div{padding:40px 30px 38px 0;position:relative}
+  .kpi > div + div{border-left:1px solid var(--line);padding-left:30px}
+  .kpi .idx{font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;color:var(--gold)}
+  .kpi b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,3.6vw,3.1rem);letter-spacing:-.04em;line-height:1;margin-top:1.1rem}
+  .kpi b .pre,.kpi b .suf{font-size:.45em;letter-spacing:0;margin:0 .12em;color:var(--sub);font-family:var(--sans)}
+  .kpi span.lbl{display:block;font-size:.8rem;color:var(--ink-2);margin-top:.7rem}
+  .kpi em{display:block;font-style:normal;font-size:.68rem;color:var(--mut);margin-top:.3rem;letter-spacing:.02em}
 
-  .ir-table{width:100%;border-collapse:collapse;font-size:.84rem}
-  .ir-table caption{text-align:left;font-size:.66rem;letter-spacing:.2em;color:var(--dim);padding-bottom:.6rem}
-  .ir-table th{text-align:left;font-weight:400;font-size:.66rem;letter-spacing:.18em;color:var(--dim);
-    padding:.5rem 0;border-bottom:1px solid var(--line)}
-  .ir-table td{padding:.9rem 0;border-bottom:1px solid var(--line);vertical-align:middle}
-  .ir-table td.date{font-family:var(--mono);font-size:.76rem;color:var(--dim);width:120px}
-  .ir-table td.kind{text-align:right;width:120px}
-  .ir-table .tag{border:1px solid var(--line);color:var(--gold);font-size:.66rem;padding:.18rem .5rem;letter-spacing:.06em}
-  .ir-table tbody tr:hover td{color:var(--gold)}
+  /* sections */
+  section{padding:112px 0;border-top:1px solid var(--line)}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:3rem;flex-wrap:wrap}
+  .sec-head .side{font-size:.74rem;color:var(--mut);letter-spacing:.04em;text-align:right;line-height:1.8}
+  [data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .95s var(--ease),transform .95s var(--ease);transition-delay:var(--d,0ms)}
+  [data-reveal].in{opacity:1;transform:none}
+  .no-js [data-reveal]{opacity:1;transform:none}
 
-  .esg-row{display:grid;grid-template-columns:1fr auto;gap:.4rem 1rem;align-items:baseline;margin-bottom:1.5rem}
-  .esg-row .name{font-size:.84rem;color:var(--sub)}
-  .esg-row .val{font-family:var(--mono);font-size:.72rem;color:var(--dim)}
-  .bar{grid-column:1/-1;height:3px;background:#1d2622;position:relative;overflow:hidden}
-  .bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--green);display:block;
-    transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+  /* business */
+  .biz{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+  .biz article{padding:30px 26px 34px 0;border-bottom:1px solid var(--line);transition:background .3s;position:relative}
+  .biz article + article{border-left:1px solid var(--line);padding-left:26px}
+  .biz article::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--gold);transform:scaleX(0);
+    transform-origin:left;transition:transform .6s var(--ease)}
+  .biz article:hover::before{transform:scaleX(1)}
+  .biz .n{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;color:var(--gold)}
+  .biz h3{font-size:1.5rem;margin:1.2rem 0 .5rem;line-height:1.2}
+  .biz p{color:var(--sub);font-size:.84rem;line-height:1.85;margin:0}
+  .biz .fig{display:block;margin-top:1.6rem;font-family:var(--mono);font-size:.72rem;color:var(--ink-2);letter-spacing:.02em}
+  .biz .fig small{display:block;color:var(--mut);font-family:var(--sans);font-size:.64rem;margin-top:.2rem}
 
-  .global{background:var(--card-2);border:1px solid var(--line);padding:34px 38px;
-    display:grid;grid-template-columns:1fr auto;gap:1.6rem 2rem;align-items:center}
-  .global h2{font-family:var(--serif);font-weight:400;font-size:1.3rem;margin:.6rem 0 0}
-  .langs-big{display:flex;gap:.5rem;flex-wrap:wrap}
-  .langs-big span{border:1px solid var(--line);font-size:.74rem;padding:.4rem .8rem;letter-spacing:.04em}
-  .global .note{grid-column:1/-1;font-size:.7rem;color:var(--dim);margin:0;letter-spacing:.04em}
+  /* portfolio */
+  .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+  .filter-count{font-family:var(--mono);font-size:.68rem;color:var(--mut);letter-spacing:.08em;margin-left:auto;align-self:center}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .pcard{background:var(--surface);border:1px solid var(--line);position:relative;overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .5s var(--ease),border-color .3s,opacity .45s ease}
+  .pcard:hover{transform:translateY(-6px);border-color:rgba(211,176,106,.5)}
+  .pcard.hide{display:none}
+  .pcard .visual{height:168px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .pcard .visual svg{position:absolute;right:14px;bottom:0;width:64%;height:auto;opacity:.9}
+  .pcard .visual .code{position:absolute;left:18px;top:16px;font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;color:var(--ink-2)}
+  .pcard .visual .cat{position:absolute;left:18px;bottom:14px;font-size:.64rem;letter-spacing:.12em;color:var(--gold)}
+  .pcard .v-wind{background:linear-gradient(160deg,#0e2a28,#0a1a1a)}
+  .pcard .v-solar{background:linear-gradient(160deg,#2a2413,#141208)}
+  .pcard .v-ess{background:linear-gradient(160deg,#122436,#0a141d)}
+  .pcard .v-h2{background:linear-gradient(160deg,#1b2a2c,#0c1516)}
+  .pcard .v-grid{background:linear-gradient(160deg,#1d2a1f,#0c130e)}
+  .pcard .body{padding:20px 20px 22px;display:flex;flex-direction:column;flex:1}
+  .pcard .status{display:inline-flex;align-items:center;gap:.4rem;font-size:.62rem;letter-spacing:.08em;color:var(--sub)}
+  .pcard .status i{width:6px;height:6px;border-radius:50%;background:var(--mint)}
+  .pcard .status.build i{background:var(--gold)}
+  .pcard .status.plan i{background:var(--mut)}
+  .pcard h3{font-size:1.24rem;line-height:1.3;margin:.7rem 0 .3rem}
+  .pcard .loc{font-size:.76rem;color:var(--mut);letter-spacing:.02em}
+  .pcard .metric{display:flex;justify-content:space-between;align-items:baseline;margin-top:1.2rem;padding-top:.9rem;border-top:1px solid var(--line-2)}
+  .pcard .metric b{font-family:var(--mono);font-size:.92rem;font-weight:500;color:var(--ink)}
+  .pcard .metric span{font-size:.66rem;color:var(--mut);letter-spacing:.04em}
+  .pcard .more{margin-top:1rem;font-size:.72rem;color:var(--gold);letter-spacing:.04em;align-self:flex-start}
+  .pcard .more::after{content:" →";display:inline-block;transition:transform .3s var(--ease)}
+  .pcard .more:hover::after{transform:translateX(4px)}
 
-  footer.site{padding:48px 0 34px;border-top:1px solid var(--line)}
-  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.74rem;color:var(--dim)}
-  .notice{margin-top:1.2rem;font-size:.72rem;color:var(--dim);max-width:70ch;line-height:1.8}
+  /* simulator */
+  .sim{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border:1px solid var(--line);background:var(--surface)}
+  .sim-left{padding:42px 40px;border-right:1px solid var(--line)}
+  .sim-right{padding:42px 40px;background:linear-gradient(150deg,var(--surface-2),var(--surface))}
+  .sim h3{font-size:1.5rem;margin:.6rem 0 .4rem}
+  .sim p{color:var(--sub);font-size:.84rem;line-height:1.85}
+  .slider{margin-top:2.2rem}
+  .slider .row{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.7rem}
+  .slider label{font-size:.82rem;color:var(--ink-2);letter-spacing:.02em}
+  .slider output{font-family:var(--mono);font-size:1rem;color:var(--gold);font-weight:500}
+  .slider output small{font-size:.62rem;color:var(--mut);margin-left:.2em}
+  input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:2px;background:var(--line);outline:none;cursor:pointer}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--gold);border:3px solid #0b1512;box-shadow:0 0 0 1px var(--gold);cursor:grab}
+  input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--gold);border:3px solid #0b1512;box-shadow:0 0 0 1px var(--gold);cursor:grab}
+  .slider .ticks{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.56rem;color:var(--mut);margin-top:.5rem;letter-spacing:.06em}
+  .sim-results{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line-2)}
+  .sim-results div{padding:22px 22px 20px}
+  .sim-results div + div{border-left:1px solid var(--line-2)}
+  .sim-results div:nth-child(n+3){border-top:1px solid var(--line-2)}
+  .sim-results div:nth-child(3){border-left:0}
+  .sim-results div > span{display:block;font-size:.64rem;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+  .sim-results b{display:block;font-family:var(--mono);font-size:1.55rem;font-weight:500;letter-spacing:-.03em;margin-top:.5rem;color:var(--ink)}
+  .sim-results b small{font-size:.5em;color:var(--sub);margin-left:.25em;font-family:var(--sans)}
+  .sim-bar{margin-top:28px}
+  .sim-bar .lbls{display:flex;justify-content:space-between;font-size:.66rem;color:var(--mut);margin-bottom:.5rem}
+  .sim-bar .track{height:6px;background:var(--line-2);position:relative;overflow:hidden}
+  .sim-bar .track i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--mint),var(--gold));transition:width .5s var(--ease)}
+  .sim-actions{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-top:28px}
+  .sim-note{font-size:.66rem;color:var(--mut);margin-top:1rem;line-height:1.7}
 
-  .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
-  .reveal.in{opacity:1;transform:none}
+  /* IR */
+  .ir{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .share{border:1px solid var(--line);background:var(--surface);padding:30px 30px 24px;position:relative;overflow:hidden}
+  .share .top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;color:var(--mut)}
+  .share h3{font-size:1.1rem;margin:.8rem 0 0;font-family:var(--sans);font-weight:500;letter-spacing:0;color:var(--sub);font-size:.8rem}
+  .share .price{display:flex;align-items:baseline;gap:.5rem;margin-top:.5rem}
+  .share .price b{font-family:var(--serif);font-weight:400;font-size:3rem;letter-spacing:-.04em}
+  .share .price em{font-style:normal;font-size:.8rem;color:var(--mut)}
+  .share .delta{display:inline-block;margin-top:.4rem;font-family:var(--mono);font-size:.72rem;color:#0b1512;background:var(--mint);padding:.2rem .5rem;letter-spacing:.04em}
+  .share svg.spark{width:100%;height:120px;margin-top:1.4rem}
+  .share .cap{font-size:.64rem;color:var(--mut);margin:.5rem 0 0;letter-spacing:.04em}
+  .ir-list{width:100%;border-collapse:collapse;font-size:.86rem}
+  .ir-list caption{text-align:left;font-size:.62rem;letter-spacing:.2em;color:var(--mut);padding-bottom:.7rem}
+  .ir-list th{text-align:left;font-weight:400;font-size:.62rem;letter-spacing:.16em;color:var(--mut);padding:.5rem 0;border-bottom:1px solid var(--line)}
+  .ir-list td{padding:1rem 0;border-bottom:1px solid var(--line);vertical-align:middle}
+  .ir-list td.date{font-family:var(--mono);font-size:.72rem;color:var(--mut);width:110px}
+  .ir-list td.kind{text-align:right;width:110px}
+  .ir-list .tag{border:1px solid var(--line);color:var(--gold);font-size:.62rem;padding:.18rem .5rem;letter-spacing:.06em}
+  .ir-list tbody tr{transition:background .25s}
+  .ir-list tbody tr:hover{background:rgba(240,238,226,.03)}
+  .ir-side{margin-top:2.4rem;border-top:1px solid var(--line);padding-top:1.4rem}
+  .ir-side h4{font-size:.62rem;letter-spacing:.2em;color:var(--mut);font-weight:500;margin:0 0 .8rem;text-transform:uppercase}
+  .ir-side li{list-style:none;display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;font-size:.82rem;color:var(--sub);border-bottom:1px solid var(--line-2)}
+  .ir-side li span:last-child{font-family:var(--mono);font-size:.72rem;color:var(--mut)}
+  .ir-side ul{margin:0;padding:0}
 
-  @media (max-width:1000px){
-    .hero{grid-template-columns:1fr;gap:38px}
+  /* ESG */
+  .esg{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
+  .esg-rows .row{display:grid;grid-template-columns:1fr auto;gap:.4rem 1rem;margin-bottom:1.8rem}
+  .esg-rows .row .nm{font-size:.84rem;color:var(--ink-2)}
+  .esg-rows .row .val{font-family:var(--mono);font-size:.72rem;color:var(--mut)}
+  .esg-rows .bar{grid-column:1/-1;height:2px;background:var(--line-2);position:relative;overflow:hidden}
+  .esg-rows .bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--mint),var(--gold));transition:width 1.4s var(--ease)}
+  .esg-cards{display:grid;gap:14px}
+  .esg-cards article{border:1px solid var(--line);padding:22px 24px;background:var(--surface);transition:border-color .3s}
+  .esg-cards article:hover{border-color:rgba(211,176,106,.5)}
+  .esg-cards .e{font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;color:var(--gold)}
+  .esg-cards h3{font-size:1.15rem;margin:.5rem 0 .3rem}
+  .esg-cards p{margin:0;color:var(--sub);font-size:.82rem;line-height:1.8}
+
+  /* news */
+  .news{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .news article{border-top:1px solid var(--line);padding-top:1.2rem;transition:transform .4s var(--ease)}
+  .news article:hover{transform:translateY(-4px)}
+  .news .date{font-family:var(--mono);font-size:.64rem;color:var(--mut);letter-spacing:.08em}
+  .news h3{font-size:1.16rem;line-height:1.45;margin:.8rem 0 .5rem}
+  .news p{color:var(--sub);font-size:.82rem;line-height:1.8;margin:0}
+  .news .more{display:inline-block;margin-top:1rem;font-size:.72rem;color:var(--gold)}
+
+  /* global */
+  .global{border:1px solid var(--line);background:linear-gradient(140deg,var(--surface-2),var(--surface));padding:48px 52px;display:grid;
+    grid-template-columns:1fr auto;gap:2rem 3rem;align-items:center}
+  .global h2{font-size:clamp(1.7rem,2.8vw,2.3rem);margin:.7rem 0 0}
+  .global p{color:var(--sub);font-size:.86rem;line-height:1.85;margin:1rem 0 0;max-width:36em}
+  .lang-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .lang-cards div{border:1px solid var(--line);padding:14px 20px;min-width:150px}
+  .lang-cards b{display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;color:var(--gold)}
+  .lang-cards span{font-size:.78rem;color:var(--ink-2)}
+  .global .note{grid-column:1/-1;font-size:.68rem;color:var(--mut);margin:0;letter-spacing:.02em}
+
+  /* CTA */
+  .cta-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:96px 0;text-align:center;position:relative;overflow:hidden}
+  .cta-band::before{content:"";position:absolute;left:50%;top:50%;width:760px;height:400px;transform:translate(-50%,-50%);
+    background:radial-gradient(closest-side,rgba(211,176,106,.14),transparent);pointer-events:none}
+  .cta-band h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1.15;margin:1rem auto 0;max-width:16em}
+  .cta-band p{color:var(--sub);font-size:.92rem;margin:1.2rem auto 0;max-width:34em}
+  .cta-band .btns{display:flex;gap:.8rem;justify-content:center;margin-top:2.2rem;flex-wrap:wrap;position:relative}
+
+  /* footer */
+  footer.site{padding:64px 0 34px;background:#030908}
+  .foot-grid{display:grid;grid-template-columns:1.5fr .8fr .8fr .8fr;gap:32px}
+  .foot-grid h4{font-size:.6rem;letter-spacing:.2em;color:var(--mut);font-weight:500;margin:0 0 1rem;text-transform:uppercase}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.8rem;color:var(--sub);line-height:2.1}
+  .foot-grid a:hover{color:var(--gold)}
+  .foot-grid p{font-size:.8rem;color:var(--mut);line-height:1.9;margin:1rem 0 0;max-width:28em}
+  .foot-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:44px;padding-top:1.2rem;
+    border-top:1px solid var(--line-2);font-size:.7rem;color:var(--mut)}
+  .foot-bottom .notice{max-width:76ch;line-height:1.8}
+
+  /* dialog */
+  dialog{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0;width:min(560px,calc(100vw - 32px));max-height:90vh;overflow:auto}
+  dialog::backdrop{background:rgba(2,8,7,.72);backdrop-filter:blur(6px)}
+  .dlg-head{display:flex;justify-content:space-between;align-items:flex-start;padding:26px 28px 0}
+  .dlg-head h3{font-size:1.5rem;margin:.5rem 0 0}
+  .dlg-close{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;font-size:.9rem;color:var(--sub);line-height:1}
+  .dlg-close:hover{color:var(--ink);border-color:var(--gold)}
+  dialog form{display:grid;grid-template-columns:1fr 1fr;gap:14px 14px;padding:22px 28px 28px}
+  .field{display:flex;flex-direction:column;gap:.35rem}
+  .field.full{grid-column:1/-1}
+  .field label{font-size:.68rem;letter-spacing:.08em;color:var(--sub)}
+  .field label i{font-style:normal;color:var(--gold)}
+  .field input,.field select,.field textarea{background:var(--bg-2);border:1px solid var(--line);padding:.72rem .8rem;font-size:.86rem;color:var(--ink);border-radius:0;width:100%}
+  .field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%236a7e74'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}
+  .field textarea{min-height:92px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold)}
+  .field [aria-invalid="true"]{border-color:#e07a5f}
+  .err{font-size:.66rem;color:#e07a5f;min-height:1em}
+  .check{display:flex;gap:.5rem;align-items:flex-start;font-size:.74rem;color:var(--sub);line-height:1.6}
+  .check input{width:15px;height:15px;margin-top:.2rem;accent-color:var(--gold)}
+  .dlg-ok{grid-column:1/-1;display:none;border:1px solid rgba(116,207,169,.4);background:rgba(116,207,169,.08);color:var(--mint);padding:.9rem 1rem;font-size:.82rem;line-height:1.7}
+  .dlg-ok.show{display:block}
+
+  @media (max-width:1180px){
+    .hero-live{display:none}
+    .biz{grid-template-columns:1fr 1fr}
+    .biz article:nth-child(3){border-left:0;padding-left:0}
+    .cards{grid-template-columns:1fr 1fr}
+    .sim,.ir,.esg{grid-template-columns:1fr}
+    .sim-left{border-right:0;border-bottom:1px solid var(--line)}
+    .global{grid-template-columns:1fr;padding:38px 30px}
+  }
+  @media (max-width:900px){
     .kpi{grid-template-columns:1fr 1fr}
-    .biz{grid-template-columns:1fr}
+    .kpi > div:nth-child(3){border-left:0;padding-left:0}
+    .kpi > div:nth-child(n+3){border-top:1px solid var(--line)}
+    .news{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
     nav.main{display:none}
-    nav.main.open{display:flex;position:absolute;left:0;right:0;top:82px;background:var(--bg);
-      flex-direction:column;padding:1rem 32px;gap:14px;border-bottom:1px solid var(--line)}
-    .menu-btn{display:block}
-    .langs{margin-left:auto}
+    .menu-btn{display:grid}
+    .head-right{margin-left:auto}
+    .head-cta{display:none}
+    header .bar{gap:14px}
+    .brand svg{width:30px;height:30px}
+    .brand-word{font-size:.9rem;letter-spacing:.14em}
+    nav.main.open{display:flex;position:absolute;left:0;right:0;top:86px;background:rgba(5,14,12,.98);flex-direction:column;gap:0;
+      padding:.5rem 36px 1rem;border-bottom:1px solid var(--line)}
+    nav.main.open a{padding:.9rem 0;border-bottom:1px solid var(--line-2)}
+    .hero-strip .wrap{grid-template-columns:1fr 1fr}
+    .hero-strip div:nth-child(3){border-left:0;padding-left:0}
+    .hero-strip div{padding:12px 0}
   }
-  @media (max-width:620px){
-    .global{grid-template-columns:1fr;padding:26px 22px}
-    section{padding:50px 0}
-    .ir-table td.date{width:84px}
-    .ir-table td.kind{width:80px}
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    .hero-inner{padding-top:120px}
+    .hero h1{font-size:clamp(2.3rem,12vw,3.2rem)}
+    .brand-word{font-size:.82rem;letter-spacing:.1em}
+    .hero-live{display:none}
+    .scroll-cue{display:none}
+    section{padding:76px 0}
+    .biz{grid-template-columns:1fr}
+    .biz article + article{border-left:0;padding-left:0}
+    .cards{grid-template-columns:1fr}
+    .sim-left,.sim-right{padding:28px 22px}
+    .sim-results{grid-template-columns:1fr}
+    .sim-results div + div{border-left:0;border-top:1px solid var(--line-2)}
+    .kpi > div{padding:26px 18px 26px 0}
+    .kpi > div + div{padding-left:18px}
+    .kpi > div:nth-child(3){padding-left:0}
+    dialog form{grid-template-columns:1fr}
+    .lang-cards{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .cta-band{padding:72px 0}
   }
-
   @media (prefers-reduced-motion:reduce){
-    *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
-    .reveal{opacity:1 !important;transform:none !important}
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+    [data-reveal]{opacity:1 !important;transform:none !important}
+    .hero h1 .ln > span,.hero .sub-lede,.hero .cta,.hero-live{transform:none !important;opacity:1 !important}
+    #particles{display:none}
   }
 </style>
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+<noscript><style>[data-reveal]{opacity:1;transform:none}.hero h1 .ln>span,.hero .sub-lede,.hero .cta,.hero-live{opacity:1;transform:none}</style></noscript>
 </head>
-<body>
-<a class="skip" href="#main">본문으로 이동</a>
+<body class="no-js">
+<a class="skip" href="#main" data-en="Skip to main content">본문으로 이동</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="site" id="top">
   <div class="wrap bar">
-    <a class="brand" href="#top">HANBIT ENERGY<small>한빛에너지</small></a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">메뉴</button>
+    <a class="brand" href="#top" aria-label="한빛에너지 홈으로">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="18.5" fill="none" stroke="rgba(240,238,226,.35)"/>
+        <path d="M9 23a11 11 0 0 1 22 0z" fill="none" stroke="#d3b06a" stroke-width="1.6"/>
+        <path d="M7 27.5h26M11 31.5h18" stroke="#74cfa9" stroke-width="1.4"/>
+      </svg>
+      <span class="brand-word">HANBIT ENERGY<small>한빛에너지</small></span>
+    </a>
     <nav class="main" id="nav" aria-label="주요 메뉴">
-      <a href="#about" data-k="nav.about">회사소개</a>
-      <a href="#biz" data-k="nav.biz">사업</a>
-      <a href="#ir" data-k="nav.ir">IR</a>
-      <a href="#esg" data-k="nav.esg">ESG</a>
-      <a href="#global" data-k="nav.global">글로벌</a>
+      <a href="#business" data-en="Business">사업</a>
+      <a href="#portfolio" data-en="Projects">프로젝트</a>
+      <a href="#simulator" data-en="Simulator">감축 시뮬레이터</a>
+      <a href="#ir" data-en="Investors">투자정보</a>
+      <a href="#esg" data-en="Sustainability">지속가능경영</a>
     </nav>
-    <div class="langs" role="group" aria-label="언어 선택">
-      <button type="button" data-lang="ko" aria-pressed="true">KO</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    <div class="head-right">
+      <div class="langs" role="group" aria-label="언어 선택">
+        <button type="button" data-lang="ko" aria-pressed="true">KO</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button class="btn head-cta" data-open-dialog data-en="IR Contact">IR 문의</button>
     </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
   </div>
 </header>
 
 <main id="main">
-  <div class="wrap hero" id="about">
-    <div>
-      <p class="kicker" data-k="hero.kicker">Energy transition · since 1998</p>
-      <h1 data-k="hero.h1">에너지의 다음 30년을<br>설계합니다</h1>
-      <p class="lede" data-k="hero.lede">재생에너지 발전, ESS, 수소 인프라, 전력 중개까지.
-        발전에서 소비까지 이어지는 한 줄의 흐름을 직접 운영합니다.</p>
+  <!-- HERO -->
+  <section class="hero" id="about" style="border-top:0;padding:0" aria-labelledby="heroTitle">
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f3d9a0" stop-opacity=".95"/><stop offset=".35" stop-color="#d3b06a" stop-opacity=".5"/><stop offset="1" stop-color="#d3b06a" stop-opacity="0"/></radialGradient>
+          <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2a24"/><stop offset="1" stop-color="#081713"/></linearGradient>
+          <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1c18"/><stop offset="1" stop-color="#050e0c"/></linearGradient>
+          <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f4d5e"/><stop offset="1" stop-color="#0b222b"/></linearGradient>
+        </defs>
+        <circle cx="1030" cy="430" r="330" fill="url(#sun)"/>
+        <circle cx="1030" cy="430" r="58" fill="#f3d9a0" opacity=".9"/>
+        <!-- clouds -->
+        <g fill="#f0eee2" opacity=".05"><ellipse cx="300" cy="220" rx="260" ry="34"/><ellipse cx="760" cy="160" rx="300" ry="26"/><ellipse cx="1200" cy="250" rx="220" ry="22"/></g>
+        <!-- hills -->
+        <path d="M0 640c220-70 400-40 620 10s420 50 820-40v290H0z" fill="url(#hill1)"/>
+        <path d="M0 720c260-30 480 20 760 0s460-50 680-20v200H0z" fill="url(#hill2)"/>
+        <!-- solar array -->
+        <g opacity=".9">
+          <g transform="translate(700 640) skewX(-32)">
+            <rect x="0" y="0" width="150" height="10" fill="#2c6a7e"/><rect x="160" y="0" width="150" height="10" fill="#2c6a7e"/><rect x="320" y="0" width="150" height="10" fill="#2c6a7e"/>
+            <rect x="0" y="18" width="150" height="10" fill="#255c6e"/><rect x="160" y="18" width="150" height="10" fill="#255c6e"/><rect x="320" y="18" width="150" height="10" fill="#255c6e"/>
+            <rect x="0" y="36" width="150" height="10" fill="#1d4d5d"/><rect x="160" y="36" width="150" height="10" fill="#1d4d5d"/><rect x="320" y="36" width="150" height="10" fill="#1d4d5d"/>
+            <rect x="0" y="54" width="150" height="10" fill="#173f4d"/><rect x="160" y="54" width="150" height="10" fill="#173f4d"/><rect x="320" y="54" width="150" height="10" fill="#173f4d"/>
+          </g>
+          <g transform="translate(720 690) skewX(-32)" opacity=".75">
+            <rect x="0" y="0" width="170" height="10" fill="#245a6b"/><rect x="180" y="0" width="170" height="10" fill="#245a6b"/><rect x="360" y="0" width="170" height="10" fill="#245a6b"/>
+            <rect x="0" y="18" width="170" height="10" fill="#1c4856"/><rect x="180" y="18" width="170" height="10" fill="#1c4856"/><rect x="360" y="18" width="170" height="10" fill="#1c4856"/>
+            <rect x="0" y="36" width="170" height="10" fill="#163c48"/><rect x="180" y="36" width="170" height="10" fill="#163c48"/><rect x="360" y="36" width="170" height="10" fill="#163c48"/>
+          </g>
+        </g>
+        <!-- turbines -->
+        <g stroke="#b9c8c0" stroke-width="3" opacity=".9">
+          <line x1="210" y1="640" x2="210" y2="400"/>
+          <line x1="470" y1="620" x2="470" y2="330"/>
+          <line x1="590" y1="610" x2="590" y2="470" opacity=".7"/>
+          <line x1="120" y1="650" x2="120" y2="520" opacity=".65"/>
+          <line x1="880" y1="600" x2="880" y2="380" opacity=".55"/>
+        </g>
+        <g fill="#d8e2dc">
+          <g transform="translate(210 400)"><g class="blades"><path d="M0 0L-8-96Q0-104 8-96Z"/><path d="M0 0L88 40Q88 50 80 50Z"/><path d="M0 0L-80 48Q-88 42-84 32Z"/></g><circle r="5" fill="#d3b06a"/></g>
+          <g transform="translate(470 330)"><g class="blades b2"><path d="M0 0L-10-116Q0-126 10-116Z"/><path d="M0 0L106 50Q106 62 96 62Z"/><path d="M0 0L-96 58Q-106 50-100 38Z"/></g><circle r="6" fill="#d3b06a"/></g>
+          <g transform="translate(590 470) scale(.72)"><g class="blades b3"><path d="M0 0L-8-96Q0-104 8-96Z"/><path d="M0 0L88 40Q88 50 80 50Z"/><path d="M0 0L-80 48Q-88 42-84 32Z"/></g><circle r="5" fill="#d3b06a"/></g>
+          <g transform="translate(120 520) scale(.6)"><g class="blades b4"><path d="M0 0L-8-96Q0-104 8-96Z"/><path d="M0 0L88 40Q88 50 80 50Z"/><path d="M0 0L-80 48Q-88 42-84 32Z"/></g><circle r="5" fill="#d3b06a"/></g>
+        </g>
+        <!-- grid pylon -->
+        <g stroke="#8ea49b" stroke-width="2" fill="none" opacity=".55" transform="translate(1150 480)">
+          <path d="M0 180L22 0L44 180M6 180L22 30L38 180M-14 60h72M-8 100h60M-2 140h48M8 60l28 40M36 60L8 100M2 100l40 40M42 100L2 140"/>
+        </g>
+        <!-- horizon glow line -->
+        <path d="M0 636c300-14 640-20 1440-8" stroke="#d3b06a" stroke-width="1" opacity=".35" fill="none"/>
+      </svg>
+      <canvas id="particles" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="wrap hero-inner">
+      <p class="kicker" data-en="Energy transition · since 1998">Energy transition · since 1998</p>
+      <h1 id="heroTitle">
+        <span class="ln"><span style="--i:0" data-en="Designing the next">에너지의 다음</span></span>
+        <span class="ln"><span style="--i:1" data-en="30 years of energy">30년을 <em>설계</em>합니다</span></span>
+      </h1>
+      <p class="sub-lede" data-en="From renewable generation and ESS to hydrogen infrastructure and power brokerage — we operate the whole line, from source to socket.">재생에너지 발전, ESS, 수소 인프라, 전력 중개까지. 발전에서 소비까지 이어지는 한 줄의 흐름을 직접 운영합니다.</p>
       <div class="cta">
-        <a class="pill" href="#ir" data-k="hero.cta1">IR 자료실</a>
-        <a class="pill" href="#esg" data-k="hero.cta2">지속가능경영보고서</a>
+        <a class="btn" href="#portfolio" data-en="View portfolio">사업 포트폴리오 <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="#esg" data-en="Sustainability report">지속가능경영 보고서</a>
       </div>
     </div>
-    <div class="share reveal">
-      <div class="top"><span>KRX · 000000</span><span>2026.12</span></div>
-      <h2 data-k="share.title">주가 정보</h2>
-      <div class="price"><b>38,450</b><em data-k="share.unit">원</em></div>
-      <span class="delta">+2.4 % ▲ 900</span>
-      <svg class="spark" viewBox="0 0 440 110" preserveAspectRatio="none" aria-hidden="true">
-        <defs>
-          <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#c8a96a" stop-opacity=".28"/>
-            <stop offset="100%" stop-color="#c8a96a" stop-opacity="0"/>
-          </linearGradient>
-        </defs>
-        <g stroke="#1b2320" stroke-width="1">
-          <line x1="0" y1="24" x2="440" y2="24"/><line x1="0" y1="56" x2="440" y2="56"/>
-          <line x1="0" y1="88" x2="440" y2="88"/>
-        </g>
-        <path d="M0,92 L40,78 L80,88 L120,58 L160,68 L200,40 L240,50 L280,26 L320,34 L360,16 L400,24 L440,10"
-              fill="none" stroke="#c8a96a" stroke-width="1.6"/>
-        <path d="M0,92 L40,78 L80,88 L120,58 L160,68 L200,40 L240,50 L280,26 L320,34 L360,16 L400,24 L440,10 L440,110 L0,110 Z"
-              fill="url(#g)"/>
-      </svg>
-      <p class="cap" data-k="share.cap">예시 데이터 · 2026.12.17 종가</p>
-    </div>
-  </div>
 
-  <div class="wrap">
-    <div class="kpi">
-      <div><b>4.2 GW</b><span data-k="kpi.1">운영 설비용량</span><em data-k="kpi.1c">국내 12개 단지</em></div>
-      <div><b>6.8 TWh</b><span data-k="kpi.2">연간 발전량</span><em data-k="kpi.2c">가구 210만 호</em></div>
-      <div><b>-42 %</b><span data-k="kpi.3">탄소 배출 감축</span><em data-k="kpi.3c">2018년 대비</em></div>
-      <div><b>1.9 조</b><span data-k="kpi.4">연간 매출</span><em data-k="kpi.4c">2025 연결</em></div>
+    <div class="hero-live" aria-label="실시간 운영 현황 예시">
+      <div><span>NOW GENERATING</span><b><span id="liveGen">3.82</span><small>GW</small></b></div>
+      <div><span>TODAY</span><b><span id="liveToday">18.4</span><small>GWh</small></b></div>
+      <div><span>CO₂ AVOIDED</span><b><span id="liveCo2">2,146</span><small>t/h</small></b></div>
     </div>
-  </div>
 
-  <section id="biz">
+    <div class="scroll-cue" aria-hidden="true"><span>SCROLL</span><i></i></div>
+
+    <div class="hero-strip">
+      <div class="wrap">
+        <div><span data-en="Capacity">운영 설비용량</span><br><b>4.2 GW</b></div>
+        <div><span data-en="Sites">가동 단지</span><br><b data-en="12 sites">12 곳</b></div>
+        <div><span data-en="Offtake">전력 거래 사업자</span><br><b data-en="1,180 generators">1,180 사</b></div>
+        <div><span data-en="Data">예시 데이터</span><br><b data-en="As of 17 Dec 2026">2026.12.17 기준</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KPI -->
+  <section style="padding:0;border-top:0" aria-label="주요 지표">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="kpi" data-reveal>
+        <div><span class="idx">01</span><b><span class="num" data-count="4.2" data-dec="1">4.2</span><span class="suf">GW</span></b><span class="lbl" data-en="Operating capacity">운영 설비용량</span><em data-en="12 sites in Korea">국내 12개 단지</em></div>
+        <div><span class="idx">02</span><b><span class="num" data-count="6.8" data-dec="1">6.8</span><span class="suf">TWh</span></b><span class="lbl" data-en="Annual generation">연간 발전량</span><em data-en="2.1M households">가구 210만 호</em></div>
+        <div><span class="idx">03</span><b><span class="pre">−</span><span class="num" data-count="42">42</span><span class="suf">%</span></b><span class="lbl" data-en="Emissions reduction">탄소 배출 감축</span><em data-en="vs. 2018 baseline">2018년 대비</em></div>
+        <div><span class="idx">04</span><b><span class="num" data-count="1.9" data-dec="1">1.9</span><span class="suf" data-en="T KRW">조 원</span></b><span class="lbl" data-en="Annual revenue">연간 매출</span><em data-en="2025 consolidated">2025 연결 기준</em></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUSINESS -->
+  <section id="business" aria-labelledby="bizTitle">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
         <div>
-          <p class="kicker" data-k="biz.kicker">01 — 사업</p>
-          <h2 class="big" data-k="biz.h2">네 개의 축</h2>
+          <p class="kicker">01 — <span data-en="Business">사업</span></p>
+          <h2 class="big" id="bizTitle" data-en="Four pillars, one flow">네 개의 축, 하나의 흐름</h2>
+          <p class="sub-lede" data-en="We generate, store, convert and trade. Each business is connected to the next so that energy does not stop in the middle.">발전하고, 저장하고, 바꾸고, 거래합니다. 네 사업은 서로 맞물려 있어 에너지가 중간에 끊기지 않습니다.</p>
         </div>
       </div>
       <div class="biz">
-        <article class="reveal"><span class="n">01</span><h3 data-k="biz.1t">재생에너지</h3>
-          <p data-k="biz.1d">태양광 · 해상풍력 4.2 GW 운영, 2030년 8 GW 목표</p></article>
-        <article class="reveal"><span class="n">02</span><h3 data-k="biz.2t">ESS</h3>
-          <p data-k="biz.2d">발전소 연계 1.2 GWh, 주파수 조정과 피크 관리</p></article>
-        <article class="reveal"><span class="n">03</span><h3 data-k="biz.3t">수소</h3>
-          <p data-k="biz.3d">블루·그린 수소 생산과 충전 인프라, 연 2.4만 톤</p></article>
-        <article class="reveal"><span class="n">04</span><h3 data-k="biz.4t">전력중개</h3>
-          <p data-k="biz.4d">재생에너지 발전사업자 1,180곳의 정산과 거래</p></article>
+        <article data-reveal style="--d:0ms">
+          <span class="n">01</span>
+          <h3 data-en="Renewables">재생에너지</h3>
+          <p data-en="Solar and offshore wind farms in operation across 12 sites. Targeting 8 GW by 2030.">태양광·해상풍력 4.2 GW를 운영하며, 2030년 8 GW를 목표로 개발 중입니다.</p>
+          <span class="fig">4.2 GW<small data-en="operating · 12 sites">운영 중 · 12개 단지</small></span>
+        </article>
+        <article data-reveal style="--d:80ms">
+          <span class="n">02</span>
+          <h3>ESS</h3>
+          <p data-en="1.2 GWh co-located with generation sites, handling frequency regulation and peak shaving.">발전소 연계 1.2 GWh. 주파수 조정과 피크 관리로 출력 변동을 흡수합니다.</p>
+          <span class="fig">1.2 GWh<small data-en="co-located storage">발전소 연계 저장</small></span>
+        </article>
+        <article data-reveal style="--d:160ms">
+          <span class="n">03</span>
+          <h3 data-en="Hydrogen">수소</h3>
+          <p data-en="Blue and green hydrogen production and refuelling infrastructure, 24,000 tonnes a year.">블루·그린 수소 생산과 충전 인프라를 연 2.4만 톤 규모로 운영합니다.</p>
+          <span class="fig">24,000 t<small data-en="hydrogen per year">연간 수소 생산</small></span>
+        </article>
+        <article data-reveal style="--d:240ms">
+          <span class="n">04</span>
+          <h3 data-en="Power brokerage">전력중개</h3>
+          <p data-en="Settlement and trading for 1,180 renewable generators, with transparent hourly pricing.">재생에너지 발전사업자 1,180곳의 정산과 거래를 시간대별 요금으로 투명하게 처리합니다.</p>
+          <span class="fig">1,180 사<small data-en="generators under contract">거래 발전사업자</small></span>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="ir">
+  <!-- PORTFOLIO -->
+  <section id="portfolio" aria-labelledby="portTitle">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head" data-reveal>
         <div>
-          <p class="kicker" data-k="ir.kicker">02 — IR</p>
-          <h2 class="big" data-k="ir.h2">최근 공시</h2>
+          <p class="kicker">02 — <span data-en="Projects">프로젝트</span></p>
+          <h2 class="big" id="portTitle" data-en="Where the energy comes from">에너지가 오는 자리</h2>
+          <p class="sub-lede" data-en="Filter by business area to see operating, under-construction and planned sites.">사업 분야를 눌러 운영 중·건설 중·계획 단지를 살펴보세요.</p>
         </div>
-        <a class="link" href="#ir" data-k="ir.all">전체 공시 보기</a>
+        <div class="side" data-en="Sample portfolio · figures are illustrative">포트폴리오 예시 · 수치는 구성 예시</div>
       </div>
-      <table class="ir-table">
-        <caption data-k="ir.cap">Disclosure · 최근 3건</caption>
-        <thead>
-          <tr><th data-k="ir.th1">일자</th><th data-k="ir.th2">제목</th><th data-k="ir.th3">구분</th></tr>
-        </thead>
-        <tbody>
-          <tr><td class="date">2026.12.11</td><td data-k="ir.r1">2026년 3분기 경영실적 설명회 자료</td><td class="kind"><span class="tag" data-k="ir.t1">실적</span></td></tr>
-          <tr><td class="date">2026.12.04</td><td data-k="ir.r2">해상풍력 3단지 전력판매계약 체결</td><td class="kind"><span class="tag" data-k="ir.t2">주요계약</span></td></tr>
-          <tr><td class="date">2026.11.21</td><td data-k="ir.r3">제3자배정 유상증자 결정</td><td class="kind"><span class="tag" data-k="ir.t3">자본</span></td></tr>
-        </tbody>
-      </table>
+      <div class="filters" role="group" aria-label="사업 분야 필터">
+        <button class="pill" data-filter="all" aria-pressed="true" data-en="All">전체</button>
+        <button class="pill" data-filter="renew" aria-pressed="false" data-en="Renewables">재생에너지</button>
+        <button class="pill" data-filter="ess" aria-pressed="false" data-en="ESS">ESS</button>
+        <button class="pill" data-filter="h2" aria-pressed="false" data-en="Hydrogen">수소</button>
+        <button class="pill" data-filter="grid" aria-pressed="false" data-en="Brokerage">전력중개</button>
+        <span class="filter-count" id="filterCount" aria-live="polite">전체 8개 프로젝트</span>
+      </div>
+      <div class="cards" id="cards">
+        <article class="pcard" data-cat="renew" data-reveal style="--d:0ms">
+          <div class="visual v-wind"><span class="code">HB-W01</span><span class="cat" data-en="Renewables · Wind">재생에너지 · 풍력</span>
+            <svg viewBox="0 0 220 160" aria-hidden="true"><line x1="80" y1="160" x2="80" y2="70" stroke="#b9c8c0" stroke-width="3"/><g transform="translate(80 70)" fill="#e7efe9"><g class="blades"><path d="M0 0L-7-68Q0-76 7-68Z"/><path d="M0 0L62 30Q62 38 56 38Z"/><path d="M0 0L-56 34Q-62 30-58 22Z"/></g></g><line x1="156" y1="160" x2="156" y2="104" stroke="#b9c8c0" stroke-width="2" opacity=".7"/><g transform="translate(156 104) scale(.55)" fill="#e7efe9"><g class="blades b2"><path d="M0 0L-7-68Q0-76 7-68Z"/><path d="M0 0L62 30Q62 38 56 38Z"/><path d="M0 0L-56 34Q-62 30-58 22Z"/></g></g></svg>
+          </div>
+          <div class="body">
+            <span class="status"><i></i><span data-en="Operating">운영 중</span></span>
+            <h3 data-en="Yeonggwang Offshore Wind 1">영광 해상풍력 1단지</h3>
+            <span class="loc" data-en="Jeonnam Yeonggwang · 396 MW">전남 영광 · 396 MW</span>
+            <div class="metric"><b>396 MW</b><span data-en="COD 2022.09">2022.09 준공</span></div>
+            <a class="more" href="#ir" data-en="See IR notes">IR 자료 보기</a>
+          </div>
+        </article>
+        <article class="pcard" data-cat="renew" data-reveal style="--d:60ms">
+          <div class="visual v-solar"><span class="code">HB-S04</span><span class="cat" data-en="Renewables · Solar">재생에너지 · 태양광</span>
+            <svg viewBox="0 0 220 160" aria-hidden="true"><circle cx="168" cy="38" r="18" fill="#d3b06a" opacity=".9"/><g transform="translate(14 70) skewX(-26)"><rect x="0" y="0" width="60" height="12" fill="#3a7a8c"/><rect x="68" y="0" width="60" height="12" fill="#3a7a8c"/><rect x="136" y="0" width="60" height="12" fill="#3a7a8c"/><rect x="0" y="20" width="60" height="12" fill="#2c6375"/><rect x="68" y="20" width="60" height="12" fill="#2c6375"/><rect x="136" y="20" width="60" height="12" fill="#2c6375"/><rect x="0" y="40" width="60" height="12" fill="#235263"/><rect x="68" y="40" width="60" height="12" fill="#235263"/><rect x="136" y="40" width="60" height="12" fill="#235263"/></g></svg>
+          </div>
+          <div class="body">
+            <span class="status"><i></i><span data-en="Operating">운영 중</span></span>
+            <h3 data-en="Sinan Solar Cluster">신안 태양광 클러스터</h3>
+            <span class="loc" data-en="Jeonnam Sinan · 210 MW">전남 신안 · 210 MW</span>
+            <div class="metric"><b>210 MW</b><span data-en="COD 2021.04">2021.04 준공</span></div>
+            <a class="more" href="#ir" data-en="See IR notes">IR 자료 보기</a>
+          </div>
+        </article>
+        <article class="pcard" data-cat="renew" data-reveal style="--d:120ms">
+          <div class="visual v-wind"><span class="code">HB-W03</span><span class="cat" data-en="Renewables · Wind">재생에너지 · 풍력</span>
+            <svg viewBox="0 0 220 160" aria-hidden="true"><line x1="90" y1="160" x2="90" y2="62" stroke="#b9c8c0" stroke-width="3"/><g transform="translate(90 62)" fill="#e7efe9"><g class="blades b3"><path d="M0 0L-8-74Q0-82 8-74Z"/><path d="M0 0L66 32Q66 40 60 40Z"/><path d="M0 0L-60 36Q-66 32-62 24Z"/></g></g><path d="M0 150c40-14 80-14 120-4s70 6 100-2" stroke="#2c6a7e" stroke-width="2" fill="none" opacity=".6"/></svg>
+          </div>
+          <div class="body">
+            <span class="status build"><i></i><span data-en="Under construction">건설 중</span></span>
+            <h3 data-en="Gochang Offshore Wind 2">고창 해상풍력 2단지</h3>
+            <span class="loc" data-en="Jeonbuk Gochang · 504 MW">전북 고창 · 504 MW</span>
+            <div class="metric"><b>504 MW</b><span data-en="COD 2027.12">2027.12 예정</span></div>
+            <a class="more" href="#ir" data-en="See IR notes">IR 자료 보기</a>
+          </div>
+        </article>
+        <article class="pcard" data-cat="ess" data-reveal style="--d:0ms">
+          <div class="visual v-ess"><span class="code">HB-E02</span><span class="cat" data-en="ESS · Storage">ESS · 저장</span>
+            <svg viewBox="0 0 220 160" aria-hidden="true"><rect x="36" y="58" width="120" height="66" rx="4" fill="none" stroke="#7ab8e0" stroke-width="2.4"/><rect x="156" y="78" width="14" height="26" rx="2" fill="#7ab8e0"/><g stroke="#7ab8e0" stroke-width="2" opacity=".7"><line x1="62" y1="72" x2="62" y2="110"/><line x1="84" y1="72" x2="84" y2="110"/><line x1="106" y1="72" x2="106" y2="110"/><line x1="128" y1="72" x2="128" y2="110"/></g><path d="M36 58h120" stroke="#7ab8e0" stroke-width="2.4"/><circle cx="176" cy="44" r="12" fill="none" stroke="#d3b06a" stroke-width="2"/><path d="M176 36v8l6 4" stroke="#d3b06a" stroke-width="2" fill="none"/></svg>
+          </div>
+          <div class="body">
+            <span class="status"><i></i><span data-en="Operating">운영 중</span></span>
+            <h3 data-en="Yeonggwang ESS 2">영광 ESS 2호</h3>
+            <span class="loc" data-en="Jeonnam Yeonggwang · 420 MWh">전남 영광 · 420 MWh</span>
+            <div class="metric"><b>420 MWh</b><span data-en="Frequency regulation">주파수 조정</span></div>
+            <a class="more" href="#ir" data-en="See IR notes">IR 자료 보기</a>
+          </div>
+        </article>
+        <article class="pcard" data-cat="ess" data-reveal style="--d:60ms">
+          <div class="visual v-ess"><span class="code">HB-E05</span><span class="cat" data-en="ESS · Storage">ESS · 저장</span>
+            <svg viewBox="0 0 220 160" aria-hidden="true"><rect x="40" y="62" width="110" height="60" rx="4" fill="none" stroke="#7ab8e0" stroke-width="2.4"/><rect x="150" y="80" width="12" height="24" rx="2" fill="#7ab8e0"/><path d="M56 122v22M134 122v22" stroke="#7ab8e0" stroke-width="2"/><path d="M40 62h110" stroke="#7ab8e0" stroke-width="2.4"/><path d="M70 92h18M98 92h22" stroke="#7ab8e0" stroke-width="2" opacity=".6"/></svg>
+          </div>
+          <div class="body">
+            <span class="status build"><i></i><span data-en="Under construction">건설 중</span></span>
+            <h3 data-en="Sinan ESS 5">신안 ESS 5호</h3>
+            <span class="loc" data-en="Jeonnam Sinan · 380 MWh">전남 신안 · 380 MWh</span>
+            <div class="metric"><b>380 MWh</b><span data-en="COD 2027.06">2027.06 예정</span></div>
+            <a class="more" href="#ir" data-en="See IR notes">IR 자료 보기</a>
+          </div>
+        </article>
+        <article class="pcard" data-cat="h2" data-reveal style="--d:0ms">
+          <div class="visual v-h2"><span class="code">HB-H01</span><span class="cat" data-en="Hydrogen · Production">수소 · 생산</span>
+            <svg viewBox="0 0 220 160" aria-hidden="true"><rect x="66" y="56" width="52" height="84" rx="26" fill="none" stroke="#74cfa9" stroke-width="2.4"/><rect x="84" y="40" width="16" height="16" fill="none" stroke="#74cfa9" stroke-width="2.4"/><text x="92" y="112" text-anchor="middle" font-family="monospace" font-size="20" fill="#74cfa9">H₂</text><path d="M140 100c14-10 28-10 44 0M140 80c14-10 28-10 44 0" stroke="#74cfa9" stroke-width="2" fill="none" opacity=".55"/></svg>
+          </div>
+          <div class="body">
+            <span class="status"><i></i><span data-en="Operating">운영 중</span></span>
+            <h3 data-en="Daesan Hydrogen Plant">대산 수소 생산기지</h3>
+            <span class="loc" data-en="Chungnam Seosan · 24,000 t/yr">충남 서산 · 연 2.4만 톤</span>
+            <div class="metric"><b>24,000 t</b><span data-en="Hydrogen per year">연간 생산</span></div>
+            <a class="more" href="#ir" data-en="See IR notes">IR 자료 보기</a>
+          </div>
+        </article>
+        <article class="pcard" data-cat="h2" data-reveal style="--d:60ms">
+          <div class="visual v-h2"><span class="code">HB-H03</span><span class="cat" data-en="Hydrogen · Refuelling">수소 · 충전</span>
+            <svg viewBox="0 0 220 160" aria-hidden="true"><rect x="56" y="64" width="46" height="76" rx="8" fill="none" stroke="#74cfa9" stroke-width="2.4"/><rect x="116" y="64" width="46" height="76" rx="8" fill="none" stroke="#74cfa9" stroke-width="2.4"/><circle cx="79" cy="96" r="9" fill="none" stroke="#74cfa9" stroke-width="2"/><circle cx="139" cy="96" r="9" fill="none" stroke="#74cfa9" stroke-width="2"/><path d="M79 140v10M139 140v10" stroke="#74cfa9" stroke-width="2"/></svg>
+          </div>
+          <div class="body">
+            <span class="status plan"><i></i><span data-en="Planned">계획</span></span>
+            <h3 data-en="Capital Region H₂ Station">수도권 수소충전 거점</h3>
+            <span class="loc" data-en="Gyeonggi · 12 stations">경기 · 12개소</span>
+            <div class="metric"><b data-en="12 sites">12 개소</b><span data-en="COD 2028">2028년 예정</span></div>
+            <a class="more" href="#ir" data-en="See IR notes">IR 자료 보기</a>
+          </div>
+        </article>
+        <article class="pcard" data-cat="grid" data-reveal style="--d:0ms">
+          <div class="visual v-grid"><span class="code">HB-G01</span><span class="cat" data-en="Brokerage · Trading">전력중개 · 거래</span>
+            <svg viewBox="0 0 220 160" aria-hidden="true"><g stroke="#d3b06a" stroke-width="2" fill="none"><circle cx="60" cy="70" r="8"/><circle cx="140" cy="48" r="8"/><circle cx="160" cy="112" r="8"/><circle cx="84" cy="122" r="8"/><path d="M68 70l64-18M66 76l12 38M88 122l64-10M140 56l18 48"/></g><circle cx="110" cy="88" r="22" fill="none" stroke="#d3b06a" stroke-width="1.2" opacity=".5"/></svg>
+          </div>
+          <div class="body">
+            <span class="status"><i></i><span data-en="Operating">운영 중</span></span>
+            <h3 data-en="Renewable Trading Desk">재생에너지 전력 거래소</h3>
+            <span class="loc" data-en="Seoul · 1,180 generators">서울 · 거래 사업자 1,180곳</span>
+            <div class="metric"><b data-en="1,180 generators">1,180 사</b><span data-en="Hourly settlement">시간대별 정산</span></div>
+            <a class="more" href="#ir" data-en="See IR notes">IR 자료 보기</a>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section id="esg">
+  <!-- SIMULATOR -->
+  <section id="simulator" aria-labelledby="simTitle" style="background:var(--bg-2)">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head" data-reveal>
         <div>
-          <p class="kicker" data-k="esg.kicker">03 — ESG</p>
-          <h2 class="big" data-k="esg.h2">지표로 남기는 책임</h2>
+          <p class="kicker">03 — <span data-en="Carbon simulator">탄소 감축 시뮬레이터</span></p>
+          <h2 class="big" id="simTitle" data-en="See what your capacity changes">발전 규모를 바꿔 보면, 감축량이 보입니다</h2>
+          <p class="sub-lede" data-en="Move the two sliders to estimate annual generation and CO₂ reduction. The result can be sent straight to the IR desk.">두 슬라이더를 움직여 연간 발전량과 CO₂ 감축량을 가늠해 보세요. 결과는 IR 문의 창으로 바로 넘길 수 있습니다.</p>
+        </div>
+      </div>
+      <div class="sim" data-reveal>
+        <div class="sim-left">
+          <p class="kicker" style="color:var(--mint)" data-en="Input">입력</p>
+          <h3 data-en="New capacity">새로 짓는 설비</h3>
+          <p data-en="Solar 1 MW produces about 1.25 GWh a year; offshore wind 1 MW about 3.4 GWh.">태양광 1 MW는 연간 약 1.25 GWh, 해상풍력 1 MW는 연간 약 3.4 GWh를 생산한다고 가정했습니다.</p>
+          <div class="slider">
+            <div class="row"><label for="sSolar" data-en="Solar capacity">태양광 설치 용량</label><output id="oSolar" for="sSolar">120<small>MW</small></output></div>
+            <input type="range" id="sSolar" min="0" max="500" step="10" value="120" aria-label="태양광 설치 용량 (MW)">
+            <div class="ticks"><span>0</span><span>250</span><span>500 MW</span></div>
+          </div>
+          <div class="slider">
+            <div class="row"><label for="sWind" data-en="Offshore wind capacity">해상풍력 설치 용량</label><output id="oWind" for="sWind">300<small>MW</small></output></div>
+            <input type="range" id="sWind" min="0" max="1000" step="20" value="300" aria-label="해상풍력 설치 용량 (MW)">
+            <div class="ticks"><span>0</span><span>500</span><span>1,000 MW</span></div>
+          </div>
+        </div>
+        <div class="sim-right">
+          <p class="kicker" style="color:var(--mint)" data-en="Result">예상 결과</p>
+          <div class="sim-results" style="margin-top:1.2rem">
+            <div><span data-en="Annual generation">연간 발전량</span><b><span id="rGen">1,170</span><small data-en="GWh">GWh</small></b></div>
+            <div><span data-en="CO₂ avoided">CO₂ 감축량</span><b><span id="rCo2">53.7</span><small data-en="10k t">만 톤</small></b></div>
+            <div><span data-en="Households">환산 가구 수</span><b><span id="rHome">37.7</span><small data-en="10k homes">만 호</small></b></div>
+            <div><span data-en="Trees">환산 소나무</span><b><span id="rTree">2,440</span><small data-en="10k trees">만 그루</small></b></div>
+          </div>
+          <div class="sim-bar">
+            <div class="lbls"><span data-en="Share of 2030 target (8 GW)">2030년 목표(8 GW) 대비</span><span id="rShare">5.3%</span></div>
+            <div class="track"><i id="rBar"></i></div>
+          </div>
+          <div class="sim-actions">
+            <button class="btn" id="simAsk" data-en="Ask IR about this scale">이 규모로 IR 문의 <span class="arr" aria-hidden="true">→</span></button>
+            <span class="sim-note" style="margin:0" data-en="Sample calculator · offshore wind 3.4 GWh/MW, solar 1.25 GWh/MW, 0.459 tCO₂/MWh">예시 계산기 · 해상풍력 3.4 GWh/MW, 태양광 1.25 GWh/MW, 0.459 tCO₂/MWh</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IR -->
+  <section id="ir" aria-labelledby="irTitle">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <p class="kicker">04 — <span data-en="Investors">투자정보</span></p>
+          <h2 class="big" id="irTitle" data-en="Numbers that answer">숫자로 답하는 자리</h2>
+        </div>
+      </div>
+      <div class="ir">
+        <div class="share" data-reveal>
+          <div class="top"><span>KRX · 000000</span><span>2026.12.17</span></div>
+          <h3 data-en="Share price">주가 정보</h3>
+          <div class="price"><b>38,450</b><em data-en="KRW">원</em></div>
+          <span class="delta">+2.4% &nbsp;▲ 900</span>
+          <svg class="spark" viewBox="0 0 440 120" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d3b06a" stop-opacity=".3"/><stop offset="1" stop-color="#d3b06a" stop-opacity="0"/></linearGradient></defs>
+            <g stroke="#17241f" stroke-width="1"><line x1="0" y1="30" x2="440" y2="30"/><line x1="0" y1="60" x2="440" y2="60"/><line x1="0" y1="90" x2="440" y2="90"/></g>
+            <path d="M0 98 L44 84 L88 92 L132 62 L176 72 L220 44 L264 54 L308 30 L352 38 L396 18 L440 12 L440 120 L0 120Z" fill="url(#sg)"/>
+            <path id="sparkLine" d="M0 98 L44 84 L88 92 L132 62 L176 72 L220 44 L264 54 L308 30 L352 38 L396 18 L440 12" fill="none" stroke="#d3b06a" stroke-width="1.8"/>
+          </svg>
+          <p class="cap" data-en="Sample data · illustrative only">예시 데이터 · 구성 예시</p>
+        </div>
+        <div data-reveal style="--d:120ms">
+          <table class="ir-list">
+            <caption data-en="Disclosure · latest">공시 · 최근</caption>
+            <thead><tr><th data-en="Date">일자</th><th data-en="Title">제목</th><th data-en="Type" style="text-align:right">구분</th></tr></thead>
+            <tbody>
+              <tr><td class="date">2026.12.11</td><td data-en="Q3 2026 earnings presentation">2026년 3분기 경영실적 설명회 자료</td><td class="kind"><span class="tag" data-en="Earnings">실적</span></td></tr>
+              <tr><td class="date">2026.12.04</td><td data-en="PPA signed for offshore wind site 3">해상풍력 3단지 전력판매계약 체결</td><td class="kind"><span class="tag" data-en="Contract">주요계약</span></td></tr>
+              <tr><td class="date">2026.11.21</td><td data-en="Third-party allotment capital increase">제3자배정 유상증자 결정</td><td class="kind"><span class="tag" data-en="Capital">자본</span></td></tr>
+              <tr><td class="date">2026.11.07</td><td data-en="Commercial operation of Sinan ESS 3">신안 ESS 3호 상업운전 개시</td><td class="kind"><span class="tag" data-en="Operation">운영</span></td></tr>
+            </tbody>
+          </table>
+          <div class="ir-side">
+            <h4 data-en="IR calendar">IR 일정</h4>
+            <ul>
+              <li><span data-en="Q4 2026 earnings call">2026년 4분기 실적 발표</span><span>2027.02.12</span></li>
+              <li><span data-en="Annual shareholders meeting">정기 주주총회</span><span>2027.03.26</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESG -->
+  <section id="esg" aria-labelledby="esgTitle" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <p class="kicker">05 — <span data-en="Sustainability">지속가능경영</span></p>
+          <h2 class="big" id="esgTitle" data-en="Responsibility, measured">지표로 남기는 책임</h2>
         </div>
       </div>
       <div class="esg">
-        <div class="esg-row reveal">
-          <span class="name" data-k="esg.1">환경 — 탄소중립 로드맵</span>
-          <span class="val" data-k="esg.1v">2035 넷제로 · 72 % 진척</span>
-          <span class="bar"><i data-w="72"></i></span>
+        <div class="esg-rows" data-reveal>
+          <div class="row">
+            <span class="nm" data-en="Environment — net zero roadmap">환경 — 탄소중립 로드맵</span>
+            <span class="val" data-en="Net zero 2035 · 72%">2035 넷제로 · <span data-count="72">72</span>%</span>
+            <span class="bar"><i data-w="72"></i></span>
+          </div>
+          <div class="row">
+            <span class="nm" data-en="Social — safety">사회 — 안전보건</span>
+            <span class="val" data-en="1,240 days without incident · ">무재해 1,240일 · 86%</span>
+            <span class="bar"><i data-w="86"></i></span>
+          </div>
+          <div class="row">
+            <span class="nm" data-en="Governance — board independence">지배구조 — 이사회 독립성</span>
+            <span class="val" data-en="4 outside directors · ">사외이사 4인 · 60%</span>
+            <span class="bar"><i data-w="60"></i></span>
+          </div>
+          <p class="sim-note" data-en="Figures are illustrative for this sample.">수치는 포트폴리오용 구성 예시입니다.</p>
         </div>
-        <div class="esg-row reveal">
-          <span class="name" data-k="esg.2">사회 — 안전보건</span>
-          <span class="val" data-k="esg.2v">무재해 1,240일 · 86 %</span>
-          <span class="bar"><i data-w="86"></i></span>
-        </div>
-        <div class="esg-row reveal">
-          <span class="name" data-k="esg.3">지배구조 — 이사회 독립성</span>
-          <span class="val" data-k="esg.3v">사외이사 4인 · 60 %</span>
-          <span class="bar"><i data-w="60"></i></span>
+        <div class="esg-cards" data-reveal style="--d:120ms">
+          <article><span class="e">E</span><h3 data-en="Net zero 2035">2035 탄소중립</h3><p data-en="We cut scope 1·2 emissions in line with a 1.5°C pathway and verify annually.">Scope 1·2 배출을 1.5℃ 경로에 맞춰 줄이고 매년 외부 검증을 받습니다.</p></article>
+          <article><span class="e">S</span><h3 data-en="Safety first">안전이 먼저</h3><p data-en="Every site runs a daily risk briefing; stopped work for safety is never penalized.">모든 현장은 일일 위험 예보를 진행하며, 안전을 위한 작업 중단은 불이익이 없습니다.</p></article>
+          <article><span class="e">G</span><h3 data-en="Independent board">독립된 이사회</h3><p data-en="Four of seven directors are independent and chair the audit committee.">7명 중 4명이 사외이사이며 감사위원회를 맡습니다.</p></article>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="global">
+  <!-- NEWS -->
+  <section aria-labelledby="newsTitle">
     <div class="wrap">
-      <div class="global reveal">
+      <div class="sec-head" data-reveal>
         <div>
-          <p class="kicker" data-k="g.kicker">Global</p>
-          <h2 data-k="g.h2">네 개 언어로 운영되는 기업 사이트</h2>
+          <p class="kicker">06 — <span data-en="Newsroom">뉴스룸</span></p>
+          <h2 class="big" id="newsTitle" data-en="Latest news">최근 소식</h2>
         </div>
-        <div class="langs-big">
-          <span>KO 한국어</span><span>EN English</span><span>JA 日本語</span><span>ES Español</span>
-        </div>
-        <p class="note" data-k="g.note">언어별 주소(/en · /ja · /es)와 상호 표기(hreflang)로 검색 유입을 각각 받습니다.</p>
+      </div>
+      <div class="news">
+        <article data-reveal style="--d:0ms"><span class="date">2026.12.04</span><h3 data-en="Hanbit signs PPA for 504 MW Gochang offshore wind">한빛에너지, 고창 해상풍력 504 MW 전력판매계약 체결</h3><p data-en="A 20-year fixed-price contract with a domestic industrial buyer.">국내 산업체와 20년 고정가격 계약을 맺고 2027년 말 상업운전에 들어갑니다.</p><a class="more" href="#ir" data-en="Read more →">자세히 보기 →</a></article>
+        <article data-reveal style="--d:90ms"><span class="date">2026.11.21</span><h3 data-en="Daesan hydrogen plant reaches 24,000 t/yr capacity">대산 수소 생산기지, 연 2.4만 톤 생산 체제 완성</h3><p data-en="Second line completed, lifting output to 24,000 tonnes per year.">2호 라인 준공으로 연간 생산 능력이 2.4만 톤으로 늘었습니다.</p><a class="more" href="#ir" data-en="Read more →">자세히 보기 →</a></article>
+        <article data-reveal style="--d:180ms"><span class="date">2026.11.07</span><h3 data-en="Sinan ESS 3 enters commercial operation">신안 ESS 3호 상업운전 시작</h3><p data-en="Adds 180 MWh of frequency regulation capacity to the southwestern grid.">호남권 계통에 180 MWh 규모 주파수 조정 용량을 더했습니다.</p><a class="more" href="#ir" data-en="Read more →">자세히 보기 →</a></article>
       </div>
     </div>
   </section>
+
+  <!-- GLOBAL -->
+  <section aria-labelledby="globalTitle" style="padding-top:0;border-top:0">
+    <div class="wrap">
+      <div class="global" data-reveal>
+        <div>
+          <p class="kicker" data-en="Global">Global</p>
+          <h2 id="globalTitle" data-en="A corporate site that speaks four languages">네 개 언어로 운영되는 기업 사이트</h2>
+          <p data-en="Each language has its own URL and hreflang pair, so every market earns and keeps its own search traffic.">언어별 주소(/en · /ja · /es)와 상호 표기(hreflang)를 두어 검색 유입을 언어별로 각각 받습니다.</p>
+        </div>
+        <div class="lang-cards">
+          <div><b>KO</b><span>한국어</span></div><div><b>EN</b><span>English</span></div>
+          <div><b>JA</b><span>日本語</span></div><div><b>ES</b><span>Español</span></div>
+        </div>
+        <p class="note" data-en="This sample shows KO / EN switching live; JA and ES are prepared as separate URLs in production.">이 샘플은 KO / EN 전환을 실제로 보여 드리며, JA · ES는 실서비스에서 언어별 주소로 운영됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-band">
+    <div class="wrap">
+      <p class="kicker" data-en="Let's talk">함께 만들 다음 장</p>
+      <h2 data-en="The next chapter of energy starts with one conversation">에너지의 다음 장은 대화 한 번에서 시작됩니다</h2>
+      <p data-en="IR, partnership, offtake — tell us what you need and the responsible desk will reply within two business days.">IR·제휴·전력구매 문의를 남겨 주시면 담당 창구에서 영업일 기준 2일 안에 회신드립니다.</p>
+      <div class="btns">
+        <button class="btn" data-open-dialog data-en="Contact IR desk">IR 문의하기</button>
+        <a class="btn ghost" href="#portfolio" data-en="Browse projects">프로젝트 보기</a>
+      </div>
+    </div>
+  </div>
 </main>
 
 <footer class="site">
   <div class="wrap">
-    <div class="foot">
-      <span>HANBIT ENERGY</span>
-      <span data-k="foot.addr">서울 종로구 · 대표 02-000-0000 · 투자정보 · 공시</span>
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" style="display:inline-flex">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" fill="none" stroke="rgba(240,238,226,.35)"/><path d="M9 23a11 11 0 0 1 22 0z" fill="none" stroke="#d3b06a" stroke-width="1.6"/><path d="M7 27.5h26M11 31.5h18" stroke="#74cfa9" stroke-width="1.4"/></svg>
+          <span class="brand-word">HANBIT ENERGY<small>한빛에너지</small></span>
+        </a>
+        <p data-en="We operate the flow from generation to consumption: renewables, ESS, hydrogen and power brokerage.">발전에서 소비까지 이어지는 흐름을 직접 운영합니다. 재생에너지·ESS·수소·전력중개.</p>
+      </div>
+      <div><h4 data-en="Business">사업</h4><ul><li><a href="#business" data-en="Renewables">재생에너지</a></li><li><a href="#business">ESS</a></li><li><a href="#business" data-en="Hydrogen">수소</a></li><li><a href="#business" data-en="Brokerage">전력중개</a></li></ul></div>
+      <div><h4 data-en="Investors">투자정보</h4><ul><li><a href="#ir" data-en="Disclosures">공시</a></li><li><a href="#ir" data-en="IR calendar">IR 일정</a></li><li><a href="#esg" data-en="Sustainability">지속가능경영</a></li></ul></div>
+      <div><h4 data-en="Contact">연락처</h4><ul><li data-en="Jongno-gu, Seoul">서울 종로구</li><li data-en="Mon–Fri 09:00–18:00">평일 09:00 – 18:00</li><li><button data-open-dialog style="padding:0" data-en="IR desk">IR 창구</button></li></ul></div>
     </div>
-    <p class="notice" data-k="foot.notice">이 페이지는 홈페이지 제작 서비스의 포트폴리오용으로 만든 가상 기업 샘플입니다.
-      실존하는 상장사가 아니며, 주가·실적·ESG 수치는 모두 구성 예시입니다.</p>
+    <div class="foot-bottom">
+      <span>© 2026 HANBIT ENERGY. All rights reserved.</span>
+      <span class="notice" data-en="This page is a fictional corporate sample created as a portfolio piece for a website production service. It is not a listed company; share price, results and ESG figures are illustrative.">이 페이지는 홈페이지 제작 서비스의 포트폴리오용으로 만든 가상 기업 샘플입니다. 실존하는 상장사가 아니며, 주가·실적·ESG 수치는 모두 구성 예시입니다.</span>
+    </div>
   </div>
 </footer>
 
+<!-- IR INQUIRY DIALOG -->
+<dialog id="irDialog" aria-labelledby="dlgTitle">
+  <div class="dlg-head">
+    <div>
+      <p class="kicker" style="color:var(--mint)">IR DESK</p>
+      <h3 id="dlgTitle" data-en="Contact the IR desk">IR 문의</h3>
+    </div>
+    <button class="dlg-close" id="dlgClose" aria-label="닫기">✕</button>
+  </div>
+  <form id="irForm" novalidate>
+    <div class="field">
+      <label for="dOrg"><span data-en="Organization">기관 · 회사명</span> <i>*</i></label>
+      <input id="dOrg" autocomplete="organization" aria-describedby="dOrgErr" required>
+      <span class="err" id="dOrgErr" aria-live="polite"></span>
+    </div>
+    <div class="field">
+      <label for="dName"><span data-en="Contact name">담당자명</span> <i>*</i></label>
+      <input id="dName" autocomplete="name" aria-describedby="dNameErr" required>
+      <span class="err" id="dNameErr" aria-live="polite"></span>
+    </div>
+    <div class="field full">
+      <label for="dEmail"><span data-en="Work email">업무 이메일</span> <i>*</i></label>
+      <input id="dEmail" type="email" autocomplete="email" aria-describedby="dEmailErr" required>
+      <span class="err" id="dEmailErr" aria-live="polite"></span>
+    </div>
+    <div class="field full">
+      <label for="dTopic" data-en="Area of interest">관심 분야</label>
+      <select id="dTopic">
+        <option data-en="IR materials">IR 자료</option>
+        <option data-en="Offshore wind · Solar">해상풍력 · 태양광</option>
+        <option data-en="ESS">ESS</option>
+        <option data-en="Hydrogen">수소</option>
+        <option data-en="Power brokerage">전력중개</option>
+      </select>
+    </div>
+    <div class="field full">
+      <label for="dMsg" data-en="Message">문의 내용</label>
+      <textarea id="dMsg" placeholder="예: 태양광 120 MW · 해상풍력 300 MW 규모의 공동 개발을 논의하고 싶습니다."></textarea>
+    </div>
+    <div class="field full">
+      <label class="check" for="dAgree"><input type="checkbox" id="dAgree" aria-describedby="dAgreeErr"><span data-en="I agree that the information above may be used to reply to this inquiry. (Sample form — nothing is sent.)">입력한 정보는 문의 회신 목적으로만 사용하는 것에 동의합니다. (예시 폼 — 실제 전송 없음)</span></label>
+      <span class="err" id="dAgreeErr" aria-live="polite"></span>
+    </div>
+    <div class="dlg-ok" id="dlgOk" role="status"></div>
+    <div class="field full" style="flex-direction:row;justify-content:flex-end;gap:.7rem">
+      <button type="button" class="btn ghost" id="dlgCancel" data-en="Cancel">취소</button>
+      <button type="submit" class="btn" data-en="Send inquiry">문의 보내기</button>
+    </div>
+  </form>
+</dialog>
+
 <script>
-  const head = document.querySelector('header.site');
-  addEventListener('scroll', () => head.classList.toggle('stuck', scrollY > 8), {passive:true});
+(function(){
+  document.body.classList.remove('no-js');
+  requestAnimationFrame(function(){ document.body.classList.add('loaded'); });
 
-  const btn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
-  btn.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    btn.setAttribute('aria-expanded', String(open));
+  var root = document.documentElement, lang = 'ko';
+
+  // header + progress
+  var head = document.querySelector('header.site'), prog = document.getElementById('progress');
+  function onScroll(){
+    head.classList.toggle('stuck', window.scrollY > 20);
+    var h = document.documentElement.scrollHeight - innerHeight;
+    prog.style.transform = 'scaleX(' + (h > 0 ? Math.min(window.scrollY / h, 1) : 0) + ')';
+  }
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // mobile nav
+  var menuBtn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
   });
-  nav.addEventListener('click', e => { if (e.target.tagName === 'A') nav.classList.remove('open'); });
+  nav.addEventListener('click', function(e){ if(e.target.tagName === 'A'){ nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); } });
 
-  // 스크롤 등장 + ESG 바
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    e.target.classList.add('in');
-    e.target.querySelectorAll?.('.bar i').forEach(i => { i.style.width = i.dataset.w + '%'; });
-    io.unobserve(e.target);
-  }), {threshold:.2});
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  // reveal
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  var bars = document.querySelectorAll('.esg-rows .bar i');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        en.target.classList.add('in');
+        en.target.querySelectorAll('.bar i').forEach(function(i){ i.style.width = i.dataset.w + '%'; });
+        io.unobserve(en.target);
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -6% 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else { revealEls.forEach(function(el){ el.classList.add('in'); }); bars.forEach(function(i){ i.style.width = i.dataset.w + '%'; }); }
 
-  // 언어 전환 (KO / EN) — 실제 상품에서는 언어별 페이지로 분리
-  const EN = {
-    'nav.about':'Company','nav.biz':'Business','nav.ir':'Investors','nav.esg':'ESG','nav.global':'Global',
-    'hero.kicker':'Energy transition · since 1998',
-    'hero.h1':'Designing the next 30 years<br>of energy',
-    'hero.lede':'From renewable generation and storage to hydrogen infrastructure and power brokerage. We operate the whole line, from source to socket.',
-    'hero.cta1':'IR library','hero.cta2':'Sustainability report',
-    'share.title':'Share price','share.unit':'KRW','share.cap':'Sample data · close, 17 Dec 2026',
-    'kpi.1':'Operating capacity','kpi.1c':'12 sites in Korea','kpi.2':'Annual generation','kpi.2c':'2.1M households',
-    'kpi.3':'Emissions cut','kpi.3c':'vs. 2018','kpi.4':'Annual revenue','kpi.4c':'2025 consolidated',
-    'biz.kicker':'01 — Business','biz.h2':'Four pillars',
-    'biz.1t':'Renewables','biz.1d':'4.2 GW of solar and offshore wind, targeting 8 GW by 2030',
-    'biz.2t':'Storage','biz.2d':'1.2 GWh co-located with plants, frequency and peak management',
-    'biz.3t':'Hydrogen','biz.3d':'Blue and green hydrogen production and refuelling, 24k tonnes a year',
-    'biz.4t':'Brokerage','biz.4d':'Settlement and trading for 1,180 renewable generators',
-    'ir.kicker':'02 — Investors','ir.h2':'Recent disclosures','ir.all':'All disclosures',
-    'ir.cap':'Disclosure · latest three','ir.th1':'Date','ir.th2':'Title','ir.th3':'Type',
-    'ir.r1':'Q3 2026 earnings presentation','ir.r2':'Power purchase agreement for offshore wind site 3',
-    'ir.r3':'Decision on third-party allotment capital increase','ir.t1':'Earnings','ir.t2':'Contract','ir.t3':'Capital',
-    'esg.kicker':'03 — ESG','esg.h2':'Responsibility, measured',
-    'esg.1':'Environment — net zero roadmap','esg.1v':'Net zero 2035 · 72% progress',
-    'esg.2':'Social — safety','esg.2v':'1,240 days without incident · 86%',
-    'esg.3':'Governance — board independence','esg.3v':'4 outside directors · 60%',
-    'g.kicker':'Global','g.h2':'A corporate site in four languages',
-    'g.note':'Separate URLs (/en · /ja · /es) and hreflang pairs so each language earns its own search traffic.',
-    'foot.addr':'Jongno-gu, Seoul · IR · Disclosures',
-    'foot.notice':'This page is a fictional sample built as a portfolio piece for a website production service. It is not a listed company; prices, results and ESG figures are illustrative.'
-  };
-  const KO = {};
-  document.querySelectorAll('[data-k]').forEach(el => { KO[el.dataset.k] = el.innerHTML; });
+  // count up
+  function animateCount(el){
+    var target = parseFloat(el.dataset.count), dec = parseInt(el.dataset.dec || '0', 10), dur = 1500, start = null;
+    if(isNaN(target)) return;
+    function tick(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1), e = 1 - Math.pow(1 - p, 3), v = target * e;
+      el.textContent = dec ? v.toFixed(dec) : String(Math.round(v));
+      if(p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var counters = document.querySelectorAll('.kpi [data-count]');
+  if('IntersectionObserver' in window && !reduced){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ animateCount(en.target); cio.unobserve(en.target); } });
+    }, {threshold:.5});
+    counters.forEach(function(el){ cio.observe(el); });
+  }
 
-  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
-    const lang = b.dataset.lang;
-    const dict = lang === 'en' ? EN : KO;
-    document.querySelectorAll('[data-lang]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-    document.querySelectorAll('[data-k]').forEach(el => {
-      const v = dict[el.dataset.k];
-      if (v) el.innerHTML = v;
+  // sparkline draw
+  var spark = document.getElementById('sparkLine');
+  if(spark && !reduced){
+    var len = spark.getTotalLength();
+    spark.style.strokeDasharray = len; spark.style.strokeDashoffset = len;
+    spark.style.transition = 'stroke-dashoffset 1.8s cubic-bezier(.16,1,.3,1) .2s';
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){ spark.style.strokeDashoffset = 0; }); });
+  }
+
+  // live numbers (demo)
+  if(!reduced){
+    var liveGen = document.getElementById('liveGen'), liveToday = document.getElementById('liveToday'), liveCo2 = document.getElementById('liveCo2');
+    setInterval(function(){
+      liveGen.textContent = (3.82 + (Math.random() - .5) * 0.06).toFixed(2);
+      liveToday.textContent = (18.4 + (Math.random() - .5) * 0.1).toFixed(1);
+      liveCo2.textContent = String(Math.round(2146 + (Math.random() - .5) * 24));
+    }, 2400);
+  }
+
+  // particles
+  var canvas = document.getElementById('particles');
+  if(canvas && !reduced){
+    var ctx = canvas.getContext('2d'), W = 0, H = 0, dpr = Math.min(devicePixelRatio || 1, 2), parts = [], running = true;
+    function resize(){
+      var r = canvas.parentElement.getBoundingClientRect();
+      W = canvas.width = Math.max(1, Math.floor(r.width * dpr)); H = canvas.height = Math.max(1, Math.floor(r.height * dpr));
+      canvas.style.width = r.width + 'px'; canvas.style.height = r.height + 'px';
+    }
+    function seed(){
+      parts = [];
+      for(var i = 0; i < 46; i++){
+        parts.push({ x: Math.random() * W, y: Math.random() * H, r: (Math.random() * 1.6 + .5) * dpr, vx: (Math.random() * .25 + .05) * dpr, vy: -(Math.random() * .22 + .04) * dpr, a: Math.random() * .5 + .15, c: Math.random() > .55 ? '211,176,106' : '116,207,169' });
+      }
+    }
+    function frame(){
+      if(!running) return;
+      ctx.clearRect(0, 0, W, H);
+      parts.forEach(function(p){
+        p.x += p.vx; p.y += p.vy;
+        if(p.x > W + 10) p.x = -10; if(p.y < -10) p.y = H + 10;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(' + p.c + ',' + p.a + ')'; ctx.fill();
+      });
+      requestAnimationFrame(frame);
+    }
+    resize(); seed(); requestAnimationFrame(frame);
+    addEventListener('resize', function(){ resize(); seed(); });
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){ es.forEach(function(e){ running = e.isIntersecting; if(running) requestAnimationFrame(frame); }); }, {threshold:0}).observe(canvas.parentElement);
+    }
+  }
+
+  // portfolio filter
+  var filterBtns = document.querySelectorAll('[data-filter]');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.pcard'));
+  var countEl = document.getElementById('filterCount');
+  var FILTER_LABEL = { all:{ko:'전체',en:'All'}, renew:{ko:'재생에너지',en:'Renewables'}, ess:{ko:'ESS',en:'ESS'}, h2:{ko:'수소',en:'Hydrogen'}, grid:{ko:'전력중개',en:'Brokerage'} };
+  var currentFilter = 'all';
+  function applyFilter(key){
+    currentFilter = key;
+    filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.filter === key)); });
+    var shown = 0;
+    cards.forEach(function(c){
+      var on = key === 'all' || c.dataset.cat === key;
+      c.classList.toggle('hide', !on);
+      if(on){
+        shown++;
+        c.classList.remove('in'); void c.offsetWidth;
+        c.style.transitionDelay = (shown * 40) + 'ms';
+        requestAnimationFrame(function(){ c.classList.add('in'); });
+      }
     });
-    document.documentElement.lang = lang;
-  }));
+    countEl.textContent = (lang === 'en' ? FILTER_LABEL[key].en : FILTER_LABEL[key].ko) + ' · ' + shown + (lang === 'en' ? ' projects' : '개 프로젝트');
+  }
+  filterBtns.forEach(function(b){ b.addEventListener('click', function(){ applyFilter(b.dataset.filter); }); });
+
+  // simulator
+  var sSolar = document.getElementById('sSolar'), sWind = document.getElementById('sWind');
+  var oSolar = document.getElementById('oSolar'), oWind = document.getElementById('oWind');
+  var rGen = document.getElementById('rGen'), rCo2 = document.getElementById('rCo2'), rHome = document.getElementById('rHome'), rTree = document.getElementById('rTree'), rShare = document.getElementById('rShare'), rBar = document.getElementById('rBar');
+  var simState = { gwh: 0, co2: 0 };
+  function fmt(n, d){ return n.toLocaleString('ko-KR', {minimumFractionDigits:d, maximumFractionDigits:d}); }
+  function calcSim(){
+    var sol = parseInt(sSolar.value, 10), wnd = parseInt(sWind.value, 10);
+    oSolar.innerHTML = sol + '<small>MW</small>';
+    oWind.innerHTML = wnd + '<small>MW</small>';
+    var gwh = sol * 1.25 + wnd * 3.4;          // GWh / yr
+    var co2t = gwh * 459;                       // tCO2 / yr
+    var homes = gwh * 1000 / 3.1;               // households
+    var trees = co2t * 1000 / 22;               // trees
+    simState.gwh = gwh; simState.co2 = co2t;
+    rGen.textContent = fmt(gwh, 0);
+    rCo2.textContent = fmt(co2t / 10000, 1);
+    rHome.textContent = fmt(homes / 10000, 1);
+    rTree.textContent = fmt(trees / 10000, 0);
+    var cap = sol + wnd, share = Math.min(cap / 8000 * 100, 100);
+    rShare.textContent = share.toFixed(1) + '%';
+    rBar.style.width = share + '%';
+    sSolar.setAttribute('aria-valuetext', sol + ' MW');
+    sWind.setAttribute('aria-valuetext', wnd + ' MW');
+  }
+  sSolar.addEventListener('input', calcSim); sWind.addEventListener('input', calcSim); calcSim();
+
+  // language toggle
+  var i18nEls = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
+  i18nEls.forEach(function(el){ el.dataset.ko = el.innerHTML; });
+  function setLang(next){
+    lang = next;
+    root.setAttribute('lang', next);
+    document.querySelectorAll('[data-lang]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.lang === next)); });
+    i18nEls.forEach(function(el){
+      var v = next === 'en' ? el.dataset.en : el.dataset.ko;
+      if(v !== undefined) el.innerHTML = v;
+    });
+    applyFilter(currentFilter);
+  }
+  document.querySelectorAll('[data-lang]').forEach(function(b){ b.addEventListener('click', function(){ setLang(b.dataset.lang); }); });
+
+  // dialog
+  var dlg = document.getElementById('irDialog'), form = document.getElementById('irForm'), dlgOk = document.getElementById('dlgOk');
+  var lastFocus = null;
+  function openDialog(prefill){
+    lastFocus = document.activeElement;
+    dlgOk.classList.remove('show'); form.reset();
+    ['dOrg','dName','dEmail','dAgree'].forEach(function(id){ document.getElementById(id).setAttribute('aria-invalid','false'); document.getElementById(id + 'Err').textContent = ''; });
+    if(prefill){ document.getElementById('dMsg').value = prefill; document.getElementById('dTopic').selectedIndex = 1; }
+    if(typeof dlg.showModal === 'function'){ dlg.showModal(); } else { dlg.setAttribute('open',''); }
+    setTimeout(function(){ document.getElementById('dOrg').focus(); }, 30);
+  }
+  function closeDialog(){ if(typeof dlg.close === 'function'){ dlg.close(); } else { dlg.removeAttribute('open'); } }
+  document.querySelectorAll('[data-open-dialog]').forEach(function(b){ b.addEventListener('click', function(){ openDialog(''); }); });
+  document.getElementById('simAsk').addEventListener('click', function(){
+    openDialog('시뮬레이터 기준 — 태양광 ' + sSolar.value + ' MW · 해상풍력 ' + sWind.value + ' MW (연간 약 ' + Math.round(simState.gwh).toLocaleString('ko-KR') + ' GWh, CO₂ 약 ' + (simState.co2 / 10000).toFixed(1) + '만 톤 감축) 규모의 공동 개발을 논의하고 싶습니다.');
+  });
+  document.getElementById('dlgClose').addEventListener('click', closeDialog);
+  document.getElementById('dlgCancel').addEventListener('click', closeDialog);
+  dlg.addEventListener('click', function(e){ if(e.target === dlg) closeDialog(); });
+  dlg.addEventListener('close', function(){ if(lastFocus) lastFocus.focus(); });
+
+  function setDErr(id, msg){
+    var el = document.getElementById(id);
+    el.setAttribute('aria-invalid', msg ? 'true' : 'false');
+    document.getElementById(id + 'Err').textContent = msg || '';
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var org = document.getElementById('dOrg').value.trim(), nm = document.getElementById('dName').value.trim(),
+        em = document.getElementById('dEmail').value.trim(), ag = document.getElementById('dAgree').checked;
+    var firstBad = null;
+    setDErr('dOrg', org ? '' : '기관·회사명을 입력해 주세요.'); if(!org) firstBad = firstBad || document.getElementById('dOrg');
+    setDErr('dName', nm ? '' : '담당자명을 입력해 주세요.'); if(!nm) firstBad = firstBad || document.getElementById('dName');
+    var emOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em);
+    setDErr('dEmail', em ? (emOk ? '' : '이메일 형식을 확인해 주세요.') : '업무 이메일을 입력해 주세요.'); if(!emOk) firstBad = firstBad || document.getElementById('dEmail');
+    setDErr('dAgree', ag ? '' : '동의 여부를 확인해 주세요.'); if(!ag) firstBad = firstBad || document.getElementById('dAgree');
+    if(firstBad){ dlgOk.classList.remove('show'); firstBad.focus(); return; }
+    dlgOk.textContent = '문의가 접수되었습니다. ' + org + ' · ' + document.getElementById('dTopic').value + ' — 담당 창구에서 영업일 기준 2일 안에 회신드립니다. (예시 화면 — 실제 전송되지 않았습니다)';
+    dlgOk.classList.add('show');
+    form.reset();
+    ['dOrg','dName','dEmail','dAgree'].forEach(function(id){ setDErr(id, ''); });
+  });
+})();
 </script>
 </body>
 </html>

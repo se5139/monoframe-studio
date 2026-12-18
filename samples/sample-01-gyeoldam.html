@@ -3,335 +3,1051 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>결담 GYEOLDAM — 한 알에 계절을 담습니다</title>
-<meta name="description" content="쌀과 꿀로 반죽해 두 번 튀기고 계절 과일로 마무리하는 한과 공방, 결담. 선물 상자와 정기구독 안내.">
-<meta name="theme-color" content="#fbf7f0">
+<title>결담 GYEOLDAM — 한 알에 계절을 담는 한과 공방</title>
+<meta name="description" content="쌀과 꿀로 반죽해 두 번 튀기고 계절 과일로 마무리하는 한과 공방 결담. 이달의 한과, 계절 상자 정기구독, 성수 공방 오시는 길.">
+<meta name="theme-color" content="#f3ede1">
 <meta property="og:title" content="결담 GYEOLDAM — 한 알에 계절을 담습니다">
-<meta property="og:description" content="한과 공방 결담. 이번 달 여섯 알, 선물 포장, 계절 정기구독.">
+<meta property="og:description" content="한과 공방 결담. 이달의 한과 여섯 알, 계절 상자 정기구독, 성수 공방.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23211d18'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%239a5b3c' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e1a15'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23c9985a' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23b0462b'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"결담 GYEOLDAM","description":"쌀과 꿀로 반죽해 두 번 튀기고 계절 과일로 마무리하는 한과 공방. 포트폴리오용 가상 브랜드 예시.","servesCuisine":"한과","priceRange":"₩₩","address":{"@type":"PostalAddress","addressLocality":"서울 성동구","addressCountry":"KR"},"openingHours":"Mo-Fr 09:00-19:00, Sa-Su 10:00-18:00"}
+</script>
 <style>
   :root{
-    --bg:#fbf7f0; --bg-2:#f5eee2; --ink:#211d18; --sub:#57503f; --mut:#8c8271;
-    --line:#e3dac9; --accent:#9a5b3c; --dark:#26211b;
-    --t1:#efe4d2; --t2:#e7d8c0; --t3:#dcc9ae;
-    --serif:"Iowan Old Style","Source Serif 4","Nanum Myeongjo","Noto Serif KR","AppleMyungjo",Georgia,serif;
-    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    --paper:#f3ede1; --paper-2:#eae1cf; --paper-3:#e2d6c0;
+    --ink:#1e1a15; --ink-2:#3c342a; --sub:#5b5041; --mut:#8a7d69;
+    --line:rgba(30,26,21,.15); --line-2:rgba(30,26,21,.08);
+    --accent:#b0462b; --accent-2:#b0462b; --pine:#2c3b2f; --gold:#c9985a;
+    --dark:#1b211b; --cream:#efe7d6;
+    --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua","Noto Serif KR","Nanum Myeongjo",Georgia,serif;
+    --sans:"Pretendard","Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
     --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    --max:1180px;
+    --max:1240px; --ease:cubic-bezier(.16,1,.3,1);
   }
   *,*::before,*::after{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;
-    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-  img{max-width:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.055;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+  ::selection{background:var(--accent);color:var(--paper)}
+  img,svg{max-width:100%;display:block}
   a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:.7rem 1rem;z-index:200}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:.7rem 1.1rem;z-index:300}
   .skip:focus{left:1rem;top:1rem}
-  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px}
-  .kicker{font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--accent)}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 32px}
+  .kicker{font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  .kicker em{font-style:normal;color:var(--mut)}
+  h1,h2,h3,h4{font-family:var(--serif);font-weight:400;letter-spacing:-.03em}
+  h2{font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.12;margin:.8rem 0 0}
+  .lede{color:var(--sub);font-size:1rem;line-height:1.9;max-width:30em}
   .rule{height:1px;background:var(--line);border:0;margin:0}
 
-  /* header */
-  header.site{position:sticky;top:0;z-index:60;background:rgba(251,247,240,.92);backdrop-filter:blur(12px);
-    border-bottom:1px solid transparent;transition:border-color .3s}
-  header.site.stuck{border-bottom-color:var(--line)}
-  .bar{display:flex;align-items:center;gap:28px;min-height:78px}
-  .brand{font-family:var(--serif);font-size:1.3rem;letter-spacing:.14em;line-height:1.1}
-  .brand small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.22em;color:var(--mut);margin-top:.34rem}
-  nav.main{margin-left:auto;display:flex;gap:26px;font-size:.82rem;color:var(--sub);letter-spacing:.06em}
-  nav.main a{padding:.3rem 0;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
-  nav.main a:hover{border-bottom-color:var(--accent);color:var(--ink)}
-  .cart{display:flex;align-items:center;gap:.4rem;font-size:.76rem;color:var(--mut);white-space:nowrap}
-  .cart b{font-family:var(--mono);font-size:.72rem;color:var(--ink);background:var(--t2);border-radius:999px;padding:.1rem .42rem}
-  .cart.pop b{animation:pop .4s ease}
-  @keyframes pop{50%{transform:scale(1.35)}}
-  .menu-btn{display:none;appearance:none;background:none;border:0;font-size:.8rem;color:var(--ink);cursor:pointer}
+  /* ---------- top ticker ---------- */
+  .ticker{background:var(--pine);color:var(--cream);overflow:hidden;height:38px;display:flex;align-items:center;position:relative;z-index:61}
+  .ticker-track{display:flex;white-space:nowrap;animation:tick 38s linear infinite;will-change:transform}
+  .ticker span{font-size:.7rem;letter-spacing:.16em;padding:0 1.6rem;display:inline-flex;align-items:center;gap:1.6rem}
+  .ticker span::after{content:"";width:4px;height:4px;border-radius:50%;background:var(--gold);display:inline-block}
+  @keyframes tick{to{transform:translateX(-50%)}}
 
-  /* hero */
-  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start;padding:56px 0 44px}
-  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.6vw,4.1rem);line-height:1.12;
-    letter-spacing:-.03em;margin:1rem 0 0}
-  .hero p.lede{color:var(--sub);max-width:27em;margin:1.6rem 0 0;font-size:.98rem;line-height:1.95}
-  .cta{display:flex;align-items:center;gap:1.4rem;margin-top:2.2rem}
-  .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--dark);color:var(--bg);
-    font-size:.82rem;letter-spacing:.08em;padding:.95rem 1.7rem;border:1px solid var(--dark);cursor:pointer;
-    transition:background .2s,color .2s,transform .2s}
-  .btn:hover{background:transparent;color:var(--ink);transform:translateY(-1px)}
-  .btn.line{background:transparent;color:var(--ink);border-color:var(--line)}
-  .btn.line:hover{border-color:var(--ink)}
-  .link-arrow{font-size:.82rem;letter-spacing:.06em;color:var(--accent)}
-  .link-arrow::after{content:" →";transition:content .2s}
-  .still{background:var(--t1);padding:28px;position:relative}
-  .still .frame{border:1px solid rgba(154,91,60,.35);padding:26px}
-  .boxrow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .box{aspect-ratio:1;background:var(--t2);border:1px solid rgba(154,91,60,.22);display:grid;place-items:center}
-  .box.alt{background:var(--t3)}
-  .box span{width:34%;aspect-ratio:1;border:1px solid rgba(154,91,60,.5);border-radius:50%}
-  .box.wide{grid-column:1/-1;aspect-ratio:auto;height:76px;background:var(--t2);
-    display:flex;align-items:center;justify-content:space-between;padding:0 18px;
-    font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--accent)}
-  .still .cap{font-size:.66rem;letter-spacing:.14em;color:var(--accent);margin-top:18px}
+  /* ---------- header ---------- */
+  header.site{position:sticky;top:0;z-index:60;background:rgba(243,237,225,.88);backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+  header.site.stuck{border-bottom-color:var(--line);background:rgba(243,237,225,.95)}
+  .bar{display:flex;align-items:center;gap:30px;min-height:84px;transition:min-height .3s var(--ease)}
+  header.site.stuck .bar{min-height:68px}
+  .brand{display:flex;align-items:center;gap:.7rem;flex:none}
+  .brand-mark{width:34px;height:34px;flex:none}
+  .brand-word{font-family:var(--serif);font-size:1.42rem;letter-spacing:.16em;line-height:1}
+  .brand-word small{display:block;font-family:var(--sans);font-size:.54rem;letter-spacing:.36em;color:var(--mut);margin-top:.38rem}
+  nav.main{margin-left:auto;display:flex;gap:1.9rem;font-size:.82rem;color:var(--ink-2);letter-spacing:.02em}
+  nav.main a{position:relative;padding:.4rem 0}
+  nav.main a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--accent);
+    transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+  nav.main a:hover::after,nav.main a.active::after{transform:scaleX(1)}
+  .head-tools{display:flex;align-items:center;gap:.9rem;flex:none}
+  .bag{display:inline-flex;align-items:center;gap:.45rem;font-size:.78rem;letter-spacing:.04em;padding:.5rem .2rem}
+  .bag svg{width:18px;height:18px}
+  .bag b{font-family:var(--mono);font-size:.68rem;background:var(--ink);color:var(--paper);border-radius:999px;min-width:1.4em;height:1.4em;
+    display:inline-grid;place-items:center;transition:transform .25s var(--ease)}
+  .bag.pop b{transform:scale(1.45)}
+  .menu-btn{display:none;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;place-items:center}
+  .menu-btn span{display:block;width:16px;height:1px;background:var(--ink);position:relative}
+  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:16px;height:1px;background:var(--ink);transition:transform .3s var(--ease)}
+  .menu-btn span::before{top:-5px}.menu-btn span::after{top:5px}
 
-  /* facts */
-  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:26px 0 30px;border-top:1px solid var(--line)}
-  .facts div span{display:block;font-size:.64rem;letter-spacing:.2em;color:var(--mut);margin-bottom:.4rem}
-  .facts div b{font-weight:500;font-size:.9rem;letter-spacing:.02em}
+  /* mobile drawer */
+  .drawer{position:fixed;inset:0;z-index:90;background:var(--pine);color:var(--cream);padding:2rem 28px 2.4rem;
+    display:flex;flex-direction:column;transform:translateY(-102%);transition:transform .6s var(--ease);visibility:hidden}
+  .drawer.open{transform:none;visibility:visible}
+  .drawer-top{display:flex;justify-content:space-between;align-items:center}
+  .drawer-close{font-size:.8rem;letter-spacing:.1em;border:1px solid rgba(239,231,214,.3);border-radius:999px;padding:.5rem 1rem}
+  .drawer nav{display:flex;flex-direction:column;margin-top:auto;margin-bottom:auto;gap:.3rem}
+  .drawer nav a{font-family:var(--serif);font-size:clamp(2rem,9vw,2.7rem);letter-spacing:-.02em;padding:.35rem 0;
+    border-bottom:1px solid rgba(239,231,214,.14);display:flex;align-items:baseline;gap:1rem}
+  .drawer nav a i{font-family:var(--mono);font-style:normal;font-size:.66rem;color:var(--gold);letter-spacing:.1em}
+  .drawer-foot{font-size:.74rem;color:rgba(239,231,214,.6);letter-spacing:.04em;line-height:1.9}
+
+  /* ---------- buttons ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;background:var(--ink);color:var(--paper);
+    font-size:.82rem;letter-spacing:.06em;padding:1rem 1.7rem;border:1px solid var(--ink);border-radius:999px;cursor:pointer;
+    transition:background .3s var(--ease),color .3s var(--ease),transform .3s var(--ease)}
+  .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff;transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--ink)}
+  .btn.ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .btn.light{background:var(--cream);color:var(--pine);border-color:var(--cream)}
+  .btn.light:hover{background:transparent;color:var(--cream);border-color:var(--cream)}
+  .btn .arr{transition:transform .3s var(--ease)}
+  .btn:hover .arr{transform:translateX(4px)}
+  .link-arrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.05em;color:var(--accent);
+    border-bottom:1px solid currentColor;padding-bottom:.2rem}
+  .link-arrow .arr{display:inline-block;transition:transform .3s var(--ease)}
+  .link-arrow:hover .arr{transform:translateX(5px)}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;padding:52px 0 36px}
+  .hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(3rem,6.6vw,5.8rem);line-height:1.04;letter-spacing:-.045em;margin:1.4rem 0 0}
+  .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+  .hero h1 .ln > span{display:block;transform:translateY(112%);transition:transform 1.1s var(--ease);transition-delay:calc(var(--i,0) * 110ms + 120ms)}
+  body.loaded .hero h1 .ln > span{transform:none}
+  .hero h1 .accent{color:var(--accent);font-style:italic;letter-spacing:-.02em}
+  .hero .lede{margin-top:1.7rem;opacity:0;transform:translateY(14px);transition:all .9s var(--ease) .45s}
+  body.loaded .hero .lede{opacity:1;transform:none}
+  .hero .cta{display:flex;align-items:center;gap:1.6rem;flex-wrap:wrap;margin-top:2.2rem;opacity:0;transform:translateY(14px);
+    transition:all .9s var(--ease) .58s}
+  body.loaded .hero .cta{opacity:1;transform:none}
+  .hero-trust{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2.4rem;padding-top:1.3rem;border-top:1px solid var(--line);
+    font-size:.72rem;color:var(--mut);letter-spacing:.04em;opacity:0;transition:opacity .9s var(--ease) .72s}
+  body.loaded .hero-trust{opacity:1}
+  .hero-trust b{color:var(--ink);font-weight:500}
+  .hero-art{position:relative;opacity:0;transform:translateY(24px) scale(.98);transition:all 1.2s var(--ease) .25s}
+  body.loaded .hero-art{opacity:1;transform:none}
+  .hero-art .float{animation:float 7s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .seal{position:absolute;top:-4%;right:-2%;width:112px;height:112px;animation:spin 26s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .seal text{font-family:var(--sans);font-size:9.2px;letter-spacing:2.6px;fill:var(--ink);text-transform:uppercase}
+  .hero-vert{position:absolute;right:6px;top:50%;writing-mode:vertical-rl;font-family:var(--mono);font-size:.62rem;
+    letter-spacing:.34em;color:var(--mut);transform:translateY(-50%)}
+
+  /* ---------- facts ---------- */
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:28px}
+  .facts > div{padding:24px 22px 24px 0}
+  .facts > div + div{padding-left:26px;border-left:1px solid var(--line)}
+  .facts span{display:block;font-size:.64rem;letter-spacing:.24em;color:var(--mut);margin-bottom:.5rem}
+  .facts b{font-weight:500;font-size:.95rem;letter-spacing:.01em}
+
+  /* ---------- marquee ---------- */
+  .marquee{border-bottom:1px solid var(--line);overflow:hidden;padding:22px 0;display:flex;white-space:nowrap}
+  .marquee-track{display:flex;animation:tick 34s linear infinite;will-change:transform}
+  .marquee-track span{font-family:var(--serif);font-size:clamp(1.8rem,3.4vw,3rem);letter-spacing:-.02em;color:var(--ink);
+    padding:0 1.4rem;display:inline-flex;align-items:center;gap:2.8rem}
+  .marquee-track span i{font-style:normal;color:var(--accent);font-size:.7em}
+
+  /* ---------- sections ---------- */
+  section{padding:100px 0;border-top:1px solid var(--line)}
+  section.no-top{border-top:0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:3rem;flex-wrap:wrap}
+  .sec-head p{margin:.9rem 0 0;color:var(--sub);font-size:.94rem;max-width:34em}
 
   /* products */
-  section{padding:64px 0;border-top:1px solid var(--line)}
-  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:2.4rem}
-  h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,2.6vw,2.3rem);letter-spacing:-.02em;margin:.7rem 0 0}
-  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-  .card{display:flex;flex-direction:column}
-  .card .shot{background:var(--t1);aspect-ratio:4/3;position:relative;overflow:hidden}
-  .card:nth-child(2) .shot{background:var(--t2)}
-  .card:nth-child(3) .shot{background:var(--t3)}
-  .shot i{position:absolute;inset:22% 30%;border:1px solid rgba(90,72,52,.55);display:block}
-  .shot i.ring{inset:32% 38%;border-radius:50%}
-  .shot i.stack{inset:30% 34%;box-shadow:-8px -8px 0 -1px rgba(90,72,52,.25),-16px -16px 0 -1px rgba(90,72,52,.14)}
-  .card .tag{position:absolute;left:14px;top:14px;background:var(--bg);color:var(--accent);
-    font-size:.6rem;letter-spacing:.14em;padding:.28rem .55rem}
-  .card h3{font-family:var(--serif);font-weight:400;font-size:1.15rem;margin:1rem 0 .2rem}
-  .card p{margin:0;color:var(--mut);font-size:.82rem}
-  .card .buy{display:flex;align-items:baseline;justify-content:space-between;margin-top:.9rem;
-    border-top:1px solid var(--line);padding-top:.8rem}
-  .card .price{font-family:var(--mono);font-size:.86rem;color:var(--accent)}
-  .card button{appearance:none;background:none;border:0;color:var(--sub);font:inherit;font-size:.76rem;
-    letter-spacing:.06em;cursor:pointer;padding:0}
-  .card button:hover{color:var(--accent)}
+  .grid-products{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .card{position:relative;display:flex;flex-direction:column}
+  .card .art{position:relative;overflow:hidden;aspect-ratio:5/4;border-radius:2px;display:grid;place-items:center}
+  .card .art svg{width:72%;height:72%;transition:transform .8s var(--ease)}
+  .card:hover .art svg{transform:scale(1.06) rotate(-2deg)}
+  .card:nth-child(1) .art{background:linear-gradient(150deg,#f0e2c6,#e6cf9f)}
+  .card:nth-child(2) .art{background:linear-gradient(150deg,#eadcc3,#d9bf97)}
+  .card:nth-child(3) .art{background:linear-gradient(150deg,#eed4c9,#d9a08e)}
+  .card .tag{position:absolute;left:14px;top:14px;background:var(--paper);color:var(--accent);font-size:.62rem;letter-spacing:.14em;
+    padding:.32rem .62rem;border-radius:999px}
+  .card .num{position:absolute;right:16px;bottom:12px;font-family:var(--serif);font-size:2.4rem;color:rgba(30,26,21,.14);line-height:1}
+  .card h3{font-size:1.42rem;margin:1.15rem 0 .25rem;line-height:1.2}
+  .card .sub{color:var(--sub);font-size:.86rem;margin:0;line-height:1.7;min-height:3.4em}
+  .card .buy{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;padding-top:.95rem;border-top:1px solid var(--line)}
+  .card .price{font-family:var(--mono);font-size:.9rem;color:var(--ink)}
+  .card .price small{font-family:var(--sans);font-size:.64rem;color:var(--mut);margin-left:.35rem}
+  .add{display:inline-flex;align-items:center;gap:.35rem;font-size:.76rem;letter-spacing:.06em;color:var(--ink);
+    border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;transition:background .25s,color .25s,border-color .25s}
+  .add:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .add.done{background:var(--pine);border-color:var(--pine);color:var(--cream)}
+
+  /* seasons */
+  .seasons{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+  .season-list{display:flex;flex-direction:column}
+  .season-btn{display:grid;grid-template-columns:2.4rem 1fr auto;align-items:center;gap:1rem;padding:1.05rem 0;border-top:1px solid var(--line);
+    text-align:left;width:100%;transition:padding-left .35s var(--ease),color .3s}
+  .season-btn:last-child{border-bottom:1px solid var(--line)}
+  .season-btn .n{font-family:var(--mono);font-size:.68rem;color:var(--mut);letter-spacing:.08em}
+  .season-btn .t{font-family:var(--serif);font-size:1.55rem;letter-spacing:-.02em}
+  .season-btn .m{font-size:.72rem;color:var(--mut);letter-spacing:.06em}
+  .season-btn:hover{padding-left:.5rem}
+  .season-btn[aria-selected="true"]{color:var(--accent);padding-left:.8rem}
+  .season-btn[aria-selected="true"] .m{color:var(--accent)}
+  .season-panel{position:relative;min-height:460px;border:1px solid var(--line);padding:36px 40px;background:var(--paper-2);overflow:hidden}
+  .season-panel .art-wrap{position:absolute;right:-6%;top:-8%;width:58%;opacity:.95}
+  .season-body{position:relative;max-width:60%;z-index:1}
+  .season-body .idx{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;color:var(--accent)}
+  .season-body h3{font-size:clamp(2rem,3.4vw,2.9rem);margin:.7rem 0 0;line-height:1.1}
+  .season-body p{color:var(--sub);font-size:.9rem;line-height:1.9;margin:1.1rem 0 0}
+  .season-items{margin-top:1.8rem;border-top:1px solid var(--line)}
+  .season-items li{display:flex;justify-content:space-between;gap:1rem;padding:.72rem 0;border-bottom:1px solid var(--line);font-size:.82rem;list-style:none}
+  .season-items li span:last-child{font-family:var(--mono);font-size:.76rem;color:var(--mut)}
+  .season-items{margin-left:0;padding:0}
+  .season-panel .fade{opacity:0;transform:translateY(10px);transition:opacity .55s var(--ease),transform .55s var(--ease)}
+  .season-panel .fade.in{opacity:1;transform:none}
+  .season-art{transition:opacity .5s ease}
+  .season-art.hide{opacity:0}
 
   /* story */
-  .story{display:grid;grid-template-columns:.92fr 1fr;gap:56px;align-items:center}
-  .story .photo{background:var(--t2);aspect-ratio:4/3;position:relative}
-  .story .photo::after{content:"";position:absolute;inset:26%;border:1px solid rgba(90,72,52,.45);border-radius:50%}
-  .story .photo span{position:absolute;left:18px;bottom:16px;font-size:.62rem;letter-spacing:.16em;color:var(--sub)}
-  .story p{color:var(--sub);font-size:.95rem;line-height:1.95}
-  .milestones{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:2.2rem;
-    border-top:1px solid var(--line);padding-top:1.4rem}
-  .milestones b{display:block;font-family:var(--mono);font-size:.78rem;color:var(--accent)}
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .story-art{position:relative;aspect-ratio:4/4.6;background:var(--paper-2);overflow:hidden}
+  .story-art svg{width:100%;height:100%}
+  .story-art .cap{position:absolute;left:18px;bottom:16px;font-size:.62rem;letter-spacing:.18em;color:var(--sub)}
+  .story p{color:var(--sub);font-size:.96rem;line-height:2;margin:1.2rem 0 0}
+  .story blockquote{margin:2rem 0 0;padding-left:1.4rem;border-left:2px solid var(--accent);font-family:var(--serif);
+    font-size:1.2rem;line-height:1.6;letter-spacing:-.02em;color:var(--ink-2)}
+  .story blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-size:.72rem;letter-spacing:.08em;color:var(--mut);margin-top:.7rem}
+  .milestones{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:2.2rem;border-top:1px solid var(--line);padding-top:1.4rem}
+  .milestones b{display:block;font-family:var(--mono);font-size:.76rem;color:var(--accent);letter-spacing:.04em}
   .milestones span{font-size:.72rem;color:var(--mut)}
 
-  /* subscribe */
-  .sub{background:var(--dark);color:var(--bg);padding:44px 48px;display:flex;align-items:center;
-    justify-content:space-between;gap:32px;flex-wrap:wrap}
-  .sub h2{color:var(--bg);margin-top:.9rem}
-  .sub .kicker{color:#c6b8a3}
-  .sub p{color:#b8ab98;font-size:.84rem;margin:.8rem 0 0}
-  .sub .btn{background:var(--bg);color:var(--dark);border-color:var(--bg)}
-  .sub .btn:hover{background:transparent;color:var(--bg)}
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+  .step{padding:28px 26px 8px 0;position:relative}
+  .step + .step{padding-left:26px;border-left:1px solid var(--line)}
+  .step::before{content:"";position:absolute;top:-1px;left:0;width:0;height:2px;background:var(--accent);transition:width 1.1s var(--ease)}
+  .step.in::before{width:100%}
+  .step .n{font-family:var(--mono);font-size:.68rem;color:var(--accent);letter-spacing:.12em}
+  .step h3{font-size:1.32rem;margin:.7rem 0 .45rem}
+  .step p{color:var(--sub);font-size:.84rem;line-height:1.8;margin:0}
+  .step .time{display:inline-block;margin-top:1rem;font-family:var(--mono);font-size:.66rem;color:var(--mut);letter-spacing:.06em}
+
+  /* subscription */
+  .sub{margin:0 0 0;background:var(--dark);color:var(--cream);border-radius:4px;padding:64px 60px;display:grid;
+    grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;position:relative;overflow:hidden}
+  .sub::before{content:"";position:absolute;right:-120px;top:-140px;width:420px;height:420px;border-radius:50%;
+    border:1px solid rgba(201,152,90,.28);box-shadow:0 0 0 40px rgba(201,152,90,.05),0 0 0 90px rgba(201,152,90,.04)}
+  .sub .kicker{color:var(--gold)}
+  .sub h2{color:var(--cream);font-size:clamp(2rem,3.4vw,2.9rem)}
+  .sub p{color:rgba(239,231,214,.66);font-size:.9rem;line-height:1.9;margin:1rem 0 0}
+  .sub-list{list-style:none;margin:1.6rem 0 0;padding:0}
+  .sub-list li{display:flex;gap:.7rem;align-items:baseline;padding:.55rem 0;border-bottom:1px solid rgba(239,231,214,.14);font-size:.86rem}
+  .sub-list li::before{content:"—";color:var(--gold)}
+  .sub-price{display:flex;align-items:baseline;gap:.6rem;margin-bottom:1.4rem}
+  .sub-price b{font-family:var(--serif);font-size:3rem;font-weight:400;letter-spacing:-.03em;color:var(--cream)}
+  .sub-price span{font-size:.76rem;color:rgba(239,231,214,.55);letter-spacing:.04em}
+  .sub .cta-row{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.4rem}
+  .sub .note{font-size:.68rem;color:rgba(239,231,214,.45);margin-top:1.2rem}
 
   /* store */
-  .store{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-  .hours{list-style:none;margin:1.4rem 0 0;padding:0;font-size:.88rem}
-  .hours li{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:.72rem 0}
-  .hours li span:last-child{font-family:var(--mono);font-size:.8rem;color:var(--sub)}
-  .map{background:var(--bg-2);aspect-ratio:16/10;position:relative;background-image:
-    linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-    background-size:56px 56px;display:grid;place-items:center}
-  .map .pin{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 10px rgba(154,91,60,.16)}
-  .map .lbl{position:absolute;left:16px;bottom:14px;font-size:.68rem;letter-spacing:.1em;color:var(--sub)}
+  .store{display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;align-items:center}
+  .hours{list-style:none;margin:1.6rem 0 0;padding:0}
+  .hours li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:.8rem 0;font-size:.88rem}
+  .hours li span:last-child{font-family:var(--mono);font-size:.78rem;color:var(--sub)}
+  .store-info{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:1.8rem}
+  .store-info div span{display:block;font-size:.62rem;letter-spacing:.2em;color:var(--mut);margin-bottom:.3rem}
+  .store-info div b{font-weight:500;font-size:.84rem;line-height:1.6}
+  .map{position:relative;aspect-ratio:16/11;background:var(--paper-2);border:1px solid var(--line);overflow:hidden}
+  .map svg{width:100%;height:100%}
+  .map .pin-pulse{transform-origin:center;animation:pulse 2.6s ease-out infinite}
+  @keyframes pulse{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.6);opacity:0}}
 
-  footer.site{padding:44px 0 34px;border-top:1px solid var(--line)}
-  .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:.74rem;color:var(--mut)}
-  .foot .notice{margin-top:1.2rem;font-size:.72rem;color:var(--mut);max-width:60ch}
+  /* faq */
+  .faq{max-width:820px;margin:0 auto}
+  .qa{border-top:1px solid var(--line)}
+  .qa:last-child{border-bottom:1px solid var(--line)}
+  .qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.35rem 0;text-align:left;
+    font-family:var(--serif);font-size:1.16rem;letter-spacing:-.02em}
+  .qa button .ico{position:relative;width:14px;height:14px;flex:none}
+  .qa button .ico::before,.qa button .ico::after{content:"";position:absolute;inset:50% 0 auto 0;height:1px;background:var(--ink);transition:transform .35s var(--ease)}
+  .qa button .ico::after{transform:rotate(90deg)}
+  .qa button[aria-expanded="true"] .ico::after{transform:rotate(0)}
+  .qa .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+  .qa.open .a{grid-template-rows:1fr}
+  .qa .a > div{overflow:hidden}
+  .qa .a p{margin:0 0 1.4rem;color:var(--sub);font-size:.9rem;line-height:1.9;max-width:62ch}
 
-  .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-  .reveal.in{opacity:1;transform:none}
+  /* footer */
+  footer.site{background:var(--paper-2);border-top:1px solid var(--line);padding:64px 0 34px;margin-top:0}
+  .foot-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr .8fr;gap:36px}
+  .foot-grid h4{font-family:var(--sans);font-size:.64rem;letter-spacing:.22em;color:var(--mut);font-weight:600;margin:0 0 1rem;text-transform:uppercase}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.82rem;color:var(--sub);line-height:2.1}
+  .foot-grid a:hover{color:var(--accent)}
+  .foot-brand p{font-size:.82rem;color:var(--sub);line-height:1.9;margin:1rem 0 0;max-width:28em}
+  .foot-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:44px;padding-top:1.2rem;
+    border-top:1px solid var(--line);font-size:.72rem;color:var(--mut)}
+  .notice{margin-top:1rem;font-size:.7rem;color:var(--mut);max-width:74ch;line-height:1.8}
 
-  @media (max-width:960px){
-    .hero,.story,.store{grid-template-columns:1fr;gap:36px}
-    .grid3{grid-template-columns:1fr 1fr}
-    .facts{grid-template-columns:1fr 1fr;gap:18px}
+  /* toast + mobile bar */
+  .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);
+    padding:.85rem 1.3rem;border-radius:999px;font-size:.8rem;letter-spacing:.02em;z-index:120;opacity:0;pointer-events:none;
+    transition:all .4s var(--ease);display:flex;gap:.6rem;align-items:center;box-shadow:0 16px 40px rgba(30,26,21,.25);white-space:nowrap}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .toast::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+  .mobile-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(243,237,225,.96);backdrop-filter:blur(12px);
+    border-top:1px solid var(--line);padding:.7rem 16px calc(.7rem + env(safe-area-inset-bottom));gap:.6rem}
+  .mobile-bar a,.mobile-bar button{flex:1;text-align:center;padding:.85rem .5rem;border-radius:999px;font-size:.78rem;letter-spacing:.04em}
+  .mobile-bar .m1{border:1px solid var(--line)}
+  .mobile-bar .m2{background:var(--ink);color:var(--paper)}
+
+  /* reveal */
+  [data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0ms)}
+  [data-reveal].in{opacity:1;transform:none}
+  .no-js [data-reveal]{opacity:1;transform:none}
+
+  @media (max-width:1080px){
+    .hero-grid{grid-template-columns:1fr;gap:36px}
+    .hero-art{max-width:560px}
+    .hero-vert{display:none}
+    .store,.story,.seasons{grid-template-columns:1fr;gap:40px}
+    .sub{grid-template-columns:1fr;padding:48px 36px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:900px){
+    .facts{grid-template-columns:1fr 1fr}
+    .facts > div:nth-child(3){border-left:0;padding-left:0}
+    .facts > div:nth-child(n+3){border-top:1px solid var(--line)}
+    .grid-products{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .step:nth-child(3){border-left:0;padding-left:0}
+    .step:nth-child(n+3){border-top:1px solid var(--line)}
     nav.main{display:none}
-    nav.main.open{display:flex;position:absolute;left:0;right:0;top:78px;flex-direction:column;
-      background:var(--bg);border-bottom:1px solid var(--line);padding:1rem 28px;gap:14px}
-    .menu-btn{display:block;margin-left:auto}
-    .cart{margin-left:0}
+    .menu-btn{display:grid}
+    .bag{margin-left:auto}
   }
-  @media (max-width:620px){
-    .grid3{grid-template-columns:1fr}
-    .sub{padding:32px 24px}
-    section{padding:48px 0}
-    .cta{flex-wrap:wrap;gap:1rem}
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    .grid-products{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .step + .step{border-left:0;padding-left:0;border-top:1px solid var(--line)}
+    .season-panel{padding:28px 24px;min-height:0}
+    .season-panel .art-wrap{width:78%;right:-18%;top:-6%;opacity:.5}
+    .season-body{max-width:100%}
+    .sub{padding:38px 24px;margin:0 20px}
+    .store-info{grid-template-columns:1fr}
+    section{padding:72px 0}
+    .hero{padding-top:34px}
+    .hero h1{font-size:clamp(2.6rem,13vw,3.6rem)}
+    .seal{width:86px;height:86px;right:4px;top:-2%}
+    .hero-art{padding-right:6px}
+    .mobile-bar{display:flex}
+    body{padding-bottom:76px}
+    .toast{bottom:92px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .milestones{grid-template-columns:1fr 1fr}
   }
-
   @media (prefers-reduced-motion:reduce){
-    *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
-    .reveal{opacity:1 !important;transform:none !important}
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+    [data-reveal]{opacity:1 !important;transform:none !important}
+    .hero h1 .ln > span,.hero .lede,.hero .cta,.hero-trust,.hero-art{transform:none !important;opacity:1 !important}
   }
 </style>
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+<noscript><style>[data-reveal]{opacity:1;transform:none}.hero h1 .ln>span{transform:none}.hero .lede,.hero .cta,.hero-trust,.hero-art{opacity:1;transform:none}</style></noscript>
 </head>
-<body>
+<body class="no-js">
 <a class="skip" href="#main">본문으로 이동</a>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>설 선물세트 예약 접수 · 12월 22일까지 주문 시 명절 전 도착</span>
+    <span>성수 공방 당일 픽업 가능 · 오전 11시 이전 주문</span>
+    <span>계절 상자 정기구독 첫 달 10% · 언제든 일시정지</span>
+    <span>전 품목 국내산 쌀 · 무첨가 · 무방부제</span>
+    <span>설 선물세트 예약 접수 · 12월 22일까지 주문 시 명절 전 도착</span>
+    <span>성수 공방 당일 픽업 가능 · 오전 11시 이전 주문</span>
+    <span>계절 상자 정기구독 첫 달 10% · 언제든 일시정지</span>
+    <span>전 품목 국내산 쌀 · 무첨가 · 무방부제</span>
+  </div>
+</div>
 
 <header class="site" id="top">
   <div class="wrap bar">
-    <a class="brand" href="#top">결담<small>GYEOLDAM · 한과 공방</small></a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">메뉴</button>
-    <nav class="main" id="nav" aria-label="주요 메뉴">
-      <a href="#craft">공방</a>
-      <a href="#products">제품</a>
+    <a class="brand" href="#top" aria-label="결담 홈으로">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="18.5" fill="none" stroke="#1e1a15" stroke-width="1.2"/>
+        <path d="M20 8.5c4.4 4 4.4 9.8 0 15.5-4.4-5.7-4.4-11.5 0-15.5z" fill="#b0462b"/>
+        <path d="M8.5 20c5.5-.8 9.4 1.4 11.5 8-6.6.9-10.4-1.6-11.5-8z" fill="#2c3b2f"/>
+        <path d="M31.5 20c-5.5-.8-9.4 1.4-11.5 8 6.6.9 10.4-1.6 11.5-8z" fill="#c9985a"/>
+      </svg>
+      <span class="brand-word">결담<small>GYEOLDAM · 한과 공방</small></span>
+    </a>
+    <nav class="main" aria-label="주요 메뉴">
+      <a href="#story">공방 이야기</a>
+      <a href="#products">이달의 한과</a>
+      <a href="#seasons">계절 달력</a>
       <a href="#subscribe">정기구독</a>
-      <a href="#store">매장</a>
+      <a href="#store">오시는 길</a>
     </nav>
-    <span class="cart" id="cart">장바구니 <b id="cartN">0</b></span>
+    <div class="head-tools">
+      <button class="bag" id="bagBtn" aria-label="장바구니 열기">장바구니 <b id="bagN">0</b></button>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span></span></button>
+    </div>
   </div>
 </header>
 
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="메뉴">
+  <div class="drawer-top">
+    <span class="brand-word" style="color:var(--cream)">결담<small style="color:rgba(239,231,214,.55)">GYEOLDAM · 한과 공방</small></span>
+    <button class="drawer-close" id="drawerClose">닫기 ✕</button>
+  </div>
+  <nav aria-label="모바일 메뉴">
+    <a href="#story"><i>01</i>공방 이야기</a>
+    <a href="#products"><i>02</i>이달의 한과</a>
+    <a href="#seasons"><i>03</i>계절 달력</a>
+    <a href="#subscribe"><i>04</i>정기구독</a>
+    <a href="#store"><i>05</i>오시는 길</a>
+  </nav>
+  <p class="drawer-foot">서울 성동구 성수이로 00 · 1층<br>화–일 10:00 – 19:00 (월 휴무)</p>
+</div>
+
 <main id="main">
-  <div class="wrap hero">
-    <div>
-      <p class="kicker">Han-gwa atelier · since 2019</p>
-      <h1>한 알에,<br>계절을 담습니다</h1>
-      <p class="lede">쌀과 꿀로 반죽해 두 번 튀기고, 계절 과일로 마무리합니다.
-        여섯 알이 든 상자 하나에 한 달의 기념일을 담아 보내 드립니다.</p>
-      <div class="cta">
-        <a class="btn" href="#products">제품 보기</a>
-        <a class="link-arrow" href="#subscribe">정기구독 안내</a>
-      </div>
-    </div>
-    <div class="still">
-      <div class="frame">
-        <div class="boxrow">
-          <div class="box"><span></span></div>
-          <div class="box alt"><span></span></div>
-          <div class="box wide"><em>SEASON 01 · 유자 · 밤 · 대추</em><em>6구 · 24,000</em></div>
+  <!-- HERO -->
+  <section class="hero no-top" style="border-top:0" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">한과 공방 · 성수 · <em>since 2019</em></p>
+        <h1 id="heroTitle">
+          <span class="ln"><span style="--i:0">한 알에,</span></span>
+          <span class="ln"><span style="--i:1"><em class="accent">계절</em>을</span></span>
+          <span class="ln"><span style="--i:2">담습니다.</span></span>
+        </h1>
+        <p class="lede">쌀과 꿀로 반죽해 두 번 튀기고, 계절 과일로 마무리합니다. 여섯 알이 든 상자 하나에 한 달의 기념일을 담아 보내 드립니다.</p>
+        <div class="cta">
+          <a class="btn" href="#products">이달의 한과 보기 <span class="arr" aria-hidden="true">→</span></a>
+          <a class="link-arrow" href="#subscribe">정기구독 안내 <span class="arr" aria-hidden="true">→</span></a>
         </div>
-        <p class="cap">선물 상자 · 리본 · 손글씨 카드 포함</p>
+        <div class="hero-trust">
+          <span><b>4.9</b> / 5.0 · 네이버 스토어 1,280건</span>
+          <span>주문 후 <b>48시간</b> 내 제조 발송</span>
+          <span>성수 공방 <b>당일 픽업</b></span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 560 560" role="img" aria-label="여섯 알의 한과가 담긴 선물 상자 일러스트">
+          <defs>
+            <linearGradient id="gBox" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#35483a"/><stop offset="1" stop-color="#1f2c23"/>
+            </linearGradient>
+            <linearGradient id="gLid" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#c9985a"/><stop offset="1" stop-color="#9c713d"/>
+            </linearGradient>
+            <radialGradient id="gYuzu" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#f6d27a"/><stop offset="1" stop-color="#d9942f"/></radialGradient>
+            <radialGradient id="gChest" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#c98f5e"/><stop offset="1" stop-color="#7f4c2a"/></radialGradient>
+            <radialGradient id="gJujube" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#c4513b"/><stop offset="1" stop-color="#7d261c"/></radialGradient>
+            <radialGradient id="gSesame" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#f7ecd2"/><stop offset="1" stop-color="#d8c299"/></radialGradient>
+            <radialGradient id="gMug" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#a9c08f"/><stop offset="1" stop-color="#5c7a4d"/></radialGradient>
+            <radialGradient id="gRice" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#7d6a8a"/><stop offset="1" stop-color="#3d2f48"/></radialGradient>
+            <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1e1a15" flood-opacity=".22"/></filter>
+          </defs>
+          <circle cx="290" cy="280" r="252" fill="#eae1cf"/>
+          <circle cx="290" cy="280" r="252" fill="none" stroke="rgba(30,26,21,.08)"/>
+          <path d="M40 320c70-40 140 30 220 0s160-60 260-10" fill="none" stroke="rgba(176,70,43,.22)" stroke-width="1"/>
+          <g class="float" filter="url(#soft)">
+            <!-- lid behind -->
+            <g transform="translate(395 74) rotate(12)">
+              <rect x="0" y="0" width="150" height="112" rx="8" fill="url(#gLid)"/>
+              <rect x="10" y="10" width="130" height="92" rx="5" fill="none" stroke="rgba(255,255,255,.28)"/>
+              <text x="75" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#1f2c23" letter-spacing="4">結</text>
+            </g>
+            <!-- tray -->
+            <rect x="86" y="206" width="388" height="250" rx="14" fill="url(#gBox)"/>
+            <rect x="98" y="218" width="364" height="226" rx="8" fill="#f4ead6"/>
+            <!-- 6 pieces -->
+            <g>
+              <rect x="112" y="232" width="102" height="94" rx="14" fill="url(#gYuzu)"/>
+              <circle cx="163" cy="279" r="28" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="2"/>
+              <circle cx="163" cy="279" r="10" fill="rgba(255,255,255,.35)"/>
+            </g>
+            <g>
+              <rect x="229" y="232" width="102" height="94" rx="14" fill="url(#gChest)"/>
+              <path d="M280 258l20 16-8 26h-24l-8-26z" fill="rgba(255,255,255,.16)"/>
+            </g>
+            <g>
+              <rect x="346" y="232" width="102" height="94" rx="14" fill="url(#gJujube)"/>
+              <ellipse cx="397" cy="279" rx="24" ry="30" fill="rgba(255,255,255,.14)"/>
+            </g>
+            <g>
+              <rect x="112" y="338" width="102" height="94" rx="14" fill="url(#gSesame)"/>
+              <g fill="#7a5c36"><circle cx="140" cy="368" r="2.4"/><circle cx="165" cy="358" r="2.4"/><circle cx="188" cy="376" r="2.4"/><circle cx="150" cy="396" r="2.4"/><circle cx="178" cy="404" r="2.4"/><circle cx="160" cy="382" r="2.4"/></g>
+            </g>
+            <g>
+              <rect x="229" y="338" width="102" height="94" rx="14" fill="url(#gMug)"/>
+              <circle cx="280" cy="385" r="26" fill="none" stroke="rgba(255,255,255,.32)" stroke-dasharray="3 5"/>
+            </g>
+            <g>
+              <rect x="346" y="338" width="102" height="94" rx="14" fill="url(#gRice)"/>
+              <path d="M372 392c10-26 26-40 56-40" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="2"/>
+            </g>
+            <!-- ribbon -->
+            <rect x="266" y="206" width="28" height="250" fill="#b0462b"/>
+            <rect x="86" y="314" width="388" height="26" fill="#b0462b"/>
+            <path d="M280 206c-24-30-64-26-58 4 5 22 38 10 58-4zm0 0c24-30 64-26 58 4-5 22-38 10-58-4z" fill="#c4573b"/>
+            <circle cx="280" cy="210" r="10" fill="#8f3520"/>
+            <!-- front label -->
+            <rect x="152" y="392" width="256" height="42" rx="4" fill="#1f2c23" opacity=".92"/>
+            <text x="280" y="419" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#efe7d6" letter-spacing="6">GYEOLDAM · 結</text>
+          </g>
+          <!-- loose pieces -->
+          <g opacity=".9"><circle cx="70" cy="164" r="12" fill="url(#gYuzu)"/><circle cx="106" cy="128" r="7" fill="url(#gJujube)"/><circle cx="484" cy="476" r="10" fill="url(#gChest)"/><circle cx="452" cy="508" r="6" fill="url(#gMug)"/></g>
+        </svg>
+        <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="sealPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+          <circle cx="60" cy="60" r="56" fill="none" stroke="rgba(30,26,21,.4)"/>
+          <circle cx="60" cy="60" r="30" fill="#b0462b"/>
+          <text x="60" y="67" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#f3ede1">結</text>
+          <text><textPath href="#sealPath" startOffset="0">결담 한과 공방 · HANDMADE · SINCE 2019 · </textPath></text>
+        </svg>
+        <span class="hero-vert">SEASON 04 — WINTER · 유자 · 밤 · 대추</span>
       </div>
     </div>
-  </div>
-
-  <div class="wrap">
-    <div class="facts">
-      <div><span>재료</span><b>국내산 쌀 · 무첨가</b></div>
-      <div><span>수령</span><b>성수 공방 · 당일 픽업</b></div>
-      <div><span>배송</span><b>전국 · 2일 이내</b></div>
-      <div><span>보관</span><b>상온 14일</b></div>
-    </div>
-  </div>
-
-  <section id="products">
     <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <p class="kicker">01 — 제품</p>
-          <h2>이번 달 여섯 알</h2>
-        </div>
-        <a class="link-arrow" href="#products">전체 9종 보기</a>
+      <div class="facts" data-reveal>
+        <div><span>재료</span><b>국내산 쌀 · 꿀 · 무첨가</b></div>
+        <div><span>수령</span><b>성수 공방 당일 픽업</b></div>
+        <div><span>배송</span><b>전국 · 주문 후 2일 이내</b></div>
+        <div><span>보관</span><b>상온 14일 · 냉장 30일</b></div>
       </div>
-      <div class="grid3">
-        <article class="card reveal">
-          <div class="shot"><span class="tag">선물세트</span><i></i></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>유자 <i>·</i> 밤 <i>·</i> 대추 <i>·</i> 생강 <i>·</i> 흑임자 <i>·</i> 모과 <i>·</i> 도라지 <i>·</i> 구기자 <i>·</i></span>
+      <span>유자 <i>·</i> 밤 <i>·</i> 대추 <i>·</i> 생강 <i>·</i> 흑임자 <i>·</i> 모과 <i>·</i> 도라지 <i>·</i> 구기자 <i>·</i></span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS -->
+  <section id="products" aria-labelledby="prodTitle">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <p class="kicker">01 — 이달의 한과</p>
+          <h2 id="prodTitle">겨울, 여섯 알의 구성</h2>
+          <p>12월의 상자는 유자 · 밤 · 대추로 채웁니다. 낱개로도, 선물 상자로도 보내 드립니다.</p>
+        </div>
+        <a class="link-arrow" href="#subscribe">전체 9종 · 선물 상자 안내 <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      <div class="grid-products">
+        <article class="card" data-reveal style="--d:0ms">
+          <div class="art">
+            <span class="tag">시그니처</span><span class="num">01</span>
+            <svg viewBox="0 0 240 200" role="img" aria-label="유자 정과 일러스트">
+              <defs><radialGradient id="pY" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#ffe08f"/><stop offset=".65" stop-color="#efb13c"/><stop offset="1" stop-color="#cf7f22"/></radialGradient></defs>
+              <ellipse cx="120" cy="164" rx="78" ry="12" fill="rgba(30,26,21,.12)"/>
+              <circle cx="86" cy="110" r="46" fill="url(#pY)"/><circle cx="86" cy="110" r="46" fill="none" stroke="#fff3cf" stroke-width="4" opacity=".8"/>
+              <circle cx="86" cy="110" r="30" fill="none" stroke="#fff8e3" stroke-width="1.6" opacity=".7"/>
+              <path d="M86 64a46 46 0 0 1 46 46" fill="none" stroke="#f6d98a" stroke-width="7" opacity=".6"/>
+              <circle cx="152" cy="86" r="34" fill="url(#pY)"/><circle cx="152" cy="86" r="34" fill="none" stroke="#fff3cf" stroke-width="3" opacity=".8"/>
+              <circle cx="152" cy="86" r="18" fill="none" stroke="#fff8e3" stroke-width="1.4" opacity=".7"/>
+              <g fill="#fff" opacity=".75"><circle cx="60" cy="160" r="2"/><circle cx="118" cy="150" r="1.6"/><circle cx="170" cy="140" r="2.2"/><circle cx="190" cy="108" r="1.5"/><circle cx="40" cy="126" r="1.6"/></g>
+            </svg>
+          </div>
           <h3>유자 정과</h3>
-          <p>유자청에 일주일 절인 뒤 말린 정과</p>
-          <div class="buy"><span class="price">24,000원</span><button data-add>담기 +</button></div>
+          <p class="sub">국산 유자청에 일주일 절인 뒤 저온에서 천천히 말린 정과. 향이 오래 남습니다.</p>
+          <div class="buy">
+            <span class="price">24,000원<small>6구 · 선물 상자</small></span>
+            <button class="add" data-add data-name="유자 정과">담기 +</button>
+          </div>
         </article>
-        <article class="card reveal">
-          <div class="shot"><span class="tag">시즌한정</span><i class="ring"></i></div>
+        <article class="card" data-reveal style="--d:120ms">
+          <div class="art">
+            <span class="tag">겨울 한정</span><span class="num">02</span>
+            <svg viewBox="0 0 240 200" role="img" aria-label="밤 약과 일러스트">
+              <defs><radialGradient id="pB" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#d9a06c"/><stop offset="1" stop-color="#8a5227"/></radialGradient></defs>
+              <ellipse cx="120" cy="166" rx="76" ry="12" fill="rgba(30,26,21,.12)"/>
+              <g transform="translate(120 100)">
+                <path d="M0-58c14 0 20 10 30 12s26 2 30 14-6 20-6 32 8 20 4 32-18 10-28 14-16 12-30 12-20-8-30-12-24-4-28-14 6-20 6-32-8-20-4-32 18-10 28-12 16-12 28-12z" fill="url(#pB)"/>
+                <g stroke="#6d3d1b" stroke-width="2" opacity=".55"><path d="M-20-6h40M-20 10h40M-30 20l6-40M-12 28l8-56M10 28l-8-56M30 20l-6-40"/></g>
+                <circle cx="-36" cy="-18" r="14" fill="#c98f5e"/><circle cx="-36" cy="-18" r="14" fill="none" stroke="#7f4c2a" stroke-width="1.5"/>
+                <g fill="#fff4dc"><ellipse cx="-8" cy="-34" rx="2.6" ry="1.3" transform="rotate(30 -8 -34)"/><ellipse cx="16" cy="-26" rx="2.6" ry="1.3" transform="rotate(-24 16 -26)"/><ellipse cx="24" cy="6" rx="2.6" ry="1.3"/><ellipse cx="-20" cy="4" rx="2.6" ry="1.3"/></g>
+              </g>
+            </svg>
+          </div>
           <h3>밤 약과</h3>
-          <p>국산 밤을 갈아 넣은 겨울 한정</p>
-          <div class="buy"><span class="price">18,000원</span><button data-add>담기 +</button></div>
+          <p class="sub">국산 밤을 갈아 넣은 겨울 한정 약과. 겉은 바삭하고 속은 촉촉합니다.</p>
+          <div class="buy">
+            <span class="price">18,000원<small>6구 · 기본 상자</small></span>
+            <button class="add" data-add data-name="밤 약과">담기 +</button>
+          </div>
         </article>
-        <article class="card reveal">
-          <div class="shot"><span class="tag">상시</span><i class="stack"></i></div>
+        <article class="card" data-reveal style="--d:240ms">
+          <div class="art">
+            <span class="tag">상시</span><span class="num">03</span>
+            <svg viewBox="0 0 240 200" role="img" aria-label="대추 강정 일러스트">
+              <defs><radialGradient id="pJ" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#c95a45"/><stop offset="1" stop-color="#7b2419"/></radialGradient></defs>
+              <ellipse cx="120" cy="166" rx="76" ry="12" fill="rgba(30,26,21,.12)"/>
+              <g transform="translate(120 100)">
+                <rect x="-56" y="-44" width="112" height="92" rx="18" fill="url(#pJ)"/>
+                <g fill="#f2d9a8" opacity=".9">
+                  <rect x="-46" y="-34" width="20" height="24" rx="7" transform="rotate(-14 -36 -22)"/>
+                  <rect x="-18" y="-38" width="22" height="20" rx="7" transform="rotate(12 -7 -28)"/>
+                  <rect x="12" y="-32" width="20" height="22" rx="7" transform="rotate(-8 22 -21)"/>
+                  <rect x="-52" y="-6" width="22" height="20" rx="7" transform="rotate(8 -41 4)"/>
+                  <rect x="-22" y="-12" width="20" height="24" rx="7" transform="rotate(-18 -12 0)"/>
+                  <rect x="8" y="-6" width="24" height="20" rx="7" transform="rotate(10 20 4)"/>
+                  <rect x="-44" y="18" width="22" height="20" rx="7" transform="rotate(-10 -33 28)"/>
+                  <rect x="-14" y="16" width="22" height="22" rx="7" transform="rotate(14 -3 27)"/>
+                  <rect x="18" y="16" width="22" height="20" rx="7" transform="rotate(-8 29 26)"/>
+                </g>
+                <ellipse cx="44" cy="-36" rx="16" ry="22" fill="#9c2f22" transform="rotate(28 44 -36)"/>
+                <path d="M34-56c8 2 18 8 22 16" fill="none" stroke="#5f1a12" stroke-width="2"/>
+              </g>
+            </svg>
+          </div>
           <h3>대추 강정</h3>
-          <p>현미를 튀겨 대추 시럽에 버무린 강정</p>
-          <div class="buy"><span class="price">16,000원</span><button data-add>담기 +</button></div>
+          <p class="sub">현미와 찹쌀을 튀겨 대추 시럽에 버무린 강정. 커피와도 차와도 잘 어울립니다.</p>
+          <div class="buy">
+            <span class="price">16,000원<small>6구 · 기본 상자</small></span>
+            <button class="add" data-add data-name="대추 강정">담기 +</button>
+          </div>
         </article>
       </div>
     </div>
   </section>
 
-  <section id="craft">
-    <div class="wrap story">
-      <div class="photo reveal"><span>공방 · 성수동</span></div>
-      <div>
-        <p class="kicker">02 — 공방 이야기</p>
-        <h2>두 번 튀기고,<br>사흘을 기다립니다</h2>
-        <p>한과는 빠르게 만들 수 없습니다. 반죽을 쉬게 하고, 기름 온도를 맞추고,
-          시럽이 굳기를 기다립니다. 그 시간이 식감이 됩니다.</p>
-        <div class="milestones">
-          <div><b>2019</b><span>공방 개업</span></div>
-          <div><b>2023</b><span>정기구독 시작</span></div>
-          <div><b>2026</b><span>8,400 상자 출고</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="subscribe" style="padding-top:0">
+  <!-- SEASONS -->
+  <section id="seasons" aria-labelledby="seasonTitle">
     <div class="wrap">
-      <div class="sub reveal">
-        <div>
-          <p class="kicker">정기구독</p>
-          <h2>계절 한과 · 3개월 배송</h2>
-          <p>매달 다른 구성 · 선물 포장 무료 · 언제든 일시정지</p>
+      <div class="seasons">
+        <div data-reveal>
+          <p class="kicker">02 — 계절 달력</p>
+          <h2 id="seasonTitle">달마다 다른 여섯 알</h2>
+          <p class="lede" style="margin-top:1.1rem;font-size:.94rem">한과는 계절 과일에서 시작합니다. 지금 공방에 들어온 재료를 기준으로, 계절마다 상자의 구성을 바꿉니다.</p>
+          <div class="season-list" role="tablist" aria-label="계절 선택" style="margin-top:2rem">
+            <button class="season-btn" role="tab" id="tab-spring" aria-selected="false" aria-controls="panel-season" data-season="spring">
+              <span class="n">01</span><span class="t">봄</span><span class="m">3 – 5월</span>
+            </button>
+            <button class="season-btn" role="tab" id="tab-summer" aria-selected="false" aria-controls="panel-season" data-season="summer">
+              <span class="n">02</span><span class="t">여름</span><span class="m">6 – 8월</span>
+            </button>
+            <button class="season-btn" role="tab" id="tab-autumn" aria-selected="false" aria-controls="panel-season" data-season="autumn">
+              <span class="n">03</span><span class="t">가을</span><span class="m">9 – 11월</span>
+            </button>
+            <button class="season-btn" role="tab" id="tab-winter" aria-selected="true" aria-controls="panel-season" data-season="winter">
+              <span class="n">04</span><span class="t">겨울</span><span class="m">12 – 2월</span>
+            </button>
+          </div>
         </div>
-        <button class="btn" data-add>월 39,000원 시작</button>
+        <div class="season-panel" id="panel-season" role="tabpanel" aria-labelledby="tab-winter" data-reveal style="--d:140ms">
+          <div class="art-wrap season-art" aria-hidden="true">
+            <svg id="seasonArt" viewBox="0 0 300 300"></svg>
+          </div>
+          <div class="season-body fade in" id="seasonBody">
+            <span class="idx" id="seasonIdx">04 / 겨울 · 12 – 2월</span>
+            <h3 id="seasonName">겨울 상자<br>유자 · 밤 · 대추</h3>
+            <p id="seasonDesc">가장 향이 깊은 계절입니다. 유자청에 절인 정과와 갓 구운 밤 약과, 대추 강정을 여섯 알에 담습니다.</p>
+            <ul class="season-items" id="seasonItems">
+              <li><span>유자 정과</span><span>2알</span></li>
+              <li><span>밤 약과</span><span>2알</span></li>
+              <li><span>대추 강정</span><span>2알</span></li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="store">
-    <div class="wrap store">
-      <div>
-        <p class="kicker">03 — 매장</p>
-        <h2>오시는 길</h2>
-        <ul class="hours">
-          <li><span>월 – 금</span><span>09:00 – 19:00</span></li>
-          <li><span>토 – 일</span><span>10:00 – 18:00</span></li>
-          <li><span>휴무</span><span>매월 첫째 주 월요일</span></li>
-          <li><span>주차</span><span>건물 뒤 2대</span></li>
-        </ul>
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap story">
+      <div class="story-art" data-reveal>
+        <svg viewBox="0 0 520 600" role="img" aria-label="공방 작업대와 한과를 말리는 쟁반을 그린 일러스트">
+          <defs>
+            <linearGradient id="sWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eadfc9"/><stop offset="1" stop-color="#d8c7a8"/></linearGradient>
+            <linearGradient id="sWin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf3df"/><stop offset="1" stop-color="#f1dfb8"/></linearGradient>
+            <linearGradient id="sTable" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#5f3c21"/></linearGradient>
+          </defs>
+          <rect width="520" height="600" fill="url(#sWall)"/>
+          <!-- window -->
+          <g>
+            <path d="M60 70h190v220a95 95 0 0 1-190 0z" fill="url(#sWin)" stroke="#b99c72" stroke-width="3"/>
+            <path d="M155 70v300M60 180h190" stroke="#b99c72" stroke-width="2"/>
+            <path d="M60 70h190v220a95 95 0 0 1-190 0z" fill="none" stroke="#b99c72" stroke-width="3"/>
+            <path d="M78 380L250 140M140 380L290 200" stroke="rgba(255,244,214,.55)" stroke-width="14"/>
+          </g>
+          <!-- shelf -->
+          <rect x="300" y="104" width="170" height="8" fill="#a87e52"/>
+          <g><rect x="318" y="58" width="34" height="46" rx="4" fill="#e2c794"/><rect x="362" y="66" width="28" height="38" rx="4" fill="#c98a5c"/><rect x="400" y="50" width="40" height="54" rx="4" fill="#7b8b6a"/><rect x="322" y="68" width="26" height="8" rx="2" fill="#f3ede1"/><rect x="404" y="62" width="32" height="8" rx="2" fill="#f3ede1"/></g>
+          <!-- hanging lantern -->
+          <path d="M430 130v60" stroke="#7a5a3a" stroke-width="2"/>
+          <circle cx="430" cy="212" r="26" fill="#f7e3ae" opacity=".9"/><circle cx="430" cy="212" r="26" fill="none" stroke="#c9985a" stroke-width="2"/>
+          <!-- table -->
+          <rect x="0" y="430" width="520" height="170" fill="url(#sTable)"/>
+          <rect x="0" y="430" width="520" height="10" fill="#a87847"/>
+          <!-- trays -->
+          <g transform="translate(48 318)">
+            <rect x="0" y="0" width="200" height="130" rx="10" fill="#3a2a1c" opacity=".25" transform="translate(6 8)"/>
+            <rect x="0" y="0" width="200" height="130" rx="10" fill="#c9a878"/>
+            <rect x="12" y="12" width="176" height="106" rx="6" fill="#f2e7d2"/>
+            <g>
+              <circle cx="42" cy="42" r="18" fill="#e9b24a"/><circle cx="86" cy="42" r="18" fill="#c98f5e"/><circle cx="130" cy="42" r="18" fill="#b4462f"/><circle cx="174" cy="42" r="18" fill="#d8c299"/>
+              <circle cx="42" cy="88" r="18" fill="#5c7a4d"/><circle cx="86" cy="88" r="18" fill="#e9b24a"/><circle cx="130" cy="88" r="18" fill="#c98f5e"/><circle cx="174" cy="88" r="18" fill="#b4462f"/>
+            </g>
+          </g>
+          <g transform="translate(280 350) rotate(-4 110 70)">
+            <rect x="0" y="0" width="200" height="120" rx="10" fill="#3a2a1c" opacity=".25" transform="translate(6 8)"/>
+            <rect x="0" y="0" width="200" height="120" rx="10" fill="#c9a878"/>
+            <rect x="12" y="12" width="176" height="96" rx="6" fill="#f2e7d2"/>
+            <g>
+              <rect x="30" y="30" width="34" height="30" rx="8" fill="#d9a06c"/><rect x="80" y="30" width="34" height="30" rx="8" fill="#e9b24a"/><rect x="130" y="30" width="34" height="30" rx="8" fill="#b4462f"/>
+              <rect x="30" y="68" width="34" height="30" rx="8" fill="#d8c299"/><rect x="80" y="68" width="34" height="30" rx="8" fill="#5c7a4d"/><rect x="130" y="68" width="34" height="30" rx="8" fill="#d9a06c"/>
+            </g>
+          </g>
+          <!-- pot + steam -->
+          <g transform="translate(420 372)">
+            <ellipse cx="40" cy="58" rx="48" ry="12" fill="rgba(30,26,21,.25)"/>
+            <path d="M0 24h80l-8 34H8z" fill="#8c4a2f"/><ellipse cx="40" cy="24" rx="40" ry="10" fill="#c98f5e"/><ellipse cx="40" cy="24" rx="30" ry="6" fill="#e9b24a"/>
+            <g class="steam" stroke="#fff" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round">
+              <path d="M28 8c-8-14 8-20 0-34"><animate attributeName="opacity" values=".2;.7;.2" dur="3s" repeatCount="indefinite"/></path>
+              <path d="M46 6c-8-16 8-22 0-38"><animate attributeName="opacity" values=".6;.2;.6" dur="3.4s" repeatCount="indefinite"/></path>
+            </g>
+          </g>
+          <!-- watermark -->
+          <text x="480" y="590" text-anchor="end" font-family="Georgia, serif" font-size="120" fill="rgba(30,26,21,.07)">結</text>
+        </svg>
+        <span class="cap">공방 작업대 · 성수동 · 오전 10시</span>
       </div>
-      <div class="map reveal"><span class="pin"></span><span class="lbl">서울 성동구 성수이로 · 도보 6분</span></div>
+      <div data-reveal style="--d:140ms">
+        <p class="kicker">03 — 공방 이야기</p>
+        <h2 id="storyTitle">두 번 튀기고,<br>사흘을 기다립니다</h2>
+        <p>한과는 빠르게 만들 수 없습니다. 반죽을 쉬게 하고, 기름 온도를 낮춰 두 번에 나눠 튀기고, 시럽이 스며들기를 사흘 동안 기다립니다. 그 시간이 식감이 됩니다.</p>
+        <p>2019년 성수동 골목의 작은 작업대에서 시작해, 지금은 한 달에 800상자를 보내고 있습니다. 상자마다 손글씨 카드를 한 장씩 넣습니다.</p>
+        <blockquote>“정해진 시간을 줄이면, 맛은 반드시 어딘가에서 티가 납니다.”
+          <cite>— 한지수, 결담 대표</cite>
+        </blockquote>
+        <div class="milestones">
+          <div><b>2019</b><span>성수 공방 개업</span></div>
+          <div><b>2022</b><span>계절 상자 정기구독</span></div>
+          <div><b>2024</b><span>전국 2일 배송</span></div>
+          <div><b>2026</b><span>누적 8,400상자 출고</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section aria-labelledby="procTitle">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <p class="kicker">04 — 만드는 시간</p>
+          <h2 id="procTitle">한 상자에 사흘</h2>
+          <p>재료가 좋아도 순서를 건너뛰면 식감이 달라집니다. 결담이 지키는 네 단계입니다.</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step" data-reveal><span class="n">01</span><h3>침엽</h3><p>쌀을 불리고 유자청에 일주일 동안 절입니다.</p><span class="time">7 DAYS</span></div>
+        <div class="step" data-reveal style="--d:90ms"><span class="n">02</span><h3>반죽 · 성형</h3><p>꿀과 조청으로 반죽해 계절의 모양으로 빚습니다.</p><span class="time">1 DAY</span></div>
+        <div class="step" data-reveal style="--d:180ms"><span class="n">03</span><h3>두 번 튀김</h3><p>낮은 온도에서 한 번, 높은 온도에서 한 번 더 바삭하게.</p><span class="time">2 HOURS</span></div>
+        <div class="step" data-reveal style="--d:270ms"><span class="n">04</span><h3>시럽 · 숙성</h3><p>시럽에 버무린 뒤 사흘을 상온에서 숙성합니다.</p><span class="time">72 HOURS</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIPTION -->
+  <section id="subscribe" style="padding-top:0;border-top:0" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="sub" data-reveal>
+        <div>
+          <p class="kicker">계절 상자 · 정기구독</p>
+          <h2 id="subTitle">3개월마다, 달라지는 여섯 알</h2>
+          <p>봄 · 여름 · 가을 · 겨울. 계절이 바뀔 때마다 다른 구성의 상자가 문 앞에 도착합니다. 선물 포장과 손글씨 카드는 기본입니다.</p>
+          <ul class="sub-list">
+            <li>매달 다른 구성 · 시즌 한정 2종 먼저 만나보기</li>
+            <li>선물 포장 · 메시지 카드 무료</li>
+            <li>언제든 일시정지 · 주소 변경 가능</li>
+          </ul>
+        </div>
+        <div>
+          <div class="sub-price"><b>월 39,000원</b><span>3개월 약정 · VAT 포함</span></div>
+          <a class="btn light" href="#store" id="subCta">첫 상자 신청하기 <span class="arr" aria-hidden="true">→</span></a>
+          <div class="cta-row"><button class="link-arrow" style="color:var(--cream);border-color:rgba(239,231,214,.4)" data-add data-name="계절 상자 정기구독">장바구니에 담기 <span class="arr" aria-hidden="true">→</span></button></div>
+          <p class="note">* 포트폴리오용 예시 화면입니다. 실제 결제는 진행되지 않습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORE -->
+  <section id="store" aria-labelledby="storeTitle">
+    <div class="wrap store">
+      <div data-reveal>
+        <p class="kicker">05 — 오시는 길</p>
+        <h2 id="storeTitle">성수 공방</h2>
+        <ul class="hours">
+          <li><span>화요일 – 일요일</span><span>10:00 – 19:00</span></li>
+          <li><span>월요일</span><span>휴무</span></li>
+          <li><span>픽업 마감</span><span>당일 11:00 이전 주문</span></li>
+          <li><span>주차</span><span>건물 뒤 2대 (30분 무료)</span></li>
+        </ul>
+        <div class="store-info">
+          <div><span>ADDRESS</span><b>서울 성동구 성수이로 00<br>1층 결담</b></div>
+          <div><span>TRANSIT</span><b>성수역 2번 출구<br>도보 6분 · 뚝섬역 4번 출구 도보 9분</b></div>
+        </div>
+      </div>
+      <div class="map" data-reveal style="--d:140ms">
+        <svg viewBox="0 0 640 440" role="img" aria-label="성수역에서 결담 공방까지 이어지는 약도">
+          <rect width="640" height="440" fill="#eae1cf"/>
+          <!-- river -->
+          <path d="M0 330c120-34 220 28 330 6s210-58 310-20v124H0z" fill="#b8cfd1" opacity=".75"/>
+          <path d="M0 330c120-34 220 28 330 6s210-58 310-20" fill="none" stroke="#8fb3b7" stroke-width="2"/>
+          <!-- blocks -->
+          <g fill="#dfd3bd" stroke="rgba(30,26,21,.08)">
+            <rect x="40" y="40" width="140" height="90" rx="4"/><rect x="210" y="40" width="150" height="90" rx="4"/>
+            <rect x="390" y="40" width="100" height="90" rx="4"/><rect x="510" y="40" width="90" height="90" rx="4"/>
+            <rect x="40" y="160" width="100" height="110" rx="4"/><rect x="300" y="160" width="130" height="100" rx="4"/>
+            <rect x="460" y="160" width="140" height="100" rx="4"/>
+          </g>
+          <!-- roads -->
+          <g stroke="#f7f1e5" stroke-width="14" stroke-linecap="round">
+            <path d="M20 145h600"/><path d="M190 20v300"/><path d="M435 20v380"/><path d="M20 292h600"/>
+          </g>
+          <g stroke="rgba(30,26,21,.16)" stroke-width="1.2" stroke-dasharray="8 8">
+            <path d="M20 145h600"/><path d="M190 20v300"/><path d="M435 20v380"/>
+          </g>
+          <!-- station -->
+          <g transform="translate(206 250)">
+            <circle cx="0" cy="0" r="16" fill="#2c3b2f"/><circle cx="0" cy="0" r="5" fill="#f3ede1"/>
+            <text x="-8" y="40" font-family="sans-serif" font-size="14" fill="#3c342a">성수역 2번 출구</text>
+          </g>
+          <!-- route -->
+          <path d="M206 250h120v-70h76" fill="none" stroke="#b0462b" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+          <!-- pin -->
+          <g transform="translate(402 160)">
+            <circle class="pin-pulse" cx="0" cy="0" r="16" fill="#b0462b" opacity=".3"/>
+            <circle cx="0" cy="0" r="14" fill="#b0462b"/>
+            <circle cx="0" cy="0" r="5" fill="#f3ede1"/>
+            <text x="24" y="5" font-family="Georgia, serif" font-size="18" fill="#1e1a15">결담</text>
+          </g>
+          <text x="40" y="128" font-family="sans-serif" font-size="13" fill="#8a7d69" letter-spacing="2">성수이로</text>
+          <text x="470" y="390" font-family="sans-serif" font-size="13" fill="#6f8f93" letter-spacing="2">중랑천</text>
+          <text x="40" y="420" font-family="sans-serif" font-size="12" fill="#8a7d69">※ 약도는 예시입니다.</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="justify-content:center;text-align:center" data-reveal>
+        <div style="max-width:40em">
+          <p class="kicker">06 — 자주 묻는 질문</p>
+          <h2 id="faqTitle">주문 전에 많이 묻는 것</h2>
+        </div>
+      </div>
+      <div class="faq" data-reveal>
+        <div class="qa">
+          <button aria-expanded="false" id="q1" aria-controls="a1">선물 포장과 메시지 카드는 되나요?<span class="ico" aria-hidden="true"></span></button>
+          <div class="a" id="a1" role="region" aria-labelledby="q1"><div><p>모든 상자에 리본과 손글씨 카드가 기본으로 들어갑니다. 주문 메모에 보내실 문구를 적어 주시면 그대로 적어 드립니다. 보자기는 추가 3,000원입니다.</p></div></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false" id="q2" aria-controls="a2">배송은 얼마나 걸리나요?<span class="ico" aria-hidden="true"></span></button>
+          <div class="a" id="a2" role="region" aria-labelledby="q2"><div><p>평일 오전 11시 이전 주문은 당일 제조해 다음 날 출고합니다. 전국 2일 이내 도착하며, 제주·도서 산간은 하루가 더 걸립니다. 성수 공방에서는 당일 픽업도 가능합니다.</p></div></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false" id="q3" aria-controls="a3">보관은 어떻게 하나요?<span class="ico" aria-hidden="true"></span></button>
+          <div class="a" id="a3" role="region" aria-labelledby="q3"><div><p>직사광선을 피해 서늘한 곳에 두시면 상온 14일, 밀봉해 냉장 보관하면 30일까지 식감이 유지됩니다. 견과류 알레르기가 있으신 분은 주문 전에 꼭 확인해 주세요.</p></div></div>
+        </div>
+        <div class="qa">
+          <button aria-expanded="false" id="q4" aria-controls="a4">정기구독은 언제든 멈출 수 있나요?<span class="ico" aria-hidden="true"></span></button>
+          <div class="a" id="a4" role="region" aria-labelledby="q4"><div><p>네. 다음 배송일 3일 전까지 말씀해 주시면 일시정지나 주소 변경을 도와드립니다. 3개월 약정이 끝나면 자동으로 갱신되지 않고, 이어서 받으실지 여쭙습니다.</p></div></div>
+        </div>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="site">
   <div class="wrap">
-    <div class="foot">
-      <span>결담 · GYEOLDAM</span>
-      <span>서울 성동구 성수이로 00 · 사업자 정보 · 이용약관 · 개인정보 처리방침</span>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top" style="display:inline-flex">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" fill="none" stroke="#1e1a15" stroke-width="1.2"/>
+            <path d="M20 8.5c4.4 4 4.4 9.8 0 15.5-4.4-5.7-4.4-11.5 0-15.5z" fill="#b0462b"/>
+            <path d="M8.5 20c5.5-.8 9.4 1.4 11.5 8-6.6.9-10.4-1.6-11.5-8z" fill="#2c3b2f"/>
+            <path d="M31.5 20c-5.5-.8-9.4 1.4-11.5 8 6.6.9 10.4-1.6 11.5-8z" fill="#c9985a"/>
+          </svg>
+          <span class="brand-word">결담<small>GYEOLDAM · 한과 공방</small></span>
+        </a>
+        <p>쌀과 꿀로 반죽해 두 번 튀기고, 계절 과일로 마무리하는 한과 공방. 성수동에서 매일 아침 만듭니다.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul><li><a href="#products">이달의 한과</a></li><li><a href="#subscribe">계절 상자 정기구독</a></li><li><a href="#seasons">계절 달력</a></li><li><a href="#products">선물세트</a></li></ul>
+      </div>
+      <div>
+        <h4>Atelier</h4>
+        <ul><li><a href="#story">공방 이야기</a></li><li><a href="#store">오시는 길</a></li><li><a href="#faqTitle">자주 묻는 질문</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li>서울 성동구 성수이로 00</li><li>화–일 10:00 – 19:00</li><li><a href="#store">단체 주문 상담</a></li></ul>
+      </div>
     </div>
-    <p class="notice">이 페이지는 홈페이지 제작 서비스의 포트폴리오용으로 만든 가상 브랜드 샘플입니다.
-      실존하는 가게가 아니며, 가격·실적·주소는 모두 예시입니다.</p>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> 결담 GYEOLDAM. All rights reserved.</span>
+      <span>이용약관 · 개인정보 처리방침 · 사업자 정보</span>
+    </div>
+    <p class="notice">이 페이지는 홈페이지 제작 서비스의 포트폴리오용으로 만든 가상 브랜드 샘플입니다. 실존하는 가게가 아니며, 가격·실적·주소·리뷰 수치는 모두 예시입니다.</p>
   </div>
 </footer>
 
+<div class="mobile-bar" aria-label="빠른 메뉴">
+  <a class="m1" href="#store">오시는 길</a>
+  <button class="m2" data-add data-name="이달의 한과">장바구니 담기</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
-  // 헤더 테두리
-  const head = document.querySelector('header.site');
-  addEventListener('scroll', () => head.classList.toggle('stuck', scrollY > 8), {passive:true});
+(function(){
+  document.body.classList.remove('no-js');
+  requestAnimationFrame(function(){ document.body.classList.add('loaded'); });
 
-  // 모바일 메뉴
-  const btn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
-  btn.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    btn.setAttribute('aria-expanded', String(open));
+  // sticky header
+  var head = document.querySelector('header.site');
+  var onScroll = function(){ head.classList.toggle('stuck', window.scrollY > 10); };
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // mobile drawer
+  var menuBtn = document.getElementById('menuBtn');
+  var drawer = document.getElementById('drawer');
+  var drawerClose = document.getElementById('drawerClose');
+  function setDrawer(open){
+    drawer.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+    if(open){ drawer.querySelector('a').focus(); } else { menuBtn.focus(); }
+  }
+  menuBtn.addEventListener('click', function(){ setDrawer(!drawer.classList.contains('open')); });
+  drawerClose.addEventListener('click', function(){ setDrawer(false); });
+  drawer.addEventListener('click', function(e){ if(e.target.tagName === 'A'){ setDrawer(false); } });
+  addEventListener('keydown', function(e){ if(e.key === 'Escape' && drawer.classList.contains('open')) setDrawer(false); });
+
+  // reveal
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.14, rootMargin:'0px 0px -8% 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  // toast
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // cart
+  var bagN = document.getElementById('bagN'), bagBtn = document.getElementById('bagBtn'), count = 0;
+  bagBtn.addEventListener('click', function(){ showToast(count ? '장바구니에 ' + count + '개가 담겨 있습니다' : '장바구니가 비어 있습니다'); });
+  document.querySelectorAll('[data-add]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      count++;
+      bagN.textContent = String(count);
+      bagBtn.classList.remove('pop'); void bagBtn.offsetWidth; bagBtn.classList.add('pop');
+      showToast((btn.dataset.name || '상품') + '을(를) 장바구니에 담았습니다');
+      if(btn.classList.contains('add')){
+        var prev = btn.textContent;
+        btn.textContent = '담김'; btn.classList.add('done');
+        setTimeout(function(){ btn.textContent = prev; btn.classList.remove('done'); }, 1300);
+      }
+    });
   });
-  nav.addEventListener('click', e => { if (e.target.tagName === 'A') nav.classList.remove('open'); });
 
-  // 스크롤 등장
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), {threshold:.18});
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  // seasons
+  var SEASONS = {
+    spring: {
+      idx:'01 / 봄 · 3 – 5월', name:'봄 상자<br>모과 · 생강 · 유자', desc:'향긋한 봄 과일과 생강으로 가볍게. 상큼한 정과와 부드러운 약과를 여섯 알에 담습니다.',
+      items:[['모과 정과','2알'],['생강 약과','2알'],['유자 정과','2알']],
+      bg:'#eadfce', c1:'#f3c5c0', c2:'#e8a7a0', c3:'#c98f5e'
+    },
+    summer: {
+      idx:'02 / 여름 · 6 – 8월', name:'여름 상자<br>매실 · 흑임자 · 녹차', desc:'입안이 깔끔해지는 조합. 매실 정과와 녹차 약과, 흑임자 강정을 담습니다.',
+      items:[['매실 정과','2알'],['녹차 약과','2알'],['흑임자 강정','2알']],
+      bg:'#dfe7d2', c1:'#a9c08f', c2:'#5c7a4d', c3:'#d8c299'
+    },
+    autumn: {
+      idx:'03 / 가을 · 9 – 11월', name:'가을 상자<br>밤 · 대추 · 구기자', desc:'가을 햇볕을 담은 깊은 단맛. 밤 약과와 대추 강정, 구기자 정과를 담습니다.',
+      items:[['밤 약과','2알'],['대추 강정','2알'],['구기자 정과','2알']],
+      bg:'#efe0c7', c1:'#d9a05a', c2:'#b4462f', c3:'#c98f5e'
+    },
+    winter: {
+      idx:'04 / 겨울 · 12 – 2월', name:'겨울 상자<br>유자 · 밤 · 대추', desc:'가장 향이 깊은 계절입니다. 유자청에 절인 정과와 갓 구운 밤 약과, 대추 강정을 여섯 알에 담습니다.',
+      items:[['유자 정과','2알'],['밤 약과','2알'],['대추 강정','2알']],
+      bg:'#e6dcc7', c1:'#e9b24a', c2:'#c98f5e', c3:'#b4462f'
+    }
+  };
+  function artSVG(s){
+    return '<circle cx="150" cy="150" r="128" fill="'+s.bg+'"/>' +
+      '<circle cx="150" cy="150" r="128" fill="none" stroke="rgba(30,26,21,.1)"/>' +
+      '<circle cx="150" cy="150" r="92" fill="none" stroke="rgba(30,26,21,.08)" stroke-dasharray="2 7"/>' +
+      '<circle cx="106" cy="118" r="44" fill="'+s.c1+'"/><circle cx="106" cy="118" r="44" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="3"/>' +
+      '<circle cx="106" cy="118" r="26" fill="none" stroke="rgba(255,255,255,.5)"/>' +
+      '<circle cx="186" cy="142" r="52" fill="'+s.c2+'"/><circle cx="186" cy="142" r="52" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="3"/>' +
+      '<rect x="112" y="168" width="84" height="62" rx="14" fill="'+s.c3+'"/>' +
+      '<path d="M126 186h56M126 204h44" stroke="rgba(255,255,255,.45)" stroke-width="5" stroke-linecap="round"/>';
+  }
+  var seasonBtns = document.querySelectorAll('.season-btn');
+  var seasonBody = document.getElementById('seasonBody');
+  var seasonArt = document.getElementById('seasonArt');
+  var seasonPanel = document.getElementById('panel-season');
+  function setSeason(key, focusBtn){
+    var s = SEASONS[key]; if(!s) return;
+    seasonBtns.forEach(function(b){
+      var on = b.dataset.season === key;
+      b.setAttribute('aria-selected', String(on));
+      if(on) seasonPanel.setAttribute('aria-labelledby', b.id);
+    });
+    seasonBody.classList.remove('in'); seasonArt.classList.remove('hide');
+    setTimeout(function(){
+      document.getElementById('seasonIdx').textContent = s.idx;
+      document.getElementById('seasonName').innerHTML = s.name;
+      document.getElementById('seasonDesc').textContent = s.desc;
+      document.getElementById('seasonItems').innerHTML = s.items.map(function(it){
+        return '<li><span>' + it[0] + '</span><span>' + it[1] + '</span></li>';
+      }).join('');
+      seasonArt.innerHTML = artSVG(s);
+      seasonBody.classList.add('in'); seasonArt.classList.remove('hide');
+    }, 180);
+    if(focusBtn) focusBtn.focus();
+  }
+  seasonBtns.forEach(function(b, i){
+    b.addEventListener('click', function(){ setSeason(b.dataset.season); });
+    b.addEventListener('keydown', function(e){
+      var dir = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : (e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0);
+      if(!dir) return; e.preventDefault();
+      var next = seasonBtns[(i + dir + seasonBtns.length) % seasonBtns.length];
+      setSeason(next.dataset.season, true);
+    });
+  });
+  seasonArt.innerHTML = artSVG(SEASONS.winter);
 
-  // 장바구니 (데모)
-  const cart = document.getElementById('cart'), n = document.getElementById('cartN');
-  let count = 0;
-  document.querySelectorAll('[data-add]').forEach(b => b.addEventListener('click', () => {
-    n.textContent = String(++count);
-    cart.classList.remove('pop'); void cart.offsetWidth; cart.classList.add('pop');
-    b.textContent = '담김 ✓';
-    setTimeout(() => { b.textContent = '담기 +'; }, 1200);
-  }));
+  // faq accordion
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement, open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  document.getElementById('year').textContent = String(new Date().getFullYear());
+})();
 </script>
 </body>
 </html>

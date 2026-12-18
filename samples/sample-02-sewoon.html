@@ -1,348 +1,984 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>세운테크 SEWOON TECH — 산업용 센서·계측</title>
-<meta name="description" content="반도체·2차전지 장비 라인에 들어가는 압력·유량·진동 센서를 설계·제조합니다. 현장 조건 진단부터 양산 납품까지, Lot별 교정 성적서와 함께.">
-<meta name="theme-color" content="#f5f7f8">
+<title>세운테크 SEWOON TECH — 산업용 압력·유량·진동 센서 제조</title>
+<meta name="description" content="반도체·2차전지·화학 라인에 들어가는 산업용 압력·유량·진동 센서를 설계·제조합니다. 현장 조건 진단부터 양산 납품까지, Lot별 교정 성적서와 함께.">
+<meta name="theme-color" content="#0a171b">
 <meta property="og:title" content="세운테크 — 측정이 정확하면 공정이 멈추지 않습니다">
 <meta property="og:description" content="산업용 압력·유량·진동 센서 제조. 현장 진단 · 규격 설계 · 시제품 검증 · 양산 납품.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f1619'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%231e5f7a' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a171b'/%3E%3Cpath d='M16 5l9 5.5v11L16 27l-9-5.5v-11z' fill='none' stroke='%234fb3c1' stroke-width='1.6'/%3E%3Cpath d='M10 16h4l2-4 2 8 2-4h4' fill='none' stroke='%23eef4f4' stroke-width='1.4'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"세운테크 SEWOON TECH","description":"산업용 압력·유량·진동 센서 제조. 포트폴리오용 가상 기업 예시.","address":{"@type":"PostalAddress","addressLocality":"경기 안산시","addressCountry":"KR"}}
+</script>
 <style>
   :root{
-    --bg:#f5f7f8; --card:#fff; --ink:#0e1418; --sub:#4c5a62; --mut:#87939a;
-    --line:#dae1e4; --accent:#1e5f7a; --accent-2:#b4663a; --dark:#0f1619; --tint:#e8eef1;
-    --sans:"Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
-    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    --serif:"Iowan Old Style","Source Serif 4","Noto Serif KR",Georgia,serif;
-    --max:1200px;
+    --bg:#f1f4f3; --bg-2:#e6ecea; --surface:#ffffff; --surface-2:#f7f9f8;
+    --ink:#0c1a1e; --ink-2:#33474d; --sub:#516369; --mut:#7d9095;
+    --line:#d5dfde; --line-2:#e6edec;
+    --accent:#0d6a76; --accent-2:#0a545e; --accent-soft:rgba(13,106,118,.08); --accent-ink:#ffffff;
+    --signal:#c8481f; --ok:#1c6b4a; --ok-bg:#e4f2ea;
+    --hero:#0a171b; --hero-2:#0e2026; --hero-ink:#eef4f4; --hero-sub:#a3b5b7; --hero-line:#1d3238; --hero-mut:#6d8488;
+    --sans:"Pretendard","Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+    --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+    --max:1240px; --ease:cubic-bezier(.16,1,.3,1);
+  }
+  [data-theme="dark"]{
+    --bg:#071013; --bg-2:#0a181d; --surface:#0d1c21; --surface-2:#102328;
+    --ink:#e9f1f1; --ink-2:#b9c9cb; --sub:#93a8ab; --mut:#64797d;
+    --line:#1d3137; --line-2:#15262b;
+    --accent:#57b7c4; --accent-2:#7ccbd5; --accent-soft:rgba(87,183,196,.1); --accent-ink:#04181c;
+    --signal:#ff7a4c; --ok:#6bd3a3; --ok-bg:rgba(107,211,163,.12);
+    --hero:#050d10; --hero-2:#0a181d; --hero-line:#182b30;
   }
   *,*::before,*::after{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.68;
-    -webkit-font-smoothing:antialiased}
+    -webkit-font-smoothing:antialiased;transition:background .3s,color .3s;overflow-x:hidden}
+  ::selection{background:var(--accent);color:var(--accent-ink)}
+  img,svg{max-width:100%;display:block}
   a{color:inherit;text-decoration:none}
-  img{max-width:100%}
+  button,select,input,textarea{font:inherit;color:inherit}
+  button{background:none;border:0;cursor:pointer}
   :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-  .skip{position:absolute;left:-9999px;background:var(--accent);color:#fff;padding:.7rem 1rem;z-index:200}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:var(--accent-ink);padding:.7rem 1rem;z-index:300}
   .skip:focus{left:1rem;top:1rem}
-  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px}
-  .kicker{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;
-    font-size:.82rem;letter-spacing:.06em;padding:.9rem 1.6rem;border:1px solid var(--accent);cursor:pointer;
-    transition:background .2s,color .2s}
-  .btn:hover{background:var(--dark);border-color:var(--dark)}
-  .btn.ghost{background:transparent;color:var(--accent)}
-  .btn.ghost:hover{background:var(--accent);color:#fff}
-  .link{font-size:.8rem;color:var(--accent);letter-spacing:.04em}
-  .link::after{content:" →"}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 32px}
+  .kicker{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  h2.big{font-size:clamp(1.9rem,3.3vw,2.9rem);font-weight:700;letter-spacing:-.04em;line-height:1.14;margin:.8rem 0 0}
+  .mono{font-family:var(--mono)}
 
-  header.site{position:sticky;top:0;z-index:60;background:rgba(245,247,248,.94);backdrop-filter:blur(10px);
-    border-bottom:1px solid transparent;transition:border-color .25s}
-  header.site.stuck{border-bottom-color:var(--line)}
-  .bar{display:flex;align-items:center;gap:26px;min-height:74px}
-  .brand{font-size:.86rem;font-weight:700;letter-spacing:.3em}
-  .brand small{display:block;font-weight:400;font-size:.6rem;letter-spacing:.14em;color:var(--mut);margin-top:.28rem}
-  nav.main{margin-left:auto;display:flex;gap:22px;font-size:.8rem;color:var(--sub)}
-  nav.main a{padding:.3rem 0;border-bottom:1px solid transparent}
-  nav.main a:hover{border-bottom-color:var(--accent);color:var(--ink)}
-  .menu-btn{display:none;background:none;border:0;font:inherit;font-size:.8rem;cursor:pointer;margin-left:auto}
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;background:var(--accent);color:var(--accent-ink);
+    font-size:.82rem;font-weight:600;letter-spacing:.03em;padding:.95rem 1.6rem;border:1px solid var(--accent);cursor:pointer;
+    transition:background .25s,border-color .25s,color .25s,transform .25s var(--ease)}
+  .btn:hover{background:var(--accent-2);border-color:var(--accent-2);transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:var(--accent);border-color:var(--line)}
+  .btn.ghost:hover{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .btn.on-dark{background:var(--hero-ink);color:var(--hero);border-color:var(--hero-ink)}
+  .btn.on-dark:hover{background:transparent;color:var(--hero-ink)}
+  .btn.ghost-dark{background:transparent;color:var(--hero-ink);border-color:var(--hero-line)}
+  .btn.ghost-dark:hover{border-color:var(--hero-ink)}
+  .btn .arr{transition:transform .25s var(--ease)}
+  .btn:hover .arr{transform:translateX(4px)}
+  .link{font-size:.8rem;font-weight:600;color:var(--accent);letter-spacing:.02em;display:inline-flex;gap:.4rem;align-items:center}
+  .link::after{content:"→";transition:transform .25s var(--ease)}
+  .link:hover::after{transform:translateX(4px)}
 
-  .hero{display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:start;padding:52px 0 40px}
-  .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,4vw,3.4rem);line-height:1.16;
-    letter-spacing:-.025em;margin:1rem 0 0}
-  .hero .lede{color:var(--sub);max-width:30em;margin:1.4rem 0 0;font-size:.95rem;line-height:1.9}
-  .hero .cta{display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap}
+  /* utility + header */
+  .util{background:var(--hero);color:var(--hero-mut);font-size:.68rem;letter-spacing:.06em;border-bottom:1px solid var(--hero-line)}
+  .util .wrap{display:flex;justify-content:space-between;gap:1rem;padding-top:.55rem;padding-bottom:.55rem;flex-wrap:wrap}
+  .util b{color:var(--hero-sub);font-weight:500}
+  header.site{position:sticky;top:0;z-index:60;background:var(--hero);color:var(--hero-ink);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+  header.site.stuck{border-bottom-color:var(--hero-line);background:rgba(10,23,27,.96);backdrop-filter:blur(12px)}
+  .bar{display:flex;align-items:center;gap:26px;min-height:72px}
+  .brand{display:flex;align-items:center;gap:.7rem;flex:none}
+  .brand-mark{width:34px;height:34px}
+  .brand-word{font-size:.92rem;font-weight:800;letter-spacing:.22em;line-height:1}
+  .brand-word small{display:block;font-weight:400;font-size:.56rem;letter-spacing:.2em;color:var(--hero-mut);margin-top:.36rem}
+  nav.main{margin-left:auto;display:flex;gap:1.7rem;font-size:.8rem;color:var(--hero-sub)}
+  nav.main a{padding:.4rem 0;position:relative}
+  nav.main a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--accent);transform:scaleX(0);
+    transform-origin:left;transition:transform .35s var(--ease)}
+  nav.main a:hover{color:var(--hero-ink)}
+  nav.main a:hover::after{transform:scaleX(1)}
+  .tools{display:flex;align-items:center;gap:.6rem;flex:none}
+  .icon-btn{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--hero-line);border-radius:50%;color:var(--hero-sub);
+    transition:border-color .25s,color .25s}
+  .icon-btn:hover{color:var(--hero-ink);border-color:var(--hero-ink)}
+  .icon-btn svg{width:16px;height:16px}
+  .menu-btn{display:none;width:38px;height:38px;border:1px solid var(--hero-line);border-radius:50%;place-items:center}
+  .menu-btn span{width:16px;height:1px;background:var(--hero-ink);position:relative;display:block}
+  .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:16px;height:1px;background:var(--hero-ink)}
 
-  .spec{background:var(--dark);color:#eaf0f2;padding:28px 30px}
-  .spec .top{display:flex;justify-content:space-between;align-items:baseline;
-    border-bottom:1px solid #232f35;padding-bottom:.9rem}
-  .spec .top span{font-size:.6rem;letter-spacing:.22em;color:#7e8f97}
-  .spec h2{font-family:var(--serif);font-weight:400;font-size:1.12rem;margin:.6rem 0 0}
-  .spec dl{margin:1.2rem 0 0}
-  .spec .row{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid #1e2a2f;padding:.62rem 0}
-  .spec dt{font-size:.78rem;color:#7e8f97;margin:0}
-  .spec dd{margin:0;font-family:var(--mono);font-size:.78rem;color:#eaf0f2}
-  .spec .note{font-size:.64rem;color:#5d6c73;margin:1rem 0 0;letter-spacing:.04em}
+  /* hero */
+  .hero{background:var(--hero);color:var(--hero-ink);position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;
+    background-image:linear-gradient(rgba(87,183,196,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(87,183,196,.05) 1px,transparent 1px);
+    background-size:64px 64px;mask-image:radial-gradient(70% 70% at 60% 40%,#000 30%,transparent 100%)}
+  .hero::after{content:"";position:absolute;right:-160px;top:-220px;width:640px;height:640px;border-radius:50%;
+    background:radial-gradient(circle,rgba(87,183,196,.16),transparent 62%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:center;
+    padding-top:72px;padding-bottom:88px}
+  .hero .kicker{color:#7ccbd5}
+  .hero h1{font-size:clamp(2.1rem,3.6vw,3.2rem);font-weight:800;letter-spacing:-.045em;line-height:1.14;margin:1.2rem 0 0;word-break:keep-all}
+  .hero h1 span{display:block}
+  .hero h1 em{font-style:normal;color:#7ccbd5}
+  .hero .lede{color:var(--hero-sub);font-size:.98rem;line-height:1.9;max-width:31em;margin:1.5rem 0 0}
+  .hero .cta{display:flex;gap:.8rem;margin-top:2rem;flex-wrap:wrap}
+  .hero-points{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid var(--hero-line);
+    font-size:.72rem;color:var(--hero-mut);letter-spacing:.04em}
+  .hero-points b{color:var(--hero-ink);font-weight:600}
 
-  .numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;border-top:1px solid var(--line);
-    padding:26px 0 30px}
-  .numbers b{display:block;font-family:var(--serif);font-weight:400;font-size:1.9rem;letter-spacing:-.03em}
-  .numbers span{font-size:.72rem;color:var(--mut);letter-spacing:.08em}
+  /* telemetry */
+  .tele{background:linear-gradient(160deg,var(--hero-2),#081215);border:1px solid var(--hero-line);position:relative;overflow:hidden}
+  .tele::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,#57b7c4,transparent);opacity:.7}
+  .tele-top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--hero-line);
+    font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:var(--hero-mut)}
+  .live{display:inline-flex;align-items:center;gap:.45rem;color:#7ccbd5}
+  .live i{width:6px;height:6px;border-radius:50%;background:#57b7c4;box-shadow:0 0 0 0 rgba(87,183,196,.6);animation:ping 2s infinite}
+  @keyframes ping{70%{box-shadow:0 0 0 8px rgba(87,183,196,0)}100%{box-shadow:0 0 0 0 rgba(87,183,196,0)}}
+  .scope{position:relative;padding:10px 14px 0}
+  .scope svg{width:100%;height:auto}
+  .scope .wave{stroke-dasharray:1600;stroke-dashoffset:1600;animation:draw 3.2s var(--ease) forwards, slide 9s linear infinite 3.2s}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes slide{to{transform:translateX(-160px)}}
+  .tele-read{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--hero-line);border-bottom:1px solid var(--hero-line)}
+  .tele-read div{padding:14px 16px}
+  .tele-read div + div{border-left:1px solid var(--hero-line)}
+  .tele-read div > span{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.16em;color:var(--hero-mut);margin-bottom:.3rem}
+  .tele-read b{font-family:var(--mono);font-size:1.05rem;font-weight:500;letter-spacing:-.01em;color:var(--hero-ink)}
+  .tele-read b small{font-size:.6rem;color:var(--hero-mut);margin-left:.2rem;letter-spacing:.04em}
+  .tele-foot{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;font-family:var(--mono);font-size:.62rem;color:var(--hero-mut);letter-spacing:.08em}
+  .tele-foot b{color:#7ccbd5;font-weight:500}
 
-  section{padding:62px 0;border-top:1px solid var(--line)}
-  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:2.2rem}
-  h2.big{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,2.5vw,2.1rem);letter-spacing:-.02em;margin:.7rem 0 0}
+  /* metrics */
+  .metrics-wrap{position:relative;z-index:2;margin-top:-44px}
+  .metrics{background:var(--surface);border:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+  .metric{padding:28px 30px}
+  .metric + .metric{border-left:1px solid var(--line)}
+  .metric b{display:block;font-size:clamp(1.9rem,3vw,2.5rem);font-weight:700;letter-spacing:-.04em;line-height:1}
+  .metric b small{font-size:.5em;font-weight:600;letter-spacing:0;margin-left:.15em}
+  .metric > span{display:block;font-size:.76rem;color:var(--sub);margin-top:.55rem}
+  .metric em{display:block;font-style:normal;font-size:.64rem;color:var(--mut);margin-top:.25rem;letter-spacing:.02em}
 
-  .products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  .prod{background:var(--card);border:1px solid var(--line);padding:24px;transition:border-color .2s,transform .2s}
-  .prod:hover{border-color:var(--accent);transform:translateY(-2px)}
-  .prod .code{font-family:var(--mono);font-size:.7rem;color:var(--accent);letter-spacing:.08em}
-  .prod h3{font-family:var(--serif);font-weight:400;font-size:1.2rem;margin:.5rem 0 0}
-  .prod .dial{width:34px;height:34px;border:1px solid var(--accent);border-radius:50%;position:relative;
-    float:right;margin-top:-1.6rem}
-  .prod .dial::after{content:"";position:absolute;inset:10px;background:var(--accent);border-radius:50%}
-  .prod table{width:100%;border-collapse:collapse;margin:1rem 0 0;font-size:.76rem}
-  .prod th{text-align:left;font-weight:400;color:var(--mut);padding:.34rem 0;border-top:1px solid var(--line)}
-  .prod td{text-align:right;font-family:var(--mono);font-size:.74rem;padding:.34rem 0;border-top:1px solid var(--line)}
-  .prod p{margin:1rem 0 0;font-size:.78rem;color:var(--sub)}
+  /* clients */
+  .clients{display:flex;align-items:center;gap:2.2rem;flex-wrap:wrap;padding:28px 0 8px;color:var(--mut)}
+  .clients .lbl{font-size:.62rem;letter-spacing:.2em;color:var(--mut);flex:none}
+  .clients ul{list-style:none;display:flex;gap:2rem;flex-wrap:wrap;margin:0;padding:0}
+  .clients li{font-size:.82rem;font-weight:700;letter-spacing:.12em;color:var(--sub);opacity:.72}
+  .clients small{font-size:.62rem;color:var(--mut);margin-left:auto}
 
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-  .step{border-top:2px solid var(--line);padding-top:1rem}
-  .step b{font-family:var(--mono);font-size:.7rem;color:var(--accent-2)}
-  .step h4{font-family:var(--serif);font-weight:400;font-size:1.05rem;margin:.4rem 0 .3rem}
-  .step p{margin:0;font-size:.78rem;color:var(--sub);line-height:1.75}
+  /* sections */
+  section{padding:96px 0;border-top:1px solid var(--line)}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:2.8rem;flex-wrap:wrap}
+  .sec-head p{margin:.9rem 0 0;color:var(--sub);font-size:.93rem;max-width:36em;line-height:1.85}
 
-  .certs{background:var(--tint);padding:26px 30px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-  .certs .label{font-size:.68rem;letter-spacing:.2em;color:var(--mut);margin-right:6px}
-  .certs span{border:1px solid var(--line);background:var(--card);color:var(--accent);
-    font-size:.74rem;padding:.36rem .8rem}
+  /* products explorer */
+  .tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin-bottom:2.4rem;overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{position:relative;padding:1rem 1.5rem .95rem;text-align:left;white-space:nowrap;color:var(--sub);transition:color .25s}
+  .tab .code{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;color:var(--mut);margin-bottom:.2rem}
+  .tab .name{font-size:.92rem;font-weight:600}
+  .tab::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--accent);transform:scaleX(0);
+    transition:transform .35s var(--ease)}
+  .tab:hover{color:var(--ink)}
+  .tab[aria-selected="true"]{color:var(--ink)}
+  .tab[aria-selected="true"]::after{transform:scaleX(1)}
+  .tab[aria-selected="true"] .code{color:var(--accent)}
+  .panel{display:grid;grid-template-columns:.82fr 1.18fr;gap:52px;align-items:start}
+  .panel[hidden]{display:none}
+  .prod-art{background:var(--surface);border:1px solid var(--line);aspect-ratio:1/1;display:grid;place-items:center;position:relative;overflow:hidden}
+  .prod-art::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(13,106,118,.16) 1px,transparent 1px);background-size:18px 18px;
+    opacity:.8;mask-image:radial-gradient(60% 60% at 50% 50%,#000,transparent)}
+  .prod-art .tag{position:absolute;left:16px;top:14px;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;color:var(--accent)}
+  .prod-art .tag2{position:absolute;right:16px;top:14px;font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;color:var(--mut)}
+  .prod-art svg{width:72%;height:auto;position:relative;z-index:1}
+  .prod-info h3{font-size:1.7rem;font-weight:700;letter-spacing:-.03em;margin:.2rem 0 0}
+  .prod-info .lead{color:var(--sub);font-size:.92rem;line-height:1.85;margin:.8rem 0 0;max-width:36em}
+  .spec-table{width:100%;border-collapse:collapse;margin-top:1.6rem;font-size:.84rem}
+  .spec-table th{text-align:left;font-weight:400;color:var(--mut);font-size:.7rem;letter-spacing:.08em;padding:.62rem 0;border-top:1px solid var(--line);width:32%}
+  .spec-table td{text-align:right;font-family:var(--mono);font-size:.78rem;padding:.62rem 0;border-top:1px solid var(--line);color:var(--ink)}
+  .spec-table tr:last-child th,.spec-table tr:last-child td{border-bottom:1px solid var(--line)}
+  .prod-actions{display:flex;align-items:center;gap:1.4rem;margin-top:1.6rem;flex-wrap:wrap}
 
-  .rfq{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
-  .rfq p{color:var(--sub);font-size:.9rem;line-height:1.85}
-  form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  /* differentiators */
+  .why{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+  .why article{display:grid;grid-template-columns:4rem 1fr;gap:0 1.2rem;padding:1.5rem 0;border-top:1px solid var(--line)}
+  .why .n{font-family:var(--mono);font-size:.7rem;color:var(--signal);letter-spacing:.1em;padding-top:.3rem}
+  .why h3{font-size:1.14rem;font-weight:700;letter-spacing:-.02em;margin:0}
+  .why p{margin:.5rem 0 0;color:var(--sub);font-size:.86rem;line-height:1.8;grid-column:2}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+  .steps::before{content:"";position:absolute;left:0;right:0;top:7px;height:1px;background:var(--line)}
+  .steps::after{content:"";position:absolute;left:0;top:7px;height:1px;background:var(--accent);width:0;transition:width 1.6s var(--ease)}
+  .steps.in::after{width:100%}
+  .step{padding-right:26px;position:relative}
+  .step .dot{width:15px;height:15px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);position:relative;z-index:1;margin-bottom:1.4rem}
+  .step .n{font-family:var(--mono);font-size:.68rem;color:var(--accent);letter-spacing:.1em}
+  .step h3{font-size:1.2rem;font-weight:700;letter-spacing:-.02em;margin:.5rem 0 .45rem}
+  .step p{color:var(--sub);font-size:.84rem;line-height:1.8;margin:0}
+  .step .out{display:inline-block;margin-top:1rem;font-size:.68rem;letter-spacing:.04em;color:var(--mut);border:1px solid var(--line);padding:.25rem .55rem}
+  .step .days{font-family:var(--mono);font-size:.64rem;color:var(--signal);letter-spacing:.06em;margin-left:.5rem}
+
+  /* industries */
+  .inds{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .ind{position:relative;border:1px solid var(--line);background:var(--surface);padding:26px 22px 22px;min-height:220px;display:flex;
+    flex-direction:column;transition:transform .35s var(--ease),border-color .3s;overflow:hidden}
+  .ind:hover{transform:translateY(-4px);border-color:var(--accent)}
+  .ind .code{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;color:var(--mut)}
+  .ind h3{font-size:1.12rem;font-weight:700;letter-spacing:-.02em;margin:.6rem 0 0}
+  .ind p{color:var(--sub);font-size:.8rem;line-height:1.75;margin:.5rem 0 0}
+  .ind .k{margin-top:auto;padding-top:1.2rem;font-family:var(--mono);font-size:.78rem;color:var(--accent)}
+  .ind .k small{display:block;font-family:var(--sans);font-size:.62rem;color:var(--mut);letter-spacing:.04em;margin-top:.2rem}
+  .ind::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;border:1px solid var(--line);transition:transform .5s var(--ease)}
+  .ind:hover::after{transform:scale(1.2)}
+
+  /* quality */
+  .certs{display:flex;gap:10px;flex-wrap:wrap;margin-top:1.6rem}
+  .certs span{border:1px solid var(--line);background:var(--surface);padding:.5rem .9rem;font-size:.76rem;font-weight:600;letter-spacing:.03em;display:inline-flex;gap:.5rem;align-items:center}
+  .certs span i{font-style:normal;font-family:var(--mono);font-size:.6rem;color:var(--accent);letter-spacing:.08em}
+  .qual{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .qual p{color:var(--sub);font-size:.9rem;line-height:1.9}
+  .qual .note{font-size:.7rem;color:var(--mut);margin-top:.9rem}
+  .qfig{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:var(--surface)}
+  .qfig div{padding:24px}
+  .qfig div + div{border-left:1px solid var(--line)}
+  .qfig div:nth-child(n+3){border-top:1px solid var(--line)}
+  .qfig div:nth-child(3){border-left:0}
+  .qfig b{display:block;font-family:var(--mono);font-size:1.65rem;font-weight:500;letter-spacing:-.03em;color:var(--ink)}
+  .qfig span{display:block;font-size:.7rem;color:var(--mut);margin-top:.3rem;letter-spacing:.03em}
+
+  /* rfq */
+  .rfq{display:grid;grid-template-columns:.86fr 1.14fr;gap:56px;align-items:start}
+  .rfq .steps-mini{list-style:none;margin:2rem 0 0;padding:0}
+  .rfq .steps-mini li{display:flex;gap:.9rem;padding:.7rem 0;border-top:1px solid var(--line);font-size:.84rem;color:var(--sub)}
+  .rfq .steps-mini li b{font-family:var(--mono);font-size:.68rem;color:var(--accent);font-weight:500;padding-top:.15rem}
+  form{display:grid;grid-template-columns:1fr 1fr;gap:18px 18px}
   .field{display:flex;flex-direction:column;gap:.4rem}
   .field.full{grid-column:1/-1}
-  label{font-size:.7rem;letter-spacing:.1em;color:var(--mut)}
-  input,select,textarea{font:inherit;font-size:.86rem;padding:.7rem .8rem;border:1px solid var(--line);
-    background:var(--card);color:var(--ink);border-radius:0}
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
-  textarea{min-height:96px;resize:vertical}
-  .form-note{grid-column:1/-1;font-size:.72rem;color:var(--mut);margin:0}
-  .ok{grid-column:1/-1;background:#e6f2ec;border:1px solid #b9d9c9;color:#175c3f;
-    font-size:.82rem;padding:.8rem 1rem;display:none}
+  .field label{font-size:.7rem;letter-spacing:.08em;color:var(--sub);font-weight:600}
+  .field label i{font-style:normal;color:var(--signal);margin-left:.15rem}
+  .field input,.field select,.field textarea{font-size:.88rem;padding:.78rem .85rem;border:1px solid var(--line);background:var(--surface);
+    color:var(--ink);border-radius:0;transition:border-color .2s,box-shadow .2s;width:100%}
+  .field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%237d9095'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 14px center}
+  .field textarea{min-height:106px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+  .field input[aria-invalid="true"],.field textarea[aria-invalid="true"],.field select[aria-invalid="true"]{border-color:var(--signal)}
+  .err{font-size:.68rem;color:var(--signal);min-height:1em;letter-spacing:.02em}
+  .check{display:flex;gap:.55rem;align-items:flex-start;font-size:.78rem;color:var(--sub);line-height:1.6}
+  .check input{width:16px;height:16px;margin-top:.2rem;accent-color:var(--accent)}
+  .form-note{grid-column:1/-1;font-size:.7rem;color:var(--mut);margin:0;line-height:1.7}
+  .ok{grid-column:1/-1;display:none;border:1px solid #9fd0b7;background:var(--ok-bg);color:var(--ok);padding:1.1rem 1.2rem;font-size:.84rem;line-height:1.75}
   .ok.show{display:block}
+  .ok b{display:block;font-size:.95rem;margin-bottom:.25rem}
 
-  footer.site{padding:40px 0 32px;border-top:1px solid var(--line)}
-  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.74rem;color:var(--mut)}
-  .notice{margin-top:1.1rem;font-size:.72rem;color:var(--mut);max-width:66ch}
+  /* faq */
+  details.qa{border-top:1px solid var(--line)}
+  details.qa:last-of-type{border-bottom:1px solid var(--line)}
+  details.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+    padding:1.2rem 0;font-size:1rem;font-weight:600;letter-spacing:-.01em}
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::after{content:"+";font-family:var(--mono);font-weight:400;font-size:1.15rem;color:var(--accent);transition:transform .3s}
+  details.qa[open] summary::after{content:"−"}
+  details.qa p{margin:0 0 1.3rem;color:var(--sub);font-size:.88rem;line-height:1.85;max-width:64ch}
 
-  .reveal{opacity:0;transform:translateY(16px);transition:opacity .65s ease,transform .65s ease}
-  .reveal.in{opacity:1;transform:none}
+  /* footer */
+  footer.site{background:var(--hero);color:var(--hero-sub);padding:60px 0 32px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr .8fr .8fr .8fr;gap:32px}
+  .foot-grid h4{font-size:.62rem;letter-spacing:.2em;color:var(--hero-mut);font-weight:600;margin:0 0 1rem;text-transform:uppercase}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.8rem;line-height:2.1}
+  .foot-grid a:hover{color:var(--hero-ink)}
+  .foot-grid p{font-size:.8rem;line-height:1.9;margin:1rem 0 0;max-width:28em;color:var(--hero-mut)}
+  .foot-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:44px;padding-top:1.2rem;
+    border-top:1px solid var(--hero-line);font-size:.7rem;color:var(--hero-mut)}
+  .foot-bottom .notice{margin:0;max-width:70ch;line-height:1.8}
 
-  @media (max-width:980px){
-    .hero,.rfq{grid-template-columns:1fr;gap:34px}
-    .products,.steps{grid-template-columns:1fr 1fr}
-    .numbers{grid-template-columns:1fr 1fr}
+  [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
+  [data-reveal].in{opacity:1;transform:none}
+  .no-js [data-reveal]{opacity:1;transform:none}
+
+  @media (max-width:1080px){
+    .hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:56px}
+    .panel,.rfq,.qual{grid-template-columns:1fr;gap:32px}
+    .prod-art{max-width:440px}
+    .inds{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:900px){
+    .metrics{grid-template-columns:1fr 1fr}
+    .metric:nth-child(3){border-left:0}
+    .metric:nth-child(n+3){border-top:1px solid var(--line)}
+    .steps{grid-template-columns:1fr 1fr;gap:2rem 0}
+    .steps::before,.steps::after{display:none}
+    .why{grid-template-columns:1fr}
     nav.main{display:none}
-    nav.main.open{display:flex;position:absolute;left:0;right:0;top:74px;background:var(--bg);
-      flex-direction:column;padding:1rem 28px;gap:12px;border-bottom:1px solid var(--line)}
-    .menu-btn{display:block}
+    .menu-btn{display:grid}
+    .tools{margin-left:auto}
+    nav.main.open{display:flex;position:absolute;left:0;right:0;top:72px;background:var(--hero);flex-direction:column;gap:0;
+      padding:.5rem 32px 1rem;border-bottom:1px solid var(--hero-line)}
+    nav.main.open a{padding:.9rem 0;border-bottom:1px solid var(--hero-line)}
   }
-  @media (max-width:620px){
-    .products,.steps,form{grid-template-columns:1fr}
-    section{padding:44px 0}
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    .util .wrap span:last-child{display:none}
+    .hero .wrap{padding-bottom:72px}
+    .tele-read{grid-template-columns:1fr 1fr}
+    .tele-read div:nth-child(3){border-left:0}
+    .tele-read div:nth-child(n+3){border-top:1px solid var(--hero-line)}
+    .metrics{grid-template-columns:1fr}
+    .metric + .metric{border-left:0;border-top:1px solid var(--line)}
+    .inds{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    form{grid-template-columns:1fr}
+    .tools .btn{display:none}
+    .bar{gap:14px}
+    .step{padding-right:0}
+    section{padding:68px 0}
+    .qfig{grid-template-columns:1fr 1fr}
+    .clients ul{gap:1.2rem}
   }
-
   @media (prefers-reduced-motion:reduce){
-    *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
-    .reveal{opacity:1 !important;transform:none !important}
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+    [data-reveal]{opacity:1 !important;transform:none !important}
+    .scope .wave{stroke-dashoffset:0 !important}
   }
 </style>
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+<noscript><style>[data-reveal]{opacity:1;transform:none}</style></noscript>
 </head>
-<body>
+<body class="no-js">
 <a class="skip" href="#main">본문으로 이동</a>
+
+<div class="util">
+  <div class="wrap">
+    <span><b>경기 안산 · 시화공단</b> 본사 및 공장</span>
+    <span>기술문의 평일 09:00 – 18:00 · <b>24시간 내 회신</b></span>
+  </div>
+</div>
 
 <header class="site" id="top">
   <div class="wrap bar">
-    <a class="brand" href="#top">SEWOON TECH<small>세운테크 · 산업용 센서</small></a>
-    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">메뉴</button>
+    <a class="brand" href="#top" aria-label="세운테크 홈으로">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 4l13 7.5v17L20 36 7 28.5v-17z" fill="none" stroke="#57b7c4" stroke-width="1.6"/>
+        <path d="M11 20h5l2.4-5 3.2 10 2.4-5h5" fill="none" stroke="#eef4f4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-word">SEWOON TECH<small>세운테크 · 산업용 센서</small></span>
+    </a>
     <nav class="main" id="nav" aria-label="주요 메뉴">
       <a href="#about">회사소개</a>
       <a href="#products">제품</a>
-      <a href="#process">기술</a>
-      <a href="#certs">인증</a>
-      <a href="#rfq">견적문의</a>
+      <a href="#process">적용 공정</a>
+      <a href="#quality">품질 · 인증</a>
+      <a href="#support">고객지원</a>
     </nav>
-    <a class="btn" href="#rfq" style="margin-left:24px">견적 문의</a>
+    <div class="tools">
+      <button class="icon-btn" id="themeBtn" aria-label="밝은 화면과 어두운 화면 전환" aria-pressed="false">
+        <svg id="themeIcon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="10" cy="10" r="4"/><path d="M10 1.5v2.2M10 16.3v2.2M1.5 10h2.2M16.3 10h2.2M3.9 3.9l1.6 1.6M14.5 14.5l1.6 1.6M16.1 3.9l-1.6 1.6M5.5 14.5l-1.6 1.6"/>
+        </svg>
+      </button>
+      <a class="btn on-dark" href="#rfq" style="padding:.75rem 1.15rem">견적 문의</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span></button>
   </div>
 </header>
 
 <main id="main">
-  <div class="wrap hero" id="about">
-    <div>
-      <p class="kicker">Industrial sensing · since 2004</p>
-      <h1>측정이 정확하면<br>공정이 멈추지 않습니다</h1>
-      <p class="lede">반도체·2차전지 장비 라인에 들어가는 압력·유량·진동 센서를 만듭니다.
-        현장 조건을 먼저 재고, 규격을 맞춰 납품합니다.</p>
-      <div class="cta">
-        <a class="btn" href="#products">제품 카탈로그</a>
-        <a class="btn ghost" href="#rfq">견적 요청</a>
+  <!-- HERO -->
+  <section class="hero" id="about" style="border-top:0;padding:0">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Industrial sensing · since 2004</p>
+        <h1><span>측정이 정확하면</span><span><em>공정이 멈추지</em> 않습니다.</span></h1>
+        <p class="lede">반도체·2차전지·화학 라인에 들어가는 압력·유량·진동 센서를 설계하고 만듭니다. 규격표부터 보여 드리는 대신, 현장 조건을 먼저 재고 거기에 맞춰 만듭니다.</p>
+        <div class="cta">
+          <a class="btn on-dark" href="#products">제품 라인업 보기 <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn ghost-dark" href="#rfq">견적 요청</a>
+        </div>
+        <div class="hero-points">
+          <span><b>12종</b> 센서 라인업</span>
+          <span><b>38개국</b> 수출 실적</span>
+          <span><b>Lot별</b> 교정 성적서 동봉</span>
+        </div>
+      </div>
+      <div class="tele" aria-label="현장 계측값 예시 패널">
+        <div class="tele-top">
+          <span>FIELD TELEMETRY · LINE B-04</span>
+          <span class="live"><i></i>LIVE</span>
+        </div>
+        <div class="scope" aria-hidden="true">
+          <svg viewBox="0 0 480 170" preserveAspectRatio="none">
+            <g stroke="#16303a" stroke-width="1">
+              <line x1="0" y1="34" x2="480" y2="34"/><line x1="0" y1="68" x2="480" y2="68"/>
+              <line x1="0" y1="102" x2="480" y2="102"/><line x1="0" y1="136" x2="480" y2="136"/>
+              <line x1="80" y1="0" x2="80" y2="170"/><line x1="160" y1="0" x2="160" y2="170"/>
+              <line x1="240" y1="0" x2="240" y2="170"/><line x1="320" y1="0" x2="320" y2="170"/>
+              <line x1="400" y1="0" x2="400" y2="170"/>
+            </g>
+            <path d="M0 96 C30 96 34 60 60 60 S86 120 110 120 140 74 164 74 188 110 212 110 240 48 268 48 296 126 320 126 348 80 372 80 398 104 420 104 448 66 480 66"
+                  fill="none" stroke="#57b7c4" stroke-width="2.2" stroke-linecap="round" class="wave"/>
+            <path d="M0 96 C30 96 34 60 60 60 S86 120 110 120 140 74 164 74 188 110 212 110 240 48 268 48 296 126 320 126 348 80 372 80 398 104 420 104 448 66 480 66 L480 170 L0 170 Z"
+                  fill="url(#scopeFill)" opacity=".22"/>
+            <defs><linearGradient id="scopeFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#57b7c4"/><stop offset="1" stop-color="#57b7c4" stop-opacity="0"/></linearGradient></defs>
+            <circle cx="268" cy="48" r="4" fill="#7ccbd5"/><circle cx="268" cy="48" r="9" fill="none" stroke="#57b7c4" opacity=".5"/>
+          </svg>
+        </div>
+        <div class="tele-read">
+          <div><span>PRESSURE</span><b><span id="vP">248.6</span><small>bar</small></b></div>
+          <div><span>FLOW</span><b><span id="vF">12.4</span><small>L/min</small></b></div>
+          <div><span>TEMP</span><b><span id="vT">82.4</span><small>°C</small></b></div>
+          <div><span>VIBRATION</span><b><span id="vV">0.42</span><small>mm/s</small></b></div>
+        </div>
+        <div class="tele-foot"><span>MODEL <b>SW-P300</b> · ±0.02% F.S.</span><span>예시 데이터</span></div>
       </div>
     </div>
-    <div class="spec">
-      <div class="top"><span>FIELD RECORD</span><span class="mono">2026.12</span></div>
-      <h2>납품 규격 요약</h2>
-      <dl>
-        <div class="row"><dt>정밀도</dt><dd>±0.02 % F.S.</dd></div>
-        <div class="row"><dt>응답 시간</dt><dd>2.4 ms</dd></div>
-        <div class="row"><dt>동작 온도</dt><dd>-40 – 125 ℃</dd></div>
-        <div class="row"><dt>보호 등급</dt><dd>IP67 · IP69K</dd></div>
-        <div class="row"><dt>출력</dt><dd>4–20 mA · RS-485</dd></div>
-      </dl>
-      <p class="note">예시 데이터 · 모델별 상이</p>
+  </section>
+
+  <!-- METRICS -->
+  <div class="wrap metrics-wrap">
+    <div class="metrics" data-reveal>
+      <div class="metric"><b><span data-count="12">12</span></b><span>센서 라인업</span><em>압력 · 유량 · 진동 · 맞춤형</em></div>
+      <div class="metric"><b><span data-count="38">38</span><small>개국</small></b><span>수출 국가</span><em>아시아 · 유럽 · 북미</em></div>
+      <div class="metric"><b><span data-count="0.3" data-dec="1">0.3</span><small>%</small></b><span>현장 재작업률</span><em>최근 3년 평균</em></div>
+      <div class="metric"><b><span data-count="24">24</span><small>시간</small></b><span>기술 대응</span><em>라인 중단 문의 우선</em></div>
+    </div>
+    <div class="clients">
+      <span class="lbl">납품 실적</span>
+      <ul aria-label="주요 납품처 예시">
+        <li>HANMI SEMI</li><li>KOREX ENERGY</li><li>DAEHAN CHEM</li><li>SEJIN WATER</li><li>TAEYOUNG STEEL</li><li>NOVA DISPLAY</li>
+      </ul>
+      <small>※ 예시 표기</small>
     </div>
   </div>
 
-  <div class="wrap">
-    <div class="numbers">
-      <div><b>12종</b><span>센서 라인업</span></div>
-      <div><b>38개국</b><span>수출 국가</span></div>
-      <div><b>0.3 %</b><span>현장 재작업률</span></div>
-      <div><b>24시간</b><span>기술 대응</span></div>
-    </div>
-  </div>
-
-  <section id="products">
+  <!-- PRODUCTS -->
+  <section id="products" aria-labelledby="prodTitle">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="sec-head" data-reveal>
         <div>
           <p class="kicker">01 — 제품</p>
-          <h2 class="big">라인에 맞춰 고르는 세 가지</h2>
+          <h2 class="big" id="prodTitle">라인에 맞춰 고르는 세 가지</h2>
+          <p>세 모델 모두 현장 조건에 맞춰 포트 규격·케이블·출력 방식을 바꿔 납품합니다. 탭을 눌러 규격을 확인하세요.</p>
         </div>
         <a class="link" href="#rfq">규격 상담</a>
       </div>
-      <div class="products">
-        <article class="prod reveal">
-          <span class="dial"></span>
-          <span class="code">SW-P300</span>
-          <h3>압력 센서</h3>
-          <table>
-            <tr><th>측정 범위</th><td>0 – 400 bar</td></tr>
-            <tr><th>재질</th><td>316L</td></tr>
-            <tr><th>적용</th><td>유압 · 수압</td></tr>
-          </table>
-          <p>고압 세척 라인에서도 드리프트를 억제하는 스테인리스 다이어프램.</p>
-        </article>
-        <article class="prod reveal">
-          <span class="dial"></span>
-          <span class="code">SW-F120</span>
-          <h3>유량 센서</h3>
-          <table>
-            <tr><th>측정 범위</th><td>0.2 – 20 L/min</td></tr>
-            <tr><th>정밀도</th><td>±1 %</td></tr>
-            <tr><th>적용</th><td>냉각수 · 약액</td></tr>
-          </table>
-          <p>약액 농도 변화에 둔감한 비접촉 측정 방식.</p>
-        </article>
-        <article class="prod reveal">
-          <span class="dial"></span>
-          <span class="code">SW-V80</span>
-          <h3>진동 센서</h3>
-          <table>
-            <tr><th>주파수</th><td>10 – 1,000 Hz</td></tr>
-            <tr><th>축</th><td>3축</td></tr>
-            <tr><th>적용</th><td>회전기 · 펌프</td></tr>
-          </table>
-          <p>베어링 이상을 조기에 잡는 대역 분해 출력.</p>
-        </article>
-      </div>
-    </div>
-  </section>
 
-  <section id="process">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <p class="kicker">02 — 적용 공정</p>
-          <h2 class="big">네 단계로 납품합니다</h2>
+      <div class="tabs" role="tablist" aria-label="제품 모델" id="tabs">
+        <button class="tab" role="tab" id="tab-p300" aria-selected="true" aria-controls="panel-p300" data-model="SW-P300">
+          <span class="code">SW-P300</span><span class="name">압력 센서</span>
+        </button>
+        <button class="tab" role="tab" id="tab-f120" aria-selected="false" aria-controls="panel-f120" data-model="SW-F120" tabindex="-1">
+          <span class="code">SW-F120</span><span class="name">유량 센서</span>
+        </button>
+        <button class="tab" role="tab" id="tab-v80" aria-selected="false" aria-controls="panel-v80" data-model="SW-V80" tabindex="-1">
+          <span class="code">SW-V80</span><span class="name">진동 센서</span>
+        </button>
+      </div>
+
+      <!-- P300 -->
+      <div class="panel" id="panel-p300" role="tabpanel" aria-labelledby="tab-p300">
+        <div class="prod-art">
+          <span class="tag">SW-P300</span><span class="tag2">PRESS.</span>
+          <svg viewBox="0 0 300 300" role="img" aria-label="SW-P300 압력 센서 도면">
+            <defs>
+              <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e7ecec"/><stop offset=".5" stop-color="#aebdbf"/><stop offset="1" stop-color="#75888b"/></linearGradient>
+              <linearGradient id="steel2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fa2a5"/><stop offset=".5" stop-color="#d8e0e0"/><stop offset="1" stop-color="#7a8d90"/></linearGradient>
+            </defs>
+            <ellipse cx="150" cy="262" rx="86" ry="10" fill="rgba(13,106,118,.14)"/>
+            <rect x="128" y="196" width="44" height="58" rx="5" fill="url(#steel2)"/>
+            <g stroke="#5e7276" stroke-width="2"><line x1="128" y1="208" x2="172" y2="208"/><line x1="128" y1="218" x2="172" y2="218"/><line x1="128" y1="228" x2="172" y2="228"/><line x1="128" y1="238" x2="172" y2="238"/></g>
+            <rect x="112" y="168" width="76" height="30" rx="4" fill="url(#steel)"/>
+            <rect x="104" y="74" width="92" height="100" rx="10" fill="url(#steel)"/>
+            <rect x="104" y="74" width="92" height="100" rx="10" fill="none" stroke="#6f8386" stroke-width="1.5"/>
+            <rect x="120" y="92" width="60" height="28" rx="3" fill="#0c1a1e"/>
+            <text x="150" y="111" text-anchor="middle" font-family="monospace" font-size="13" fill="#7ccbd5">248.6</text>
+            <circle cx="122" cy="140" r="5" fill="#57b7c4"/><circle cx="140" cy="140" r="5" fill="#c8481f"/><circle cx="158" cy="140" r="5" fill="#53676a"/>
+            <path d="M150 74V44c0-10 16-10 16-22" fill="none" stroke="#33474d" stroke-width="6" stroke-linecap="round"/>
+            <rect x="128" y="70" width="44" height="10" rx="3" fill="#5e7276"/>
+            <g stroke="#0d6a76" stroke-width="1.2" fill="none">
+              <path d="M150 28v-16M142 20l8-8 8 8"/>
+              <path d="M236 110h26M252 103l10 7-10 7" stroke="#c8481f"/>
+            </g>
+          </svg>
+        </div>
+        <div class="prod-info">
+          <p class="kicker">압력 센서</p>
+          <h3>SW-P300</h3>
+          <p class="lead">316L 스테인리스 다이어프램으로 고압 세척 라인에서도 드리프트를 억제합니다. 유압·수압·약액 배관에 두루 씁니다.</p>
+          <table class="spec-table">
+            <tbody>
+              <tr><th>측정 범위</th><td>0 – 400 bar</td></tr>
+              <tr><th>정밀도</th><td>±0.02 % F.S.</td></tr>
+              <tr><th>응답 시간</th><td>2.4 ms</td></tr>
+              <tr><th>동작 온도</th><td>-40 – 125 ℃</td></tr>
+              <tr><th>보호 등급</th><td>IP67 · IP69K</td></tr>
+              <tr><th>출력</th><td>4–20 mA · RS-485</td></tr>
+              <tr><th>재질</th><td>316L / Hastelloy C</td></tr>
+            </tbody>
+          </table>
+          <div class="prod-actions">
+            <a class="btn" href="#rfq" data-pick="SW-P300 · 압력">이 모델로 견적 요청 <span class="arr" aria-hidden="true">→</span></a>
+            <a class="link" href="#quality">교정 성적서 안내</a>
+          </div>
         </div>
       </div>
-      <div class="steps">
-        <div class="step reveal"><b>01</b><h4>현장 진단</h4><p>압력·유량·진동 조건과 설치 공간을 먼저 확인합니다.</p></div>
-        <div class="step reveal"><b>02</b><h4>규격 설계</h4><p>포트 규격·케이블·신호 방식을 라인에 맞춰 정합니다.</p></div>
-        <div class="step reveal"><b>03</b><h4>시제품 검증</h4><p>2주 현장 테스트 후 재현성과 드리프트를 확인합니다.</p></div>
-        <div class="step reveal"><b>04</b><h4>양산 납품</h4><p>Lot별 교정 성적서와 함께 출고합니다.</p></div>
+
+      <!-- F120 -->
+      <div class="panel" id="panel-f120" role="tabpanel" aria-labelledby="tab-f120" hidden>
+        <div class="prod-art">
+          <span class="tag">SW-F120</span><span class="tag2">FLOW</span>
+          <svg viewBox="0 0 300 300" role="img" aria-label="SW-F120 유량 센서 도면">
+            <defs><linearGradient id="tube" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6e6"/><stop offset="1" stop-color="#8fa2a5"/></linearGradient></defs>
+            <ellipse cx="150" cy="256" rx="96" ry="10" fill="rgba(13,106,118,.14)"/>
+            <rect x="34" y="126" width="232" height="44" rx="22" fill="url(#tube)" stroke="#6f8386" stroke-width="1.4"/>
+            <rect x="56" y="132" width="188" height="12" rx="6" fill="#5aa3ad" opacity=".55"/>
+            <g fill="#0d6a76"><path d="M72 148l16-9v18zM102 148l16-9v18z"/></g>
+            <g fill="#0d6a76"><path d="M228 148l-16-9v18zM198 148l-16-9v18z"/></g>
+            <rect x="116" y="62" width="68" height="68" rx="8" fill="#102328" stroke="#3f565a"/>
+            <rect x="126" y="74" width="48" height="22" rx="2" fill="#04181c"/>
+            <text x="150" y="90" text-anchor="middle" font-family="monospace" font-size="11" fill="#7ccbd5">12.4</text>
+            <circle cx="132" cy="112" r="4" fill="#57b7c4"/><circle cx="146" cy="112" r="4" fill="#53676a"/><circle cx="160" cy="112" r="4" fill="#53676a"/><circle cx="174" cy="112" r="4" fill="#53676a"/>
+            <path d="M150 62V40" stroke="#33474d" stroke-width="5"/>
+            <path d="M150 130v-6M138 130v-6M162 130v-6" stroke="#5e7276" stroke-width="3"/>
+            <g stroke="#c8481f" stroke-width="1.2" fill="none">
+              <path d="M150 22v-10M143 19l7-7 7 7"/>
+            </g>
+          </svg>
+        </div>
+        <div class="prod-info">
+          <p class="kicker">유량 센서</p>
+          <h3>SW-F120</h3>
+          <p class="lead">약액 농도 변화에 둔감한 비접촉 측정 방식. 냉각수와 약액 라인의 미세한 유량 변화를 안정적으로 읽습니다.</p>
+          <table class="spec-table">
+            <tbody>
+              <tr><th>측정 범위</th><td>0.2 – 20 L/min</td></tr>
+              <tr><th>정밀도</th><td>±1 %</td></tr>
+              <tr><th>접액 재질</th><td>PVDF · PTFE</td></tr>
+              <tr><th>동작 온도</th><td>-20 – 90 ℃</td></tr>
+              <tr><th>보호 등급</th><td>IP65</td></tr>
+              <tr><th>출력</th><td>펄스 · 4–20 mA</td></tr>
+              <tr><th>적용</th><td>냉각수 · 약액 · 순수</td></tr>
+            </tbody>
+          </table>
+          <div class="prod-actions">
+            <a class="btn" href="#rfq" data-pick="SW-F120 · 유량">이 모델로 견적 요청 <span class="arr" aria-hidden="true">→</span></a>
+            <a class="link" href="#quality">교정 성적서 안내</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- V80 -->
+      <div class="panel" id="panel-v80" role="tabpanel" aria-labelledby="tab-v80" hidden>
+        <div class="prod-art">
+          <span class="tag">SW-V80</span><span class="tag2">VIB.</span>
+          <svg viewBox="0 0 300 300" role="img" aria-label="SW-V80 진동 센서 도면">
+            <defs><linearGradient id="cube" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dfe6e6"/><stop offset="1" stop-color="#7d9194"/></linearGradient></defs>
+            <ellipse cx="150" cy="252" rx="76" ry="10" fill="rgba(13,106,118,.14)"/>
+            <rect x="160" y="196" width="30" height="46" rx="4" fill="#8fa2a5"/>
+            <path d="M100 108l46-30 54 26v66l-50 34-50-30z" fill="url(#cube)" stroke="#6f8386" stroke-width="1.4"/>
+            <path d="M100 108l50 26 50-30M150 134v70" fill="none" stroke="#6f8386" stroke-width="1.2"/>
+            <circle cx="150" cy="134" r="12" fill="#0c1a1e"/><circle cx="150" cy="134" r="4" fill="#57b7c4"/>
+            <g stroke="#0d6a76" stroke-width="1.6" fill="none" stroke-linecap="round">
+              <path d="M150 134h58M196 124l14 10-14 10"/>
+              <path d="M150 134V62M140 76l10-14 10 14"/>
+              <path d="M150 134l-44 26M100 148l6 12 12-8"/>
+            </g>
+            <g fill="none" stroke="#c8481f" stroke-width="1.4" opacity=".85">
+              <path d="M238 180c8-6 8-14 0-20s-8-14 0-20"/><path d="M252 186c12-9 12-23 0-32s-12-23 0-32"/>
+            </g>
+          </svg>
+        </div>
+        <div class="prod-info">
+          <p class="kicker">진동 센서</p>
+          <h3>SW-V80</h3>
+          <p class="lead">3축 대역 분해 출력으로 베어링 이상을 조기에 잡습니다. 회전기·펌프·압축기의 예방 정비에 씁니다.</p>
+          <table class="spec-table">
+            <tbody>
+              <tr><th>주파수 범위</th><td>10 – 1,000 Hz</td></tr>
+              <tr><th>측정 축</th><td>3축 (X · Y · Z)</td></tr>
+              <tr><th>감도</th><td>100 mV/g</td></tr>
+              <tr><th>동작 온도</th><td>-40 – 120 ℃</td></tr>
+              <tr><th>보호 등급</th><td>IP68</td></tr>
+              <tr><th>출력</th><td>IEPE · RS-485</td></tr>
+              <tr><th>적용</th><td>회전기 · 펌프 · 압축기</td></tr>
+            </tbody>
+          </table>
+          <div class="prod-actions">
+            <a class="btn" href="#rfq" data-pick="SW-V80 · 진동">이 모델로 견적 요청 <span class="arr" aria-hidden="true">→</span></a>
+            <a class="link" href="#quality">교정 성적서 안내</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="certs" style="padding-top:0;border-top:0">
+  <!-- WHY -->
+  <section aria-labelledby="whyTitle">
     <div class="wrap">
-      <div class="certs">
-        <span class="label">품질 · 인증</span>
-        <span>ISO 9001</span><span>IECEx</span><span>CE</span><span>RoHS</span><span>교정 성적서</span>
-        <span style="border:0;background:none;color:var(--mut);font-size:.68rem;margin-left:auto">예시 표기</span>
+      <div class="sec-head" data-reveal>
+        <div>
+          <p class="kicker">02 — 세운테크가 일하는 방식</p>
+          <h2 class="big" id="whyTitle">센서를 팔기 전에, 조건을 먼저 잽니다</h2>
+        </div>
+      </div>
+      <div class="why">
+        <article data-reveal style="--d:0ms"><span class="n">01</span><h3>현장 조건을 먼저 잽니다</h3><p>배관 압력, 약액 종류, 실내 온도, 세척 주기. 카탈로그 숫자가 아니라 라인의 실제 조건을 기준으로 모델을 고릅니다.</p></article>
+        <article data-reveal style="--d:90ms"><span class="n">02</span><h3>Lot마다 교정 성적서</h3><p>출고되는 모든 Lot을 시험기관 기준으로 교정하고 성적서를 동봉합니다. 품질팀 감사 자료로 그대로 쓰실 수 있습니다.</p></article>
+        <article data-reveal style="--d:180ms"><span class="n">03</span><h3>2주 현장 검증 후 양산</h3><p>시제품을 먼저 보내 드리고 2주 동안 현장에서 재현성과 드리프트를 확인한 뒤 양산에 들어갑니다.</p></article>
+        <article data-reveal style="--d:270ms"><span class="n">04</span><h3>라인이 멈추면 24시간 안에</h3><p>야간·주말 문의도 접수 당일 회신합니다. 대체 센서를 먼저 발송하고 원인 분석은 뒤에 정리합니다.</p></article>
       </div>
     </div>
   </section>
 
-  <section id="rfq">
-    <div class="wrap rfq">
-      <div>
-        <p class="kicker">03 — 견적 문의</p>
-        <h2 class="big">모델과 환경을 알려 주세요</h2>
-        <p>모델·수량·사용 환경을 적어 주시면 24시간 안에 규격과 단가를 회신합니다.
-          정해진 규격이 없으면 현장 조건부터 함께 정리해 드립니다.</p>
-        <p style="font-size:.8rem;color:var(--mut)">이 폼은 포트폴리오용 예시이며, 전송된 내용은 어디에도 저장되지 않습니다.</p>
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="procTitle">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <p class="kicker">03 — 적용 공정</p>
+          <h2 class="big" id="procTitle">네 단계로 납품합니다</h2>
+          <p>첫 문의부터 양산 납품까지 보통 6주가 걸립니다. 각 단계마다 결과물을 문서로 남깁니다.</p>
+        </div>
       </div>
-      <form id="rfqForm" novalidate>
-        <div class="field"><label for="co">회사명</label><input id="co" name="co" required autocomplete="organization"></div>
-        <div class="field"><label for="who">담당자 · 연락처</label><input id="who" name="who" required></div>
-        <div class="field"><label for="model">모델</label>
+      <div class="steps" id="steps">
+        <div class="step" data-reveal><span class="dot"></span><span class="n">STEP 01</span><span class="days">D-42</span><h3>현장 진단</h3><p>압력·유량·진동 조건과 설치 공간, 세척 방식을 확인합니다.</p><span class="out">산출물 · 진단서</span></div>
+        <div class="step" data-reveal style="--d:80ms"><span class="dot"></span><span class="n">STEP 02</span><span class="days">D-35</span><h3>규격 설계</h3><p>포트 규격·케이블·신호 방식을 라인에 맞춰 정합니다.</p><span class="out">산출물 · 규격서 · 도면</span></div>
+        <div class="step" data-reveal style="--d:160ms"><span class="dot"></span><span class="n">STEP 03</span><span class="days">D-21</span><h3>시제품 검증</h3><p>2주 현장 테스트로 재현성과 드리프트를 확인합니다.</p><span class="out">산출물 · 검증 리포트</span></div>
+        <div class="step" data-reveal style="--d:240ms"><span class="dot"></span><span class="n">STEP 04</span><span class="days">D-DAY</span><h3>양산 납품</h3><p>Lot별 교정 성적서와 출하증을 묶어 출고합니다.</p><span class="out">산출물 · 성적서 · 출하증</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section aria-labelledby="indTitle" style="background:var(--bg-2)">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <p class="kicker">04 — 적용 산업</p>
+          <h2 class="big" id="indTitle">가장 많은 현장</h2>
+          <p>센서 한 종류가 모든 라인에 맞지는 않습니다. 아래 산업의 조건을 기준으로 기본 사양을 잡아 두었습니다.</p>
+        </div>
+        <a class="link" href="#rfq">내 라인 조건 상담</a>
+      </div>
+      <div class="inds">
+        <article class="ind" data-reveal style="--d:0ms"><span class="code">IND-01</span><h3>반도체 · 디스플레이</h3><p>진공·고정밀 가스 라인. 드리프트 최소화와 초순수 세정 대응.</p><span class="k">납품 320대<small>최근 24개월 · 예시</small></span></article>
+        <article class="ind" data-reveal style="--d:80ms"><span class="code">IND-02</span><h3>2차전지</h3><p>전극 코팅·전해액 라인의 압력과 유량 동시 계측.</p><span class="k">납품 410대<small>최근 24개월 · 예시</small></span></article>
+        <article class="ind" data-reveal style="--d:160ms"><span class="code">IND-03</span><h3>화학 · 정유</h3><p>방폭(IECEx) 사양, 부식성 약액용 Hastelloy 옵션.</p><span class="k">납품 260대<small>최근 24개월 · 예시</small></span></article>
+        <article class="ind" data-reveal style="--d:240ms"><span class="code">IND-04</span><h3>수처리 · 발전</h3><p>대구경 배관 유량과 펌프 진동 예방 정비.</p><span class="k">납품 190대<small>최근 24개월 · 예시</small></span></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALITY -->
+  <section id="quality" aria-labelledby="qualTitle">
+    <div class="wrap">
+      <div class="qual">
+        <div data-reveal>
+          <p class="kicker">05 — 품질 · 인증</p>
+          <h2 class="big" id="qualTitle">숫자는 성적서로 남습니다</h2>
+          <p>센서는 검출부가 조금만 틀어져도 라인 전체의 판단이 틀어집니다. 세운테크는 출고 전 모든 제품을 교정 설비에서 다시 확인하고, 결과를 Lot 번호와 함께 보관합니다.</p>
+          <div class="certs" aria-label="보유 인증 예시">
+            <span><i>01</i>ISO 9001</span><span><i>02</i>IECEx</span><span><i>03</i>CE</span><span><i>04</i>RoHS</span><span><i>05</i>교정 성적서</span>
+          </div>
+          <p class="note">※ 위 인증 표기는 포트폴리오용 구성 예시입니다.</p>
+        </div>
+        <div class="qfig" data-reveal style="--d:140ms">
+          <div><b>±0.02%</b><span>기준 정밀도 (F.S.)</span></div>
+          <div><b>100%</b><span>출고 전 교정 검사</span></div>
+          <div><b>3년</b><span>평균 현장 재작업률 0.3%</span></div>
+          <div><b>A/S</b><span>무상 교정 2회 · 예시</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RFQ -->
+  <section id="rfq" aria-labelledby="rfqTitle">
+    <div class="wrap rfq">
+      <div data-reveal>
+        <p class="kicker">06 — 견적 문의</p>
+        <h2 class="big" id="rfqTitle">모델과 환경을 알려 주세요</h2>
+        <p style="color:var(--sub);font-size:.92rem;line-height:1.9;margin-top:1rem">모델·수량·사용 환경을 적어 주시면 담당 엔지니어가 확인하고 영업일 기준 24시간 안에 규격과 단가를 회신합니다. 정해진 규격이 없어도 현장 조건부터 함께 정리해 드립니다.</p>
+        <ul class="steps-mini">
+          <li><b>01</b><span>접수 후 담당 엔지니어 배정 — 영업일 기준 4시간 이내</span></li>
+          <li><b>02</b><span>규격·수량 확인 및 1차 견적 회신 — 24시간 이내</span></li>
+          <li><b>03</b><span>필요 시 시제품 발송 — 5–7일</span></li>
+        </ul>
+        <p style="font-size:.72rem;color:var(--mut);margin-top:1.2rem">이 폼은 포트폴리오용 예시이며, 입력한 내용은 어디에도 전송·저장되지 않습니다.</p>
+      </div>
+      <form id="rfqForm" novalidate data-reveal style="--d:120ms">
+        <div class="field">
+          <label for="co">회사명 <i>*</i></label>
+          <input id="co" name="co" autocomplete="organization" placeholder="예: 한미반도체(주)" aria-describedby="coErr" required>
+          <span class="err" id="coErr" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="who">담당자명 <i>*</i></label>
+          <input id="who" name="who" autocomplete="name" placeholder="예: 김민수" aria-describedby="whoErr" required>
+          <span class="err" id="whoErr" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="email">업무 이메일 <i>*</i></label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="name@company.kr" aria-describedby="emailErr" required>
+          <span class="err" id="emailErr" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="phone">연락처 <span style="color:var(--mut);font-weight:400">(선택)</span></label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="010-0000-0000" aria-describedby="phoneErr">
+          <span class="err" id="phoneErr" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="model">모델</label>
           <select id="model" name="model">
-            <option>SW-P300 · 압력</option>
-            <option>SW-F120 · 유량</option>
-            <option>SW-V80 · 진동</option>
+            <option>SW-P300 · 압력 센서</option>
+            <option>SW-F120 · 유량 센서</option>
+            <option>SW-V80 · 진동 센서</option>
             <option>미정 · 상담 필요</option>
           </select>
+          <span class="err"></span>
         </div>
-        <div class="field"><label for="qty">수량</label><input id="qty" name="qty" inputmode="numeric" placeholder="예: 20"></div>
-        <div class="field full"><label for="env">사용 환경</label>
-          <textarea id="env" name="env" placeholder="예: 냉각수 배관 6bar, 실내 40℃, 월 2회 세척"></textarea></div>
-        <p class="form-note">필수 항목: 회사명, 담당자 · 연락처</p>
-        <div class="ok" id="ok" role="status">접수 예시가 완료되었습니다. 실제 상품에서는 지정한 메일로 전달됩니다.</div>
-        <div class="field full"><button class="btn" type="submit">견적 요청 보내기</button></div>
+        <div class="field">
+          <label for="qty">수량 <i>*</i></label>
+          <input id="qty" name="qty" inputmode="numeric" placeholder="예: 20" aria-describedby="qtyErr" required>
+          <span class="err" id="qtyErr" aria-live="polite"></span>
+        </div>
+        <div class="field full">
+          <label for="env">사용 환경</label>
+          <textarea id="env" name="env" placeholder="예: 냉각수 배관 6bar, 실내 40℃, 월 2회 고압 세척, 4–20 mA 출력 필요"></textarea>
+          <span class="err"></span>
+        </div>
+        <div class="field full">
+          <label class="check" for="agree">
+            <input type="checkbox" id="agree" name="agree" aria-describedby="agreeErr" required>
+            <span>입력하신 정보는 견적 안내 목적으로만 사용하는 것에 동의합니다. (예시 폼 — 실제 전송 없음)</span>
+          </label>
+          <span class="err" id="agreeErr" aria-live="polite"></span>
+        </div>
+        <div class="ok" id="ok" role="status" tabindex="-1">
+          <b>견적 요청이 접수되었습니다.</b>
+          <span id="okText"></span>
+        </div>
+        <div class="field full" style="flex-direction:row;align-items:center;gap:1rem;flex-wrap:wrap">
+          <button class="btn" type="submit">견적 요청 보내기 <span class="arr" aria-hidden="true">→</span></button>
+          <span class="form-note" style="margin:0">필수 항목: 회사명 · 담당자명 · 이메일 · 수량 · 동의</span>
+        </div>
       </form>
+    </div>
+  </section>
+
+  <!-- SUPPORT / FAQ -->
+  <section id="support" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <p class="kicker">07 — 고객지원</p>
+          <h2 class="big" id="faqTitle">자주 묻는 질문</h2>
+        </div>
+      </div>
+      <div data-reveal>
+        <details class="qa">
+          <summary>최소 주문 수량이 있나요?</summary>
+          <p>표준 모델은 5개부터, 사양을 바꾸는 맞춤형은 20개부터 진행합니다. 시제품은 1–2개 단위로 먼저 보내 드릴 수 있습니다.</p>
+        </details>
+        <details class="qa">
+          <summary>교정 성적서는 어떤 형식인가요?</summary>
+          <p>Lot 번호, 측정값, 기준기 정보, 교정 일자가 들어간 2페이지 문서로 드립니다. 고객사 품질 양식에 맞춰 항목을 추가할 수 있습니다.</p>
+        </details>
+        <details class="qa">
+          <summary>납기는 얼마나 걸리나요?</summary>
+          <p>표준 모델은 주문 후 10–14일, 규격 설계가 필요한 경우 6주 정도입니다. 견적 회신 때 확정 납기를 함께 적어 드립니다.</p>
+        </details>
+        <details class="qa">
+          <summary>해외 배송과 통관도 지원하나요?</summary>
+          <p>네. 38개국에 납품한 경험을 기준으로 포장 사양과 서류를 준비합니다. FOB·CIF 조건 모두 상담 가능합니다.</p>
+        </details>
+        <details class="qa">
+          <summary>납품 후 문제가 생기면?</summary>
+          <p>접수 후 24시간 안에 회신하고, 라인 중단 상황이면 대체 센서를 먼저 발송합니다. 무상 교정 2회와 1년 품질 보증이 기본입니다. (예시 조건)</p>
+        </details>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="site">
   <div class="wrap">
-    <div class="foot">
-      <span>SEWOON TECH</span>
-      <span>경기 안산 · 시화공단 · 기술문의 · 납품 · A/S</span>
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#top" style="display:inline-flex">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M20 4l13 7.5v17L20 36 7 28.5v-17z" fill="none" stroke="#57b7c4" stroke-width="1.6"/>
+            <path d="M11 20h5l2.4-5 3.2 10 2.4-5h5" fill="none" stroke="#eef4f4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand-word" style="color:#eef4f4">SEWOON TECH<small>세운테크 · 산업용 센서</small></span>
+        </a>
+        <p>측정이 정확하면 공정이 멈추지 않습니다. 압력·유량·진동 센서를 설계하고 만듭니다.</p>
+      </div>
+      <div>
+        <h4>제품</h4>
+        <ul><li><a href="#products">SW-P300 압력</a></li><li><a href="#products">SW-F120 유량</a></li><li><a href="#products">SW-V80 진동</a></li><li><a href="#rfq">맞춤 설계</a></li></ul>
+      </div>
+      <div>
+        <h4>회사</h4>
+        <ul><li><a href="#about">회사소개</a></li><li><a href="#process">적용 공정</a></li><li><a href="#quality">품질 · 인증</a></li></ul>
+      </div>
+      <div>
+        <h4>지원</h4>
+        <ul><li><a href="#support">자주 묻는 질문</a></li><li><a href="#rfq">견적 문의</a></li><li>경기 안산시 단원구 시화공단</li></ul>
+      </div>
     </div>
-    <p class="notice">이 페이지는 홈페이지 제작 서비스의 포트폴리오용으로 만든 가상 기업 샘플입니다.
-      실존하는 회사가 아니며, 규격·실적·인증 표기는 모두 구성 예시입니다.</p>
+    <div class="foot-bottom">
+      <span>© 2026 SEWOON TECH Co., Ltd. 모든 권리 보유.</span>
+      <span class="notice">이 페이지는 홈페이지 제작 서비스의 포트폴리오용으로 만든 가상 기업 샘플입니다. 실존하는 회사가 아니며, 규격·실적·인증·수출 국가 표기는 모두 구성 예시입니다.</span>
+    </div>
   </div>
 </footer>
 
 <script>
-  const head = document.querySelector('header.site');
-  addEventListener('scroll', () => head.classList.toggle('stuck', scrollY > 8), {passive:true});
+(function(){
+  document.body.classList.remove('no-js');
 
-  const btn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
-  btn.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    btn.setAttribute('aria-expanded', String(open));
+  // header
+  var head = document.querySelector('header.site');
+  var onScroll = function(){ head.classList.toggle('stuck', window.scrollY > 8); };
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // mobile nav
+  var menuBtn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
   });
-  nav.addEventListener('click', e => { if (e.target.tagName === 'A') nav.classList.remove('open'); });
+  nav.addEventListener('click', function(e){ if(e.target.tagName === 'A'){ nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); } });
 
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), {threshold:.15});
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  // theme
+  var root = document.documentElement, themeBtn = document.getElementById('themeBtn'), themeIcon = document.getElementById('themeIcon');
+  function applyTheme(t){
+    root.setAttribute('data-theme', t);
+    themeBtn.setAttribute('aria-pressed', String(t === 'dark'));
+    themeIcon.innerHTML = t === 'dark'
+      ? '<path d="M16.5 12.2A7 7 0 0 1 7.8 3.5 7 7 0 1 0 16.5 12.2z"/>'
+      : '<circle cx="10" cy="10" r="4"/><path d="M10 1.5v2.2M10 16.3v2.2M1.5 10h2.2M16.3 10h2.2M3.9 3.9l1.6 1.6M14.5 14.5l1.6 1.6M16.1 3.9l-1.6 1.6M5.5 14.5l-1.6 1.6"/>';
+  }
+  try { var saved = localStorage.getItem('sewoon-theme'); if(saved === 'dark') applyTheme('dark'); } catch(e){}
+  themeBtn.addEventListener('click', function(){
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    try { localStorage.setItem('sewoon-theme', next); } catch(e){}
+  });
 
-  const form = document.getElementById('rfqForm'), ok = document.getElementById('ok');
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const need = ['co', 'who'].map(id => document.getElementById(id));
-    const bad = need.find(el => !el.value.trim());
-    if (bad) {
-      bad.focus();
-      bad.style.borderColor = '#b4663a';
-      ok.classList.remove('show');
-      return;
+  // reveal
+  var revealEls = document.querySelectorAll('[data-reveal]');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.12, rootMargin:'0px 0px -6% 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else { revealEls.forEach(function(el){ el.classList.add('in'); }); }
+
+  // steps line
+  var steps = document.getElementById('steps');
+  if('IntersectionObserver' in window && steps){
+    var sio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ steps.classList.add('in'); sio.disconnect(); } });
+    }, {threshold:.3});
+    sio.observe(steps);
+  }
+
+  // count up
+  function animateCount(el){
+    var target = parseFloat(el.dataset.count), dec = parseInt(el.dataset.dec || '0', 10), dur = 1400, start = null;
+    if(isNaN(target)) return;
+    function tick(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1), e = 1 - Math.pow(1 - p, 3), v = target * e;
+      el.textContent = dec ? v.toFixed(dec) : String(Math.round(v));
+      if(p < 1) requestAnimationFrame(tick);
     }
-    ok.classList.add('show');
-    form.reset();
-    ok.scrollIntoView({block:'nearest', behavior:'smooth'});
+    requestAnimationFrame(tick);
+  }
+  var counters = document.querySelectorAll('[data-count]');
+  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ animateCount(en.target); cio.unobserve(en.target); } });
+    }, {threshold:.6});
+    counters.forEach(function(el){ cio.observe(el); });
+  }
+
+  // telemetry numbers (demo)
+  var fmt = { p:1, f:1, t:1, v:2 };
+  var base = { p:248.6, f:12.4, t:82.4, v:0.42 };
+  var ids = { p:'vP', f:'vF', t:'vT', v:'vV' };
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    setInterval(function(){
+      Object.keys(base).forEach(function(k){
+        var jitter = (Math.random() - .5) * (k === 'v' ? 0.08 : 1.6);
+        var val = Math.max(0, base[k] + jitter);
+        document.getElementById(ids[k]).textContent = val.toFixed(fmt[k]);
+      });
+    }, 1800);
+  }
+
+  // tabs
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var panels = tabs.map(function(t){ return document.getElementById(t.getAttribute('aria-controls')); });
+  function selectTab(i, focus){
+    tabs.forEach(function(t, j){
+      var on = i === j;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      panels[j].hidden = !on;
+    });
+    if(focus) tabs[i].focus();
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ selectTab(i); });
+    t.addEventListener('keydown', function(e){
+      var dir = e.key === 'ArrowRight' ? 1 : (e.key === 'ArrowLeft' ? -1 : 0);
+      if(!dir) return; e.preventDefault();
+      selectTab((i + dir + tabs.length) % tabs.length, true);
+    });
   });
+
+  // model pick from product card
+  var modelSel = document.getElementById('model');
+  document.querySelectorAll('[data-pick]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var v = a.dataset.pick;
+      for(var i = 0; i < modelSel.options.length; i++){
+        if(modelSel.options[i].text.indexOf(v.split(' ')[0]) === 0){ modelSel.selectedIndex = i; break; }
+      }
+    });
+  });
+
+  // form validation
+  var form = document.getElementById('rfqForm'), ok = document.getElementById('ok'), okText = document.getElementById('okText');
+  function setErr(id, msg){
+    var el = document.getElementById(id), err = document.getElementById(id + 'Err');
+    if(el) el.setAttribute('aria-invalid', msg ? 'true' : 'false');
+    if(err) err.textContent = msg || '';
+  }
+  function validate(){
+    var firstBad = null;
+    var co = form.co.value.trim(), who = form.who.value.trim(), email = form.email.value.trim(),
+        qty = form.qty.value.trim(), phone = form.phone.value.trim(), agree = form.agree.checked;
+    setErr('co', co ? '' : '회사명을 입력해 주세요.');
+    if(!co) firstBad = firstBad || form.co;
+    setErr('who', who ? '' : '담당자명을 입력해 주세요.');
+    if(!who) firstBad = firstBad || form.who;
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    setErr('email', email ? (emailOk ? '' : '이메일 형식을 확인해 주세요.') : '업무 이메일을 입력해 주세요.');
+    if(!emailOk) firstBad = firstBad || form.email;
+    setErr('phone', phone && !/^[0-9+\-() ]{8,18}$/.test(phone) ? '연락처 형식을 확인해 주세요.' : '');
+    if(phone && !/^[0-9+\-() ]{8,18}$/.test(phone)) firstBad = firstBad || form.phone;
+    var qtyOk = /^\d+$/.test(qty) && parseInt(qty, 10) > 0;
+    setErr('qty', qtyOk ? '' : '수량을 숫자로 입력해 주세요.');
+    if(!qtyOk) firstBad = firstBad || form.qty;
+    setErr('agree', agree ? '' : '동의 여부를 확인해 주세요.');
+    if(!agree) firstBad = firstBad || form.agree;
+    return firstBad;
+  }
+  ['co','who','email','phone','qty'].forEach(function(id){
+    form[id].addEventListener('input', function(){ if(form[id].getAttribute('aria-invalid') === 'true') setErr(id, ''); });
+  });
+  form.agree.addEventListener('change', function(){ if(form.agree.checked) setErr('agree', ''); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var bad = validate();
+    if(bad){ ok.classList.remove('show'); bad.focus(); return; }
+    var no = 'SW-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 9000));
+    okText.textContent = '접수번호 ' + no + ' · ' + form.co.value.trim() + ' / ' + form.model.value + ' / ' + form.qty.value.trim() + '개. 영업일 기준 24시간 안에 회신드립니다. (예시 — 실제 전송되지 않았습니다)';
+    ok.classList.add('show');
+    ok.focus();
+    form.reset();
+    ['co','who','email','phone','qty','agree'].forEach(function(id){ setErr(id, ''); });
+  });
+})();
 </script>
 </body>
 </html>
