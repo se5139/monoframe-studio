@@ -1,284 +1,663 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>홈페이지 샘플 3종 — MONOFRAME STUDIO</title>
-<meta name="description" content="소상공인·중소기업·대기업 홈페이지 제작 샘플. 결담(로컬 브랜드), 세운테크(B2B 제조), 한빛에너지(에너지·IR) 세 사이트를 브라우저에서 바로 열어 볼 수 있습니다.">
+<title>모노프레임 웹스튜디오 — 케이스 스터디 01 「공간결」</title>
+<meta name="description" content="프리미엄 리모델링 스튜디오 「공간결」 홈페이지 제작 기록. 데스크톱 첫 화면, 모바일, 시공 사례 라이트박스, 진행 프로세스, 견적 문의 폼까지 다섯 개의 화면과 설계 노트를 담았습니다.">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#0a0a0b">
-<meta property="og:title" content="홈페이지 샘플 3종 — MONOFRAME STUDIO">
-<meta property="og:description" content="결담 · 세운테크 · 한빛에너지. 실제로 열리는 HTML 샘플 3종.">
+<meta name="theme-color" content="#FAF8F5">
+<meta property="og:title" content="모노프레임 웹스튜디오 — 케이스 스터디 01 「공간결」">
+<meta property="og:description" content="다시 사는 집을, 다시 보게 만드는 홈페이지. 「공간결」 홈페이지를 다섯 개의 화면으로 해부한 케이스 스터디입니다.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0b'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23c9b48b' stroke-width='1.4'/%3E%3C/svg%3E">
+<meta property="og:image" content="../assets/showcase/gg-desktop-hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111111'/%3E%3Crect x='6.5' y='6.5' width='19' height='19' fill='none' stroke='%23FAF8F5' stroke-width='1.6'/%3E%3Crect x='11.5' y='11.5' width='9' height='9' fill='none' stroke='%23FAF8F5' stroke-width='1.6'/%3E%3Crect x='26' y='26' width='6' height='6' fill='%23B08D57'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&display=swap">
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
 <style>
   :root{
-    --bg:#0a0a0b; --card:#101012; --ink:#f2efe7; --sub:#a9a49a; --dim:#7d7971;
-    --line:#232327; --line-2:#1a1a1d; --brass:#c9b48b; --sage:#93b0a2; --clay:#c2704c;
-    --serif:"Iowan Old Style","Source Serif 4","Noto Serif KR","Nanum Myeongjo",Georgia,serif;
-    --sans:"Pretendard","Helvetica Neue",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
-    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    --max:1180px; --ease:cubic-bezier(.16,1,.3,1);
+    --paper:#FAF8F5; --paper-2:#F2EDE5; --paper-3:#E8E1D6;
+    --ink:#111111; --ink-2:#2A2723; --sub:#554F48; --mut:#6E675E;
+    --line:rgba(17,17,17,.16); --line-2:rgba(17,17,17,.085);
+    --brass:#B08D57;
+    --dark:#131210; --dark-2:#1C1A16;
+    --cream:#F7F3EB; --cream-2:rgba(247,243,235,.74); --cream-3:rgba(247,243,235,.56);
+    --serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo",Georgia,serif;
+    --sans:"Pretendard Variable","Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    --mono:ui-monospace,"SFMono-Regular","Roboto Mono",Menlo,Consolas,monospace;
+    --max:1240px; --pad:clamp(20px,4.2vw,56px); --head-h:72px;
+    --ease:cubic-bezier(.22,1,.36,1);
   }
   *,*::before,*::after{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
-  body::before{content:"";position:fixed;inset:0;pointer-events:none;
-    background:radial-gradient(1000px 560px at 82% -8%,rgba(201,180,139,.10),transparent 62%),
-               radial-gradient(800px 480px at -10% 40%,rgba(147,176,162,.05),transparent 60%)}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--head-h) + 18px)}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.78;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+  img{max-width:100%;display:block}
   a{color:inherit;text-decoration:none}
-  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-  :focus-visible{outline:2px solid var(--brass);outline-offset:3px}
-  .wrap{max-width:var(--max);margin:0 auto;padding:0 32px;position:relative}
+  h1,h2,h3,p,dl,dd,dt,ul,ol,figure{margin:0}
+  ul,ol{padding:0;list-style:none}
+  :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--cream);padding:.6rem 1rem;font-size:.82rem;transition:top .2s}
+  .skip:focus{top:12px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding-inline:var(--pad)}
 
-  header.site{position:sticky;top:0;z-index:20;background:rgba(10,10,11,.82);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
-  header.site.stuck{border-bottom-color:var(--line-2)}
-  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:72px}
-  .brand{display:flex;align-items:center;gap:.7rem;font-size:.78rem;letter-spacing:.26em;font-weight:600}
-  .brand svg{width:26px;height:26px}
-  .brand small{font-family:var(--mono);font-weight:400;font-size:.58rem;letter-spacing:.16em;color:var(--dim);margin-left:.4rem}
-  .bar .count{font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;color:var(--dim)}
+  /* ---------- header ---------- */
+  .site-head{position:sticky;top:0;z-index:40;background:rgba(250,248,245,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+  .site-head.scrolled{border-bottom-color:var(--line-2)}
+  .head-bar{display:flex;align-items:center;justify-content:space-between;gap:1.4rem;height:var(--head-h)}
+  .brand{display:inline-flex;align-items:center;gap:.72rem;min-width:0}
+  .brand .mark{width:28px;height:28px;flex:none}
+  .brand-txt{display:flex;flex-direction:column;line-height:1.15}
+  .brand-txt b{font-family:var(--serif);font-weight:600;font-size:1.06rem;letter-spacing:.01em}
+  .brand-txt small{font-family:var(--mono);font-size:.56rem;letter-spacing:.24em;color:var(--mut);margin-top:.24rem}
+  .nav{display:flex;align-items:center;gap:clamp(1.1rem,2.4vw,2.4rem)}
+  .nav a{position:relative;font-size:.82rem;font-weight:500;color:var(--sub);letter-spacing:.01em;padding:.3rem 0}
+  .nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:0 50%;transition:transform .35s var(--ease)}
+  .nav a:hover{color:var(--ink)}
+  .nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}
+  .head-cta{display:inline-flex;align-items:center;gap:.45rem;font-size:.78rem;font-weight:600;letter-spacing:.02em;border:1px solid var(--ink);padding:.52rem .9rem;white-space:nowrap;transition:background .25s,color .25s}
+  .head-cta:hover{background:var(--ink);color:var(--cream)}
+  .head-cta span{font-family:var(--mono);font-size:.72rem}
 
-  .intro{padding:88px 0 56px}
-  .kicker{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);font-weight:600}
-  h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,5.2vw,4.4rem);letter-spacing:-.04em;line-height:1.08;margin:1.2rem 0 0}
-  h1 em{font-style:italic;color:var(--brass)}
-  .lede{color:var(--sub);max-width:46em;margin:1.5rem 0 0;font-size:.96rem;line-height:1.95}
-  .intro-meta{display:flex;gap:2.4rem;flex-wrap:wrap;margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid var(--line-2);
-    font-size:.72rem;color:var(--dim);letter-spacing:.04em}
-  .intro-meta b{display:block;color:var(--ink);font-weight:500;font-size:.82rem;margin-top:.25rem}
+  /* ---------- shared type ---------- */
+  .eyebrow{display:flex;align-items:center;gap:.8rem;font-family:var(--mono);font-size:.68rem;letter-spacing:.2em;color:var(--sub);text-transform:uppercase}
+  .eyebrow i{display:block;width:34px;height:1px;background:var(--brass);flex:none}
+  .kicker{display:flex;align-items:center;gap:.9rem;font-size:.74rem;font-weight:600;letter-spacing:.18em;color:var(--sub)}
+  .kicker .k-no{font-family:var(--mono);font-weight:500;letter-spacing:.12em}
+  .kicker .k-line{width:32px;height:1px;background:var(--brass);flex:none}
+  .sec{padding:clamp(72px,9vw,128px) 0;border-top:1px solid var(--line-2)}
+  .sec-head-row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,5vw,72px);align-items:end;margin-top:1.5rem}
+  h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.9rem,3.5vw,3.05rem);line-height:1.24;letter-spacing:-.035em}
+  .sec-lede{color:var(--sub);font-size:.98rem;line-height:1.95;padding-bottom:.35rem}
 
-  /* showcase rows */
-  .show{border-top:1px solid var(--line);padding:64px 0 72px}
-  .show-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:56px;align-items:center}
-  .show-grid > *{min-width:0}
-  .show:nth-of-type(even) .show-grid{grid-template-columns:1.18fr .82fr}
-  .show:nth-of-type(even) .show-info{order:2}
-  .show:nth-of-type(even) .show-visual{order:1}
-  .show .idx{display:flex;align-items:center;gap:1rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;color:var(--brass)}
-  .show .idx::after{content:"";height:1px;flex:1;max-width:60px;background:var(--line)}
-  .show .tier{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.6rem;border:1px solid var(--line);padding:.34rem .7rem;
-    font-size:.66rem;letter-spacing:.08em;color:var(--sub)}
-  .show .tier b{color:var(--brass);font-weight:600}
-  .show h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,3.6vw,3.1rem);letter-spacing:-.035em;line-height:1.1;margin:1rem 0 0}
-  .show h2 small{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.22em;color:var(--dim);margin-top:.7rem;text-transform:uppercase}
-  .show p.desc{color:var(--sub);font-size:.9rem;line-height:1.95;margin:1.2rem 0 0;max-width:34em}
-  .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1.4rem;padding:0;list-style:none}
-  .chips li{font-size:.68rem;letter-spacing:.03em;color:var(--sub);border:1px solid var(--line-2);border-radius:999px;padding:.32rem .7rem}
-  .open-link{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.8rem;font-size:.82rem;letter-spacing:.04em;color:var(--ink);
-    border-bottom:1px solid var(--brass);padding-bottom:.35rem;transition:color .25s}
-  .open-link:hover{color:var(--brass)}
-  .open-link .arr{transition:transform .3s var(--ease)}
-  .open-link:hover .arr{transform:translateX(5px)}
+  /* ---------- hero ---------- */
+  .hero{padding:clamp(56px,7vw,104px) 0 clamp(48px,6vw,84px)}
+  .hero-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+  .hero-cat{font-size:.8rem;color:var(--sub);letter-spacing:.02em}
+  .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.45rem,5.6vw,4.9rem);line-height:1.17;letter-spacing:-.045em;margin-top:1.7rem}
+  .hero h1 em{font-style:normal;background-image:linear-gradient(var(--brass),var(--brass));background-repeat:no-repeat;background-position:0 94%;background-size:100% .09em;padding-bottom:.02em}
+  .hero-row{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem 3rem;flex-wrap:wrap;margin-top:1.9rem}
+  .lede{color:var(--sub);max-width:43em;font-size:1rem;line-height:1.95}
+  .hero-cta{display:flex;gap:.7rem;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:50px;padding:.7rem 1.35rem;border:1px solid var(--ink);font-size:.88rem;font-weight:600;letter-spacing:.02em;transition:background .25s,color .25s,border-color .25s}
+  .btn .arr{font-family:var(--mono);font-weight:400}
+  .btn.solid{background:var(--ink);color:var(--cream)}
+  .btn.solid:hover{background:#2c2a26;border-color:#2c2a26}
+  .btn.ghost{background:transparent;color:var(--ink)}
+  .btn.ghost:hover{background:var(--ink);color:var(--cream)}
+  .hero-meta{display:grid;grid-template-columns:1.5fr .8fr 1fr 1.3fr;gap:1.4rem 2rem;margin-top:clamp(2.2rem,4vw,3.4rem);padding-top:1.25rem;border-top:1px solid var(--line)}
+  .hero-meta div{min-width:0}
+  .hero-meta dt{font-size:.68rem;letter-spacing:.14em;color:var(--mut);font-weight:600}
+  .hero-meta dd{margin-top:.4rem;font-size:.86rem;color:var(--ink-2);line-height:1.65}
 
-  /* preview frame */
-  .show-visual{position:relative}
-  .browser{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#0d0d0f;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
-  .browser-bar{display:flex;align-items:center;gap:.5rem;padding:.6rem .9rem;border-bottom:1px solid var(--line-2);background:#0e0e10}
-  .browser-bar i{width:8px;height:8px;border-radius:50%;background:#2a2a2e;display:block}
-  .browser-bar .url{flex:1;min-width:0;margin-left:.6rem;font-family:var(--mono);font-size:.58rem;letter-spacing:.05em;color:var(--dim);
-    background:#141416;border:1px solid var(--line-2);padding:.25rem .6rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .preview{position:relative;overflow:hidden;background:#111;height:0;transition:height .2s}
-  .preview iframe{position:absolute;left:0;top:0;width:1440px;height:1120px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
-  .preview .veil{position:absolute;inset:0;display:block}
-  .preview .veil::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 62%,rgba(10,10,11,.55));opacity:0;transition:opacity .3s}
-  .browser:hover .veil::after{opacity:1}
-  .browser .tag-open{position:absolute;right:14px;bottom:14px;background:rgba(10,10,11,.82);border:1px solid var(--line);padding:.4rem .75rem;
-    font-size:.68rem;letter-spacing:.04em;color:var(--ink);backdrop-filter:blur(6px);opacity:0;transform:translateY(6px);transition:all .3s var(--ease)}
-  .browser:hover .tag-open{opacity:1;transform:none}
-  .show-visual .hint{margin-top:.8rem;font-size:.66rem;color:var(--dim);letter-spacing:.03em;text-align:right}
-  .show-visual .hint b{color:var(--sub);font-weight:500}
+  /* browser frame */
+  .shot{margin:0;background:#fff;border:1px solid var(--line);box-shadow:0 46px 90px -56px rgba(17,17,17,.5),0 1px 0 rgba(17,17,17,.03)}
+  .shot .chrome{display:flex;align-items:center;gap:12px;height:42px;padding:0 16px;border-bottom:1px solid var(--line-2);background:#F2EDE5}
+  .shot .dots{display:flex;gap:6px;flex:none}
+  .shot .dots i{display:block;width:8px;height:8px;border-radius:50%;background:rgba(17,17,17,.17)}
+  .shot .chrome-title{font-size:.72rem;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .shot .chrome-tag{margin-left:auto;font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;color:var(--mut);white-space:nowrap;flex:none}
+  .shot .shot-link{display:block;position:relative;overflow:hidden;background:#EDE8DF}
+  .shot .shot-link img{width:100%;height:auto;transition:transform 1s var(--ease)}
+  .shot .shot-link:hover img{transform:scale(1.012)}
+  .shot .open-tag{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:.4rem;background:rgba(17,17,17,.86);color:var(--cream);font-size:.72rem;letter-spacing:.03em;padding:.42rem .78rem;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .35s var(--ease);pointer-events:none}
+  .shot .shot-link:hover .open-tag,.shot .shot-link:focus-visible .open-tag{opacity:1;transform:none}
+  .hero-shot{margin-top:clamp(2.4rem,4.5vw,3.6rem)}
+  .shot-cap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:.95rem;font-size:.76rem;color:var(--mut)}
+  .shot-cap a{display:inline-flex;align-items:center;gap:.4rem;color:var(--ink);font-weight:600;border-bottom:1px solid var(--brass);padding-bottom:.18rem}
+  .shot-cap a:hover{color:var(--sub)}
+  .shot-cap .mono{font-family:var(--mono);letter-spacing:.08em}
 
-  /* standards */
-  .std{border-top:1px solid var(--line);padding:64px 0 72px}
-  .std h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,2.6vw,2.2rem);letter-spacing:-.03em;margin:.8rem 0 0}
-  .std-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:2.4rem}
-  .std-grid div{background:var(--bg);padding:1.6rem 1.6rem 1.5rem}
-  .std-grid b{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;color:var(--brass);font-weight:500}
-  .std-grid h3{font-family:var(--serif);font-weight:400;font-size:1.1rem;margin:.7rem 0 .35rem}
-  .std-grid p{margin:0;color:var(--sub);font-size:.78rem;line-height:1.8}
+  /* ---------- 01 case ---------- */
+  .case-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:2rem}
+  .case-copy p{color:var(--sub);font-size:.98rem;line-height:1.98}
+  .case-copy p + p{margin-top:1rem}
+  .parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:clamp(2.4rem,4vw,3.4rem);border-top:1px solid var(--ink)}
+  .part{padding:1.5rem 1.6rem 1.4rem 0}
+  .part + .part{padding-left:1.6rem;border-left:1px solid var(--line-2)}
+  .part .p-no{display:flex;align-items:center;gap:.6rem;font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;color:var(--mut)}
+  .part .p-no::after{content:"";height:1px;width:26px;background:var(--brass)}
+  .part h3{font-size:1rem;font-weight:700;letter-spacing:-.01em;margin-top:.75rem}
+  .part p{margin-top:.45rem;font-size:.86rem;line-height:1.85;color:var(--sub)}
+  .notes-table{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 3rem;margin-top:clamp(2rem,3.6vw,3rem);border-top:1px solid var(--line-2)}
+  .notes-table div{display:grid;grid-template-columns:7.4rem minmax(0,1fr);gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--line-2);font-size:.84rem}
+  .notes-table dt{color:var(--mut);font-weight:600}
+  .notes-table dd{color:var(--ink-2)}
 
-  footer{border-top:1px solid var(--line-2);padding:40px 0 56px;font-size:.72rem;color:var(--dim)}
-  footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-  footer p{margin:1rem 0 0;max-width:74ch;line-height:1.85}
+  /* ---------- 02 views ---------- */
+  .views-head{max-width:none}
+  .view{padding:clamp(44px,6vw,80px) 0;border-top:1px solid var(--line-2)}
+  .view:first-of-type{border-top:0;padding-top:clamp(28px,4vw,48px)}
+  .view-head{display:flex;align-items:baseline;gap:1.1rem;flex-wrap:wrap;margin-bottom:clamp(1.4rem,2.6vw,2.2rem)}
+  .view-no{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;color:var(--mut)}
+  .view-no::before{content:"";width:22px;height:1px;background:var(--brass)}
+  .view-head h3{font-family:var(--serif);font-weight:500;font-size:clamp(1.45rem,2.5vw,2.1rem);letter-spacing:-.03em;line-height:1.3}
+  .view-grid{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+  .view-grid.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.72fr)}
+  .view-grid.flip .view-media{order:2}
+  .view-grid.flip .view-notes{order:1}
+  .notes-label{display:flex;align-items:center;gap:.6rem;font-size:.7rem;font-weight:700;letter-spacing:.16em;color:var(--sub)}
+  .notes-label::after{content:"";flex:1;height:1px;background:var(--line-2)}
+  .view-notes ul{margin-top:1.1rem}
+  .view-notes li{position:relative;padding:.72rem 0 .72rem 1.15rem;border-bottom:1px solid var(--line-2);font-size:.88rem;line-height:1.82;color:var(--ink-2)}
+  .view-notes li:first-child{padding-top:.2rem}
+  .view-notes li::before{content:"";position:absolute;left:0;top:1.42rem;width:6px;height:6px;background:var(--brass)}
+  .view-notes li:first-child::before{top:.9rem}
+  .view-notes li b{font-weight:700;color:var(--ink)}
+  .view-media .shot-cap{margin-top:.8rem}
+  .view-media .phone-cap{margin-top:.8rem;font-size:.74rem;color:var(--mut);text-align:center}
 
-  @media (max-width:960px){
-    .show-grid,.show:nth-of-type(even) .show-grid{grid-template-columns:1fr;gap:32px}
-    .show:nth-of-type(even) .show-info{order:0}
+  /* phones */
+  .phones{display:flex;justify-content:center;align-items:flex-start;gap:clamp(14px,2.4vw,30px)}
+  .phone{width:min(236px,46%);margin:0;min-width:0}
+  .phone .device{padding:7px;border-radius:30px;background:#141310;box-shadow:0 36px 60px -38px rgba(17,17,17,.55),0 0 0 1px rgba(17,17,17,.2)}
+  .phone img{width:100%;height:auto;border-radius:23px}
+  .phone figcaption{margin-top:.85rem;text-align:center;font-size:.76rem;color:var(--mut)}
+  .phone figcaption b{display:block;font-family:var(--mono);font-weight:500;font-size:.6rem;letter-spacing:.16em;color:var(--sub);margin-bottom:.15rem}
+
+  /* stacked shots (view 03) */
+  .stack{position:relative;padding-bottom:15%}
+  .stack .shot.main{width:88%}
+  .stack .shot.inset{position:absolute;right:0;bottom:0;width:54%;box-shadow:0 36px 70px -34px rgba(17,17,17,.6),0 0 0 1px rgba(17,17,17,.08);border-color:rgba(247,243,235,.2)}
+  .stack .shot.inset .chrome{background:#1d1b17;border-bottom-color:rgba(247,243,235,.1)}
+  .stack .shot.inset .chrome-title{color:var(--cream-2)}
+  .stack .shot.inset .chrome-tag{color:var(--cream-3)}
+  .stack .shot.inset .dots i{background:rgba(247,243,235,.25)}
+
+  /* dark band + view 04 */
+  .band-dark{background:var(--dark);color:var(--cream);margin-top:8px}
+  .band-dark .view{padding:clamp(56px,7vw,96px) 0;border-top:0}
+  .band-dark .view-no{color:var(--cream-3)}
+  .band-dark .view-no::before{background:var(--brass)}
+  .band-dark .view-notes .notes-label{color:var(--cream-2)}
+  .band-dark .view-notes .notes-label::after{background:rgba(247,243,235,.16)}
+  .band-dark .view-notes li{color:var(--cream-2);border-bottom-color:rgba(247,243,235,.12)}
+  .band-dark .view-notes li b{color:var(--cream)}
+  .band-dark .shot{border-color:rgba(247,243,235,.18);box-shadow:0 46px 90px -50px rgba(0,0,0,.8)}
+  .band-dark .shot .chrome{background:#1d1b17;border-bottom-color:rgba(247,243,235,.1)}
+  .band-dark .shot .chrome-title{color:var(--cream-2)}
+  .band-dark .shot .chrome-tag{color:var(--cream-3)}
+  .band-dark .shot .dots i{background:rgba(247,243,235,.25)}
+
+  .disclaimer{margin:0;padding:1.15rem 0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);font-size:.8rem;color:var(--mut);display:flex;gap:.7rem;align-items:baseline}
+  .disclaimer::before{content:"";flex:none;width:6px;height:6px;background:var(--brass);transform:translateY(-1px)}
+
+  /* ---------- 03 standards ---------- */
+  .std-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(2.2rem,4vw,3.4rem);border-top:1px solid var(--ink)}
+  .std{padding:1.5rem 1.5rem 1.2rem 0}
+  .std + .std{padding-left:1.5rem;border-left:1px solid var(--line-2)}
+  .std .s-no{display:flex;align-items:center;gap:.6rem;font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;color:var(--mut)}
+  .std .s-no::after{content:"";width:24px;height:1px;background:var(--brass)}
+  .std h3{font-family:var(--serif);font-weight:500;font-size:1.22rem;letter-spacing:-.02em;margin-top:.8rem}
+  .std p{margin-top:.55rem;font-size:.86rem;line-height:1.85;color:var(--sub)}
+
+  /* ---------- 04 flow (dark) ---------- */
+  .flow{background:var(--dark);color:var(--cream);padding:clamp(72px,9vw,128px) 0;margin-top:0}
+  .flow .kicker{color:var(--cream-2)}
+  .flow .kicker .k-line{background:var(--brass)}
+  .flow .sec-lede{color:var(--cream-2)}
+  .flow h2{color:var(--cream)}
+  .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(2.6rem,4.5vw,3.8rem);border-top:1px solid rgba(247,243,235,.22)}
+  .step{padding:1.7rem 1.6rem 0 0;position:relative}
+  .step + .step{padding-left:1.6rem;border-left:1px solid rgba(247,243,235,.12)}
+  .step .st-no{font-family:var(--serif);font-weight:500;font-size:2.3rem;line-height:1;color:var(--brass);letter-spacing:-.02em}
+  .step h3{font-size:1rem;font-weight:700;margin-top:1.1rem;color:var(--cream)}
+  .step p{margin-top:.5rem;font-size:.86rem;line-height:1.85;color:var(--cream-2)}
+  .flow-note{margin-top:clamp(2.2rem,4vw,3rem);padding-top:1.2rem;border-top:1px solid rgba(247,243,235,.12);font-size:.84rem;color:var(--cream-2);display:flex;gap:.8rem;align-items:baseline}
+  .flow-note::before{content:"";flex:none;width:6px;height:6px;background:var(--brass);transform:translateY(-1px)}
+
+  /* ---------- footer ---------- */
+  .site-foot{background:var(--dark);color:var(--cream);padding:0 0 clamp(34px,5vw,52px);border-top:1px solid rgba(247,243,235,.1)}
+  .foot-top{display:flex;justify-content:space-between;gap:2rem 3rem;flex-wrap:wrap;padding:clamp(2.2rem,4vw,3.2rem) 0 1.6rem}
+  .foot-brand{display:flex;align-items:center;gap:.8rem}
+  .foot-brand .mark{width:30px;height:30px}
+  .foot-brand b{font-family:var(--serif);font-weight:600;font-size:1.2rem;letter-spacing:.01em;color:var(--cream)}
+  .foot-brand small{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.24em;color:var(--cream-3);margin-top:.2rem}
+  .foot-tag{max-width:30em;font-size:.9rem;line-height:1.85;color:var(--cream-2)}
+  .foot-note{border-top:1px solid rgba(247,243,235,.12);padding-top:1.3rem;font-size:.78rem;line-height:1.85;color:var(--cream-3);max-width:64em}
+  .foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1.6rem;font-size:.76rem;color:var(--cream-3)}
+  .foot-links{display:flex;gap:1.4rem}
+  .foot-links a{color:var(--cream);border-bottom:1px solid var(--brass);padding-bottom:.15rem;font-weight:500}
+  .foot-links a:hover{color:var(--cream-2)}
+
+  /* ---------- reveal ---------- */
+  .js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
+  .js [data-reveal].in{opacity:1;transform:none}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1020px){
+    .nav{display:none}
+    .hero-meta{grid-template-columns:1fr 1fr}
     .std-grid{grid-template-columns:1fr 1fr}
+    .std:nth-child(3){padding-left:0;border-left:0}
+    .std:nth-child(n+3){border-top:1px solid var(--line-2);margin-top:0}
+    .std:nth-child(3),.std:nth-child(4){border-top:1px solid var(--line-2)}
+    .steps{grid-template-columns:1fr 1fr}
+    .step:nth-child(3){padding-left:0;border-left:0}
+    .step:nth-child(n+3){border-top:1px solid rgba(247,243,235,.12);margin-top:1.4rem}
+  }
+  @media (max-width:900px){
+    .sec-head-row{grid-template-columns:1fr;gap:1rem}
+    .case-grid{grid-template-columns:1fr}
+    .parts{grid-template-columns:1fr}
+    .part{padding:1.3rem 0}
+    .part + .part{padding-left:0;border-left:0;border-top:1px solid var(--line-2)}
+    .notes-table{grid-template-columns:1fr}
+    .view-grid,.view-grid.flip{grid-template-columns:1fr}
+    .view-grid.flip .view-media{order:0}
+    .view-grid.flip .view-notes{order:1}
+    .stack{padding-bottom:0}
+    .stack .shot.main{width:100%}
+    .stack .shot.inset{position:relative;width:72%;margin:-12% 0 0 auto}
   }
   @media (max-width:600px){
-    .wrap{padding:0 20px}
-    .intro{padding:56px 0 36px}
-    .show{padding:44px 0 52px}
+    :root{--head-h:62px}
+    .brand-txt small{display:none}
+    .brand-txt b{font-size:1rem}
+    .head-cta{padding:.44rem .7rem;font-size:.72rem}
+    .hero-meta{grid-template-columns:1fr 1fr;gap:1rem 1.2rem}
+    .hero-cta{width:100%}
+    .hero-cta .btn{flex:1 1 auto}
+    .shot .chrome{height:36px;padding:0 12px;gap:8px}
+    .shot .chrome-tag{display:none}
     .std-grid{grid-template-columns:1fr}
-    .bar .count{display:none}
+    .std{padding:1.3rem 0}
+    .std + .std{padding-left:0;border-left:0;border-top:1px solid var(--line-2)}
+    .steps{grid-template-columns:1fr}
+    .step{padding:1.4rem 0 0}
+    .step + .step{padding-left:0;border-left:0;border-top:1px solid rgba(247,243,235,.12);margin-top:1.2rem}
+    .phones{gap:12px}
+    .phone{width:46%}
+    .phone .device{padding:5px;border-radius:20px}
+    .phone img{border-radius:15px}
+    .notes-table div{grid-template-columns:6rem minmax(0,1fr);gap:.7rem}
   }
   @media (prefers-reduced-motion:reduce){
-    *,*::before,*::after{transition-duration:.001ms !important;animation-duration:.001ms !important;scroll-behavior:auto !important}
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition-duration:.001ms !important;animation-duration:.001ms !important}
+    .js [data-reveal]{opacity:1 !important;transform:none !important}
   }
 </style>
 </head>
 <body>
-<header class="site" id="top">
-  <div class="wrap bar">
-    <a class="brand" href="#top">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="#c9b48b" stroke-width="1.2"/><circle cx="16" cy="16" r="4" fill="#c9b48b"/></svg>
-      MONOFRAME STUDIO<small>SAMPLES 2026</small>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-head" id="siteHead">
+  <div class="wrap head-bar">
+    <a class="brand" href="#top" aria-label="모노프레임 웹스튜디오 — 맨 위로">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="3.5" y="3.5" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="9.5" y="9.5" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="22.5" y="22.5" width="6" height="6" fill="#B08D57"/></svg>
+      <span class="brand-txt"><b>모노프레임</b><small>MONOFRAME WEB STUDIO</small></span>
     </a>
-    <span class="count">03 SITES · LIVE HTML</span>
+    <nav class="nav" aria-label="주요 섹션">
+      <a href="#case">케이스</a>
+      <a href="#views">화면 해부</a>
+      <a href="#standards">제작 기준</a>
+      <a href="#flow">진행 순서</a>
+    </nav>
+    <a class="head-cta" href="sample-04-gonggangyeol.html">샘플 사이트 열기 <span aria-hidden="true">↗</span></a>
   </div>
 </header>
 
-<main>
-  <section class="intro">
+<main id="main">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
     <div class="wrap">
-      <p class="kicker">Selected samples · 2026</p>
-      <h1>같은 기준으로 만든,<br><em>세 개의 사이트.</em></h1>
-      <p class="lede">소상공인 · 중소기업 · 대기업. 규모에 따라 페이지 수와 언어가 달라질 뿐, 구조 설계 → 디자인 시스템 → 퍼블리싱 → 검색 세팅 → 인수인계의 순서는 같습니다. 아래 세 사이트는 모두 지금 이 브라우저에서 실제로 움직이는 HTML 샘플입니다.</p>
-      <div class="intro-meta">
-        <div>만든 방식<b>HTML · CSS · JavaScript (외부 요청 0)</b></div>
-        <div>화면 폭<b>360 · 768 · 1280 · 1920</b></div>
-        <div>납품 형태<b>소스 파일 · 구독 없음</b></div>
+      <div class="hero-top" data-reveal>
+        <p class="eyebrow"><i aria-hidden="true"></i>Case Study 01 — Portfolio 2026</p>
+        <p class="hero-cat">프리미엄 건축 · 인테리어 리모델링 스튜디오</p>
       </div>
-    </div>
-  </section>
-
-  <!-- 01 결담 -->
-  <section class="show" aria-labelledby="s1">
-    <div class="wrap show-grid">
-      <div class="show-info">
-        <span class="idx">01 — 소상공인 · 로컬 브랜드</span>
-        <span class="tier"><b>스탠다드</b> 350,000원 · 단일 페이지</span>
-        <h2 id="s1">결담<small>GYEOLDAM · 한과 공방</small></h2>
-        <p class="desc">한 알에 계절을 담는 한과 공방. 계절 달력과 이달의 한과, 정기구독, 오시는 길을 한 흐름으로 묶었습니다. 손으로 그린 일러스트와 에디토리얼 타이포로 사진 없이도 브랜드의 온도를 만듭니다.</p>
-        <ul class="chips">
-          <li>계절 달력 탭</li><li>장바구니 담기</li><li>정기구독 배너</li><li>모바일 하단 고정바</li><li>FAQ 아코디언</li><li>스크롤 리빌</li>
-        </ul>
-        <a class="open-link" href="sample-01-gyeoldam.html">사이트 열기 <span class="arr" aria-hidden="true">→</span></a>
-      </div>
-      <div class="show-visual">
-        <div class="browser">
-          <div class="browser-bar"><i></i><i></i><i></i><span class="url">se5139.github.io/monoframe-studio/samples/sample-01-gyeoldam.html</span></div>
-          <div class="preview" data-src="sample-01-gyeoldam.html">
-            <iframe title="결담 사이트 미리보기" tabindex="-1" aria-hidden="true"></iframe>
-            <a class="veil" href="sample-01-gyeoldam.html" aria-label="결담 사이트 열기"></a>
-            <span class="tag-open">열어 보기 →</span>
-          </div>
+      <h1 id="heroTitle" data-reveal>다시 사는 집을,<br><em>다시 보게</em> 만드는 홈페이지.</h1>
+      <div class="hero-row" data-reveal>
+        <p class="lede">프리미엄 리모델링 스튜디오 「공간결」. 상담부터 준공까지 남는 기록을, 한 장씩 읽히는 홈페이지로 옮겼습니다. 브랜드 디렉션, UX·카피 설계, 프런트엔드 구현과 검수의 세 파트가 머리를 맞대고 만든 케이스 스터디 01입니다.</p>
+        <div class="hero-cta">
+          <a class="btn solid" href="sample-04-gonggangyeol.html">샘플 사이트 열기 <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn ghost" href="#views">설계 노트 보기 <span class="arr" aria-hidden="true">↓</span></a>
         </div>
-        <p class="hint"><b>실시간 미리보기</b> · 데스크톱 1440px 화면을 축소해 보여 드립니다</p>
       </div>
-    </div>
-  </section>
 
-  <!-- 02 세운테크 -->
-  <section class="show" aria-labelledby="s2">
-    <div class="wrap show-grid">
-      <div class="show-info">
-        <span class="idx">02 — 중소기업 · B2B 제조</span>
-        <span class="tier"><b>디럭스</b> 990,000원 · 다중 페이지</span>
-        <h2 id="s2">세운테크<small>SEWOON TECH · 산업용 센서 제조</small></h2>
-        <p class="desc">산업용 압력·유량·진동 센서 제조사. 첫 화면에 계측값 패널과 실시간 파형을 두어 기술력을 먼저 보여 주고, 제품 탭 전환·규격 표·견적 폼 검증·밝고 어두운 화면 전환까지 실제로 작동합니다.</p>
-        <ul class="chips">
-          <li>제품 탭 전환</li><li>계측값 패널</li><li>숫자 카운트업</li><li>견적 폼 검증</li><li>다크 · 라이트 전환</li><li>공정 타임라인</li>
-        </ul>
-        <a class="open-link" href="sample-02-sewoon.html">사이트 열기 <span class="arr" aria-hidden="true">→</span></a>
-      </div>
-      <div class="show-visual">
-        <div class="browser">
-          <div class="browser-bar"><i></i><i></i><i></i><span class="url">se5139.github.io/monoframe-studio/samples/sample-02-sewoon.html</span></div>
-          <div class="preview" data-src="sample-02-sewoon.html">
-            <iframe title="세운테크 사이트 미리보기" tabindex="-1" aria-hidden="true"></iframe>
-            <a class="veil" href="sample-02-sewoon.html" aria-label="세운테크 사이트 열기"></a>
-            <span class="tag-open">열어 보기 →</span>
-          </div>
+      <dl class="hero-meta" data-reveal>
+        <div><dt>클라이언트</dt><dd>「공간결」 — 서울·경기 아파트·상업공간 리모델링 스튜디오</dd></div>
+        <div><dt>구성</dt><dd>단일 페이지 · 8개 섹션</dd></div>
+        <div><dt>화면 폭</dt><dd>360 · 768 · 1280 · 1440 · 1920</dd></div>
+        <div><dt>작업 파트</dt><dd>브랜드 디렉션 · UX/카피 설계 · 프런트엔드 구현·검수</dd></div>
+      </dl>
+
+      <figure class="shot hero-shot" data-reveal>
+        <div class="chrome" aria-hidden="true">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span class="chrome-title">공간결 — 서울·경기 아파트·상업공간 리모델링</span>
+          <span class="chrome-tag">DESKTOP · 1440</span>
         </div>
-        <p class="hint"><b>실시간 미리보기</b> · 데스크톱 1440px 화면을 축소해 보여 드립니다</p>
-      </div>
+        <a class="shot-link" href="sample-04-gonggangyeol.html" aria-label="공간결 샘플 사이트 열기">
+          <img src="../assets/showcase/gg-desktop-hero.jpg" width="1440" height="900" alt="공간결 홈페이지 데스크톱 첫 화면 — 왼쪽에 ‘서울·경기 아파트, 공간결이 다시 사는 집으로 바꿉니다.’라는 제목, 오른쪽에 채광 좋은 거실 사진" fetchpriority="high" decoding="async">
+          <span class="open-tag" aria-hidden="true">샘플 사이트 열기 ↗</span>
+        </a>
+        <figcaption class="shot-cap"><span class="mono">01 — 데스크톱 첫 화면 · 1440px</span><a href="sample-04-gonggangyeol.html">샘플 사이트 열기 <span aria-hidden="true">↗</span></a></figcaption>
+      </figure>
     </div>
   </section>
 
-  <!-- 03 한빛에너지 -->
-  <section class="show" aria-labelledby="s3">
-    <div class="wrap show-grid">
-      <div class="show-info">
-        <span class="idx">03 — 대기업 · 에너지 · IR</span>
-        <span class="tier"><b>프리미엄</b> 2,400,000원 · 2개 언어</span>
-        <h2 id="s3">한빛에너지<small>HANBIT ENERGY · 에너지 그룹</small></h2>
-        <p class="desc">재생에너지·ESS·수소·전력중개를 운영하는 에너지 기업. 움직이는 발전 단지 일러스트 위에 사업 포트폴리오 필터, 탄소 감축 시뮬레이터, IR 문의 모달, 한국어·영어 전환을 한 구조에 담았습니다.</p>
-        <ul class="chips">
-          <li>포트폴리오 필터</li><li>탄소 감축 시뮬레이터</li><li>IR 문의 모달</li><li>KO · EN 전환</li><li>주가 스파크라인</li><li>ESG 지표 바</li>
-        </ul>
-        <a class="open-link" href="sample-03-hanbit.html">사이트 열기 <span class="arr" aria-hidden="true">→</span></a>
-      </div>
-      <div class="show-visual">
-        <div class="browser">
-          <div class="browser-bar"><i></i><i></i><i></i><span class="url">se5139.github.io/monoframe-studio/samples/sample-03-hanbit.html</span></div>
-          <div class="preview" data-src="sample-03-hanbit.html">
-            <iframe title="한빛에너지 사이트 미리보기" tabindex="-1" aria-hidden="true"></iframe>
-            <a class="veil" href="sample-03-hanbit.html" aria-label="한빛에너지 사이트 열기"></a>
-            <span class="tag-open">열어 보기 →</span>
-          </div>
-        </div>
-        <p class="hint"><b>실시간 미리보기</b> · 데스크톱 1440px 화면을 축소해 보여 드립니다</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 공통 기준 -->
-  <section class="std" aria-labelledby="stdTitle">
+  <!-- ===================== 01 프로젝트 ===================== -->
+  <section class="sec" id="case" aria-labelledby="caseTitle">
     <div class="wrap">
-      <p class="kicker">Common standards</p>
-      <h2 id="stdTitle">세 사이트에 똑같이 들어간 것</h2>
+      <p class="kicker" data-reveal><span class="k-no">01</span><span class="k-line" aria-hidden="true"></span>프로젝트</p>
+      <div class="sec-head-row" data-reveal>
+        <h2 id="caseTitle">좋은 집은,<br>과정이 보이면 더 믿음이 갑니다.</h2>
+        <p class="sec-lede">리모델링을 맡기는 일은 누구에게나 조심스럽습니다. 「공간결」은 그 조심스러움을 정면으로 다루는 스튜디오입니다. 상담·설계·시공·준공의 모든 공정을 사진으로 남기고, 견적을 항목별로 나누어 보여 줍니다. 홈페이지의 구조도 같은 순서를 따랐습니다.</p>
+      </div>
+
+      <div class="case-grid">
+        <div class="case-copy" data-reveal>
+          <p>첫 화면에서 “어떤 집을 만드는지”를 사진 한 컷으로 보여 주고, 이어지는 섹션마다 신뢰의 근거를 하나씩 쌓았습니다. 설계한 사람이 현장도 본다는 일하는 방식, 범위별로 나눈 공사 안내, 공정 사진이 순서대로 남은 시공 사례, 견적서를 읽는 법까지 — 말이 아니라 과정으로 보여 주도록 짰습니다.</p>
+          <p>문장은 과장 없이 담백하게 다듬었고, 화면은 여백을 남겨 도면처럼 정밀하게 잡았습니다. 마지막에는 물어보기 어려운 것을 묻기 쉬운 견적 문의 폼을 두어, 방문자가 망설임 없이 상담까지 이어지게 했습니다.</p>
+        </div>
+        <dl class="notes-table" data-reveal>
+          <div><dt>클라이언트</dt><dd>「공간결」 — 가상 브랜드 시안</dd></div>
+          <div><dt>업종</dt><dd>건축·인테리어 리모델링 (아파트 전체·부분·상업공간)</dd></div>
+          <div><dt>범위</dt><dd>정보 구조 · 카피 · 브랜드 무드 · 이미지 · 퍼블리싱 · 검수</dd></div>
+          <div><dt>구성</dt><dd>단일 페이지 · 8개 섹션</dd></div>
+          <div><dt>파일</dt><dd>정적 HTML · CSS · JavaScript — 파일 하나로 동작</dd></div>
+          <div><dt>이미지</dt><dd>공간 이미지 16컷 (데스크톱·모바일 크롭 포함)</dd></div>
+        </dl>
+      </div>
+
+      <div class="parts">
+        <div class="part" data-reveal>
+          <p class="p-no">PART 01</p>
+          <h3>브랜드 디렉션</h3>
+          <p>따뜻한 모노톤과 절제된 명조 활자, 여백의 리듬. 도면처럼 정밀하고 집처럼 온기가 있는 에디토리얼 무드를 잡았습니다.</p>
+        </div>
+        <div class="part" data-reveal>
+          <p class="p-no">PART 02</p>
+          <h3>UX · 카피 설계</h3>
+          <p>8개 섹션의 정보 구조와 화면 문안. 계약 전에 고객이 품을 질문을 먼저 꺼내 답하도록 순서를 짰습니다.</p>
+        </div>
+        <div class="part" data-reveal>
+          <p class="p-no">PART 03</p>
+          <h3>프런트엔드 구현 · 검수</h3>
+          <p>공간 이미지 16컷과 단일 HTML 퍼블리싱. 화면 폭별 표시, 키보드 조작, 문의 폼 동작을 브라우저에서 직접 검수했습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 02 화면 해부 ===================== -->
+  <section class="sec" id="views" aria-labelledby="viewsTitle" style="padding-bottom:0">
+    <div class="wrap">
+      <p class="kicker" data-reveal><span class="k-no">02</span><span class="k-line" aria-hidden="true"></span>화면 해부</p>
+      <div class="sec-head-row views-head" data-reveal>
+        <h2 id="viewsTitle">한 장의 첫 화면부터,<br>문의를 보내는 마지막 버튼까지.</h2>
+        <p class="sec-lede">「공간결」 홈페이지를 다섯 개의 화면으로 나누어 보았습니다. 각 화면에서 무엇을, 왜 그렇게 설계했는지 짧은 노트를 붙였습니다.</p>
+      </div>
+
+      <!-- VIEW 01 -->
+      <article class="view" id="view-01" data-reveal aria-labelledby="v1t">
+        <div class="view-head">
+          <span class="view-no">VIEW 01 — 데스크톱 첫 화면</span>
+          <h3 id="v1t">이름과 한 문장, 그리고 사진 한 컷.</h3>
+        </div>
+        <div class="view-grid">
+          <div class="view-media">
+            <figure class="shot">
+              <div class="chrome" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="chrome-title">공간결 — 첫 화면</span><span class="chrome-tag">1440 × 900</span></div>
+              <a class="shot-link" href="sample-04-gonggangyeol.html" aria-label="공간결 샘플 사이트 열기">
+                <img src="../assets/showcase/gg-desktop-hero.jpg" width="1440" height="900" alt="공간결 데스크톱 첫 화면 — 명조 제목과 거실 사진, 두 개의 버튼" loading="lazy" decoding="async">
+              </a>
+            </figure>
+          </div>
+          <div class="view-notes">
+            <p class="notes-label">설계 노트</p>
+            <ul>
+              <li>첫 문장에 업종과 지역, 일하는 방식을 모두 담았습니다 — <b>“서울·경기 아파트, 공간결이 다시 사는 집으로 바꿉니다.”</b></li>
+              <li>실사풍 거실 사진 한 컷으로 ‘어떤 집을 만드는지’를 말보다 먼저 보여 줍니다.</li>
+              <li>버튼은 두 개만. 검정으로 채운 <b>견적 받아보기</b>와 윤곽선 <b>시공 사례 보기</b>로 다음 행동을 나눴습니다.</li>
+              <li>오른쪽 아래 ‘01 — 08’ 인덱스와 스크롤 안내로, 여덟 개 섹션이 이어진다는 것을 알려 줍니다.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- VIEW 02 -->
+      <article class="view" id="view-02" data-reveal aria-labelledby="v2t">
+        <div class="view-head">
+          <span class="view-no">VIEW 02 — 모바일 390px</span>
+          <h3 id="v2t">같은 내용, 다른 밀도.</h3>
+        </div>
+        <div class="view-grid flip">
+          <div class="view-media">
+            <div class="phones">
+              <figure class="phone">
+                <div class="device"><img src="../assets/showcase/gg-mobile-hero.jpg" width="780" height="1688" alt="공간결 모바일 첫 화면 — 세 줄 제목과 세로형 거실 사진, 하단 버튼 두 개" loading="lazy" decoding="async"></div>
+                <figcaption><b>MOBILE 01</b>첫 화면</figcaption>
+              </figure>
+              <figure class="phone">
+                <div class="device"><img src="../assets/showcase/gg-mobile-cases.jpg" width="780" height="1688" alt="공간결 모바일 시공 사례 화면 — 분류 필터와 사례 카드, 하단 고정 견적 버튼" loading="lazy" decoding="async"></div>
+                <figcaption><b>MOBILE 02</b>시공 사례</figcaption>
+              </figure>
+            </div>
+            <p class="phone-cap">390 × 844 화면 기준</p>
+          </div>
+          <div class="view-notes">
+            <p class="notes-label">설계 노트</p>
+            <ul>
+              <li>390px 화면 폭에서 제목은 세 줄, 본문은 세 줄로 다시 접었습니다. 활자 크기와 줄 간격은 그대로 유지했습니다.</li>
+              <li>히어로 사진은 <b>4:5 세로 크롭</b>으로 교체 — 같은 사진을 다른 프레임에 담았습니다.</li>
+              <li>스크롤을 내리면 하단에 고정 CTA <b>‘우리 집 견적 받아보기’</b>가 따라붙습니다.</li>
+              <li>메뉴는 햄버거 패널로 접히고, 좌우 배치는 1열로, 표는 카드로 자연스럽게 바뀝니다.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- VIEW 03 -->
+      <article class="view" id="view-03" data-reveal aria-labelledby="v3t">
+        <div class="view-head">
+          <span class="view-no">VIEW 03 — 시공 사례 · 라이트박스</span>
+          <h3 id="v3t">사진을 누르면, 공정이 순서대로 열립니다.</h3>
+        </div>
+        <div class="view-grid">
+          <div class="view-media">
+            <div class="stack">
+              <figure class="shot main">
+                <div class="chrome" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="chrome-title">공간결 — 시공 사례</span><span class="chrome-tag">1440 × 900</span></div>
+                <span class="shot-link">
+                  <img src="../assets/showcase/gg-cases.jpg" width="1440" height="900" alt="공간결 시공 사례 섹션 — 전체·아파트 전체·부분 리모델링·상업공간 필터와 세 개의 사례 카드" loading="lazy" decoding="async">
+                </span>
+              </figure>
+              <figure class="shot inset">
+                <div class="chrome" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="chrome-title">라이트박스 — 공사 전 · 공정 중 · 준공</span></div>
+                <span class="shot-link">
+                  <img src="../assets/showcase/gg-lightbox.jpg" width="1440" height="900" alt="열린 라이트박스 — 판교 단지 42평 전체 리모델링의 준공 사진과 요청 사항·설계 포인트, 하단 썸네일 세 컷" loading="lazy" decoding="async">
+                </span>
+              </figure>
+            </div>
+            <p class="shot-cap"><span class="mono">시공 사례 그리드 → 라이트박스</span><span>두 화면 모두 실제 샘플 화면 캡처</span></p>
+          </div>
+          <div class="view-notes">
+            <p class="notes-label">설계 노트</p>
+            <ul>
+              <li>분류 필터 4종(전체 · 아파트 전체 · 부분 리모델링 · 상업공간). 고르면 해당 사례만 남고 사례 개수가 함께 바뀝니다.</li>
+              <li>카드를 누르면 라이트박스가 열려 <b>공사 전 · 공정 중 · 준공</b> 세 컷을 크게 보여 줍니다.</li>
+              <li>좌우 버튼, 키보드 ← →, 손가락 스와이프로 사진을 넘기고 <b>Esc</b>로 닫습니다. 닫으면 열기 전 버튼으로 포커스가 돌아옵니다.</li>
+              <li>카드마다 ‘요청 사항’과 ‘설계 포인트’를 나란히 두어, 사진 뒤의 생각까지 읽히게 했습니다.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- VIEW 04 (dark band) -->
+    <div class="band-dark">
+      <div class="wrap">
+        <article class="view" id="view-04" data-reveal aria-labelledby="v4t">
+          <div class="view-head">
+            <span class="view-no">VIEW 04 — 진행 프로세스</span>
+            <h3 id="v4t">상담에서 준공까지, 단계마다 남는 기록.</h3>
+          </div>
+          <div class="view-grid">
+            <div class="view-media">
+              <figure class="shot">
+                <div class="chrome" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="chrome-title">공간결 — 진행 순서</span><span class="chrome-tag">1440 × 900</span></div>
+                <span class="shot-link">
+                  <img src="../assets/showcase/gg-process.jpg" width="1440" height="900" alt="공간결 진행 순서 섹션 — 다크 배경에 왼쪽 고정 제목과 오른쪽 일곱 단계 목록, 스크롤 진행선" loading="lazy" decoding="async">
+                </span>
+              </figure>
+            </div>
+            <div class="view-notes">
+              <p class="notes-label">설계 노트</p>
+              <ul>
+                <li>다크 섹션으로 리듬을 바꿨습니다. 긴 페이지를 읽는 눈이 한 번 쉬어 가는 지점입니다.</li>
+                <li>상담·현장 실측부터 인도·하자 접수까지 <b>7단계</b>. 데스크톱에서는 왼쪽 제목이 고정되고, 오른쪽 단계가 스크롤에 따라 진행선을 채웁니다.</li>
+                <li>각 단계 옆에는 <b>‘남는 기록’</b> 태그를 붙여 무엇을 받아 볼 수 있는지 분명히 했습니다.</li>
+                <li>모바일에서는 고정 대신 세로 목록으로 바뀌어 순서대로 읽힙니다.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <!-- VIEW 05 -->
+      <article class="view" id="view-05" data-reveal aria-labelledby="v5t">
+        <div class="view-head">
+          <span class="view-no">VIEW 05 — 견적 문의 폼</span>
+          <h3 id="v5t">물어보기 어려운 것을, 묻기 쉽게.</h3>
+        </div>
+        <div class="view-grid flip">
+          <div class="view-media">
+            <figure class="shot">
+              <div class="chrome" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="chrome-title">공간결 — 견적 문의</span><span class="chrome-tag">1440 × 900</span></div>
+              <span class="shot-link">
+                <img src="../assets/showcase/gg-contact.jpg" width="1440" height="900" alt="공간결 견적 문의 섹션 — 왼쪽 안내 문구와 오른쪽 견적 문의서 입력 폼" loading="lazy" decoding="async">
+              </span>
+            </figure>
+          </div>
+          <div class="view-notes">
+            <p class="notes-label">설계 노트</p>
+            <ul>
+              <li>입력 항목은 여덟 개. 이름 · 연락처 · 공사 대상 · 단지명·평형 · 지역 · 희망 시기 · 요청 사항, 그리고 동의 체크 하나입니다.</li>
+              <li>빠진 항목은 그 자리에서 한국어로 알려 주고, 처음 어긋난 칸으로 포커스를 옮깁니다.</li>
+              <li>보내는 동안 버튼은 잠기고 <b>‘보내는 중’</b>으로 바뀝니다. 접수가 끝나면 완료 패널로 바뀌어 같은 요청이 두 번 가지 않습니다.</li>
+              <li>개인정보 수집 항목·목적·보관 기간은 접어 두어 필요할 때만 펼쳐 읽게 했습니다. (샘플 시안이므로 실제로 전송되지는 않습니다.)</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <p class="disclaimer" data-reveal>각 샘플은 제작 역량을 보여 드리기 위한 가상 브랜드 시안입니다.</p>
+    </div>
+  </section>
+
+  <!-- ===================== 03 제작 기준 ===================== -->
+  <section class="sec" id="standards" aria-labelledby="stdTitle">
+    <div class="wrap">
+      <p class="kicker" data-reveal><span class="k-no">03</span><span class="k-line" aria-hidden="true"></span>제작 기준</p>
+      <div class="sec-head-row" data-reveal>
+        <h2 id="stdTitle">화려함보다,<br>오래 쓰는 기준.</h2>
+        <p class="sec-lede">어떤 업종이든 같은 기준으로 만듭니다. 보여 주는 방식은 달라도, 바탕이 되는 네 가지는 같습니다.</p>
+      </div>
       <div class="std-grid">
-        <div><b>01 / RESPONSIVE</b><h3>네 폭에서 확인</h3><p>360 · 768 · 1280 · 1920. 표는 카드로, 좌우 배치는 1열로 자연스럽게 바뀝니다.</p></div>
-        <div><b>02 / ACCESSIBILITY</b><h3>키보드로 끝까지</h3><p>본문 건너뛰기, 포커스 표시, 탭·아코디언 키보드 조작, 모션 최소화 설정을 따릅니다.</p></div>
-        <div><b>03 / STRUCTURED DATA</b><h3>검색이 읽는 구조</h3><p>시맨틱 마크업, 제목·설명·공유 미리보기, JSON-LD 구조화 데이터를 넣었습니다.</p></div>
-        <div><b>04 / ZERO REQUESTS</b><h3>외부 요청 0</h3><p>폰트·이미지·라이브러리 모두 파일 안에 있습니다. 파일 하나만 열면 그대로 동작합니다.</p></div>
+        <div class="std" data-reveal>
+          <p class="s-no">01</p>
+          <h3>반응형</h3>
+          <p>작은 화면부터 넓은 화면까지 같은 내용이 다른 밀도로 읽힙니다. 360 · 768 · 1280 · 1440 · 1920 폭에서 표시를 확인합니다.</p>
+        </div>
+        <div class="std" data-reveal>
+          <p class="s-no">02</p>
+          <h3>가독성 · 접근성</h3>
+          <p>본문 대비와 줄 간격, 키보드만으로 끝까지 조작, 포커스 표시, 모션 최소화 설정을 기본으로 점검합니다.</p>
+        </div>
+        <div class="std" data-reveal>
+          <p class="s-no">03</p>
+          <h3>문구 · 구조 설계</h3>
+          <p>첫 화면의 한 문장부터 사례 · 프로세스 · 문의까지, 방문자가 궁금해하는 순서대로 섹션을 배치하고 문안을 씁니다.</p>
+        </div>
+        <div class="std" data-reveal>
+          <p class="s-no">04</p>
+          <h3>납품 후 수정 기준</h3>
+          <p>납품 후 표기 오류와 동작 오류의 수정 범위 · 기간은 착수 전 계약서에 적은 대로 진행합니다. 범위 밖 변경은 별도 견적으로 안내합니다.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <footer>
+  <!-- ===================== 04 진행 순서 (dark) ===================== -->
+  <section class="flow" id="flow" aria-labelledby="flowTitle">
     <div class="wrap">
-      <div class="row">
-        <span>MONOFRAME STUDIO · 홈페이지 샘플 3종</span>
-        <span>결담 · 세운테크 · 한빛에너지</span>
+      <p class="kicker" data-reveal><span class="k-no">04</span><span class="k-line" aria-hidden="true"></span>진행 순서</p>
+      <div class="sec-head-row" data-reveal>
+        <h2 id="flowTitle">네 단계로,<br>미리 정해 놓고 시작합니다.</h2>
+        <p class="sec-lede">무엇을 어떤 순서로, 어디까지 확인받는지 처음에 정리합니다. 단계마다 결과를 문서와 화면으로 남깁니다.</p>
       </div>
-      <p>세 사이트는 포트폴리오용으로 만든 가상 브랜드입니다. 실존하는 가게·회사가 아니며, 가격·실적·인증·주가·수치는 모두 구성 예시입니다.</p>
+      <ol class="steps">
+        <li class="step" data-reveal>
+          <p class="st-no">01</p>
+          <h3>요구 파악</h3>
+          <p>업종과 고객, 꼭 담아야 할 내용과 참고 사이트를 듣고 정리합니다.</p>
+        </li>
+        <li class="step" data-reveal>
+          <p class="st-no">02</p>
+          <h3>구조 · 카피 설계</h3>
+          <p>섹션 순서와 문안을 잡고, 화면 구성안으로 먼저 확인받습니다.</p>
+        </li>
+        <li class="step" data-reveal>
+          <p class="st-no">03</p>
+          <h3>디자인 · 개발</h3>
+          <p>브랜드 무드에 맞춘 화면 디자인과 퍼블리싱을 진행합니다.</p>
+        </li>
+        <li class="step" data-reveal>
+          <p class="st-no">04</p>
+          <h3>검수 · 납품</h3>
+          <p>화면 폭별 표시와 키보드 조작, 문의 폼 동작을 검수한 뒤 소스 파일과 안내 문서를 넘겨드립니다.</p>
+        </li>
+      </ol>
+      <p class="flow-note" data-reveal>브랜드 디렉션 · UX/카피 설계 · 프런트엔드 구현·검수의 세 파트가 단계마다 결과를 함께 확인합니다.</p>
     </div>
-  </footer>
+  </section>
+
 </main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-foot" id="siteFoot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="3.5" y="3.5" width="25" height="25" fill="none" stroke="#F7F3EB" stroke-width="1.6"/><rect x="9.5" y="9.5" width="13" height="13" fill="none" stroke="#F7F3EB" stroke-width="1.6"/><rect x="22.5" y="22.5" width="6" height="6" fill="#B08D57"/></svg>
+        <span><b>모노프레임 웹스튜디오</b><small>MONOFRAME WEB STUDIO</small></span>
+      </div>
+      <p class="foot-tag">업종의 결을 읽고, 오래 쓰는 홈페이지를 만듭니다. 브랜드 디렉션 · UX/카피 설계 · 프런트엔드 구현·검수의 세 파트가 함께 작업합니다.</p>
+    </div>
+    <p class="foot-note">각 샘플은 제작 역량을 보여 드리기 위한 가상 브랜드 시안입니다. 「공간결」의 이름·사례·수치는 모두 예시이며, 실존하는 가게·회사·시공 사례가 아닙니다.</p>
+    <div class="foot-bottom">
+      <span>© 2026 모노프레임 웹스튜디오 — CASE STUDY 01 「공간결」</span>
+      <span class="foot-links"><a href="sample-04-gonggangyeol.html">샘플 사이트 열기 ↗</a><a href="#top">맨 위로 ↑</a></span>
+    </div>
+  </div>
+</footer>
 
 <script>
 (function(){
-  var head = document.querySelector('header.site');
-  addEventListener('scroll', function(){ head.classList.toggle('stuck', window.scrollY > 8); }, {passive:true});
+  var head = document.getElementById('siteHead');
+  function onScroll(){ head.classList.toggle('scrolled', window.scrollY > 6); }
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
 
-  var previews = Array.prototype.slice.call(document.querySelectorAll('.preview'));
-  function fit(){
-    previews.forEach(function(p){
-      var f = p.querySelector('iframe');
-      var w = p.clientWidth || p.parentElement.clientWidth;
-      var s = w / 1440;
-      p.style.height = Math.round(1120 * s) + 'px';
-      if(f) f.style.transform = 'scale(' + s + ')';
-    });
+  var items = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(function(el){ el.classList.add('in'); });
+    return;
   }
-  addEventListener('resize', fit); fit();
-
-  function load(p){
-    var f = p.querySelector('iframe');
-    if(f && !f.src){ f.src = p.dataset.src; }
-  }
-  if('IntersectionObserver' in window){
-    previews.forEach(function(p){
-      var io = new IntersectionObserver(function(entries){
-        entries.forEach(function(en){ if(en.isIntersecting){ load(p); io.disconnect(); } });
-      }, {rootMargin:'300px'});
-      io.observe(p);
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
     });
-  } else { previews.forEach(load); }
+  }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+  items.forEach(function(el){ io.observe(el); });
 })();
 </script>
 </body>
