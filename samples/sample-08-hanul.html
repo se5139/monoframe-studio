@@ -1,0 +1,1881 @@
+<!DOCTYPE html>
+<html lang="ko" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한울문화재단 — 지역 문화사업 공모·지원 안내 (샘플 시안)</title>
+<meta name="description" content="지역 문화사업 공모·지원 안내를 위한 공공기관형 홈페이지 샘플 시안. 사업 공고, 자료실, 기관 안내·조직, 정보공개·고객참여를 한곳에 모은 「한울문화재단」 가상 기관 시안입니다.">
+<meta name="theme-color" content="#1F3A5F">
+<meta property="og:title" content="한울문화재단 — 지역 문화사업 공모·지원 안내 (샘플 시안)">
+<meta property="og:description" content="공고 일정, 신청 자격, 제출 서류를 사업별로 모았습니다. 본 페이지는 샘플 시안이며 「한울문화재단」은 가상 기관입니다.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../assets/hanul/hero-main.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%231F3A5F'/%3E%3Ccircle cx='20' cy='16.5' r='6' fill='%23FFFFFF'/%3E%3Cpath d='M8 25c4-2.6 8-2.6 12 0s8 2.6 12 0' fill='none' stroke='%237FB7F5' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M8 30c4-2.6 8-2.6 12 0s8 2.6 12 0' fill='none' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round' opacity='.55'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap">
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"한울문화재단","alternateName":"HANUL CULTURAL FOUNDATION","description":"지역 문화사업 공모·지원 안내를 위한 공공기관형 홈페이지 샘플 시안. 「한울문화재단」은 가상 기관이며 실제 공공기관·정부와 무관합니다.","areaServed":"대한민국","disambiguatingDescription":"포트폴리오용 가상 기관 샘플 시안"}
+</script>
+<style>
+  :root{
+    --max:1240px; --pad:clamp(20px,4.4vw,44px); --head-h:72px;
+    --bg:#FFFFFF; --tint:#F2F7FD; --tint-2:#E6F1FD; --card:#FFFFFF;
+    --ink:#16202E; --ink-2:#2A394D; --sub:#4A5A70; --mut:#5A6B82;
+    --line:#D5E0EE; --line-2:#E6EDF6;
+    --brand:#0476E0; --brand-ink:#0357A6; --navy:#1F3A5F; --navy-2:#162C49; --sky:#9CC9FF; --hl:#D6E8FC;
+    --open:#0357A6; --soon-bg:#E6F1FD; --done-bg:#E9EDF2; --done-ink:#3D4A5C;
+    --err:#A4261D; --err-bg:#FDECEA;
+    --focus:#0357A6; --focus-light:#9CC9FF;
+    --sans:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    --head:"Noto Sans KR","Pretendard Variable","Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    --ease:cubic-bezier(.22,.61,.36,1);
+  }
+  @media (max-width:960px){ :root{ --head-h:62px; } }
+
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head-h) + 16px);-webkit-text-size-adjust:100%}
+  html.menu-open, html.dlg-open{overflow:hidden}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.72;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+  ::selection{background:var(--navy);color:#fff}
+  img,svg{max-width:100%;display:block}
+  img{height:auto}
+  a{color:inherit;text-decoration:none}
+  button,input,select,textarea{font:inherit;color:inherit}
+  button{background:none;border:0;padding:0;cursor:pointer}
+  [hidden]{display:none !important}
+  :focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
+  .notice-bar :focus-visible, .site-foot :focus-visible, .m-menu :focus-visible{outline-color:var(--focus-light)}
+  .sr-only{position:absolute !important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .skip{position:absolute;left:-9999px;top:0;z-index:300;background:var(--navy);color:#fff;padding:.75rem 1.15rem;font-size:.9rem;font-weight:700;border-radius:0 0 8px 0}
+  .skip:focus{left:0;top:0}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding-inline:var(--pad)}
+  h1,h2,h3,h4{font-family:var(--head);font-weight:700;letter-spacing:-.03em;line-height:1.32;margin:0;text-wrap:balance}
+  p{margin:0}
+  .no-js .js-only{display:none !important}
+
+  /* ---------- shared ---------- */
+  .label{display:inline-flex;align-items:center;gap:.6rem;font-size:.8rem;font-weight:700;letter-spacing:.02em;color:var(--brand-ink);margin:0 0 1rem;line-height:1.4}
+  .label::before{content:"";flex:none;width:22px;height:2px;background:var(--brand)}
+  .label .num{font-family:var(--head);font-weight:800;letter-spacing:.06em;color:var(--brand-ink)}
+  .h2{font-size:clamp(1.6rem,2.35vw + .65rem,2.55rem);line-height:1.32;letter-spacing:-.035em;color:var(--ink)}
+  .lede{color:var(--sub);font-size:clamp(.96rem,1vw,1.04rem);line-height:1.85;max-width:36em}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:52px;padding:0 1.35rem;border-radius:8px;background:var(--navy);color:#fff;font-size:.95rem;font-weight:700;letter-spacing:-.01em;line-height:1.3;border:1.5px solid var(--navy);transition:background .2s,border-color .2s,transform .2s}
+  .btn:hover{background:var(--navy-2);border-color:var(--navy-2)}
+  .btn.ghost{background:#fff;color:var(--navy)}
+  .btn.ghost:hover{background:var(--tint);border-color:var(--navy)}
+  .btn .arr{transition:transform .3s var(--ease)}
+  .btn:hover .arr{transform:translateX(3px)}
+  .btn[disabled]{opacity:.62;cursor:not-allowed}
+  .link-btn{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;font-size:.9rem;font-weight:700;color:var(--brand-ink);background:none;cursor:pointer;padding:0;line-height:1.4;text-align:left}
+  .link-btn:hover{text-decoration:underline;text-underline-offset:4px}
+  .link-btn .arr{transition:transform .3s var(--ease)}
+  .link-btn:hover .arr{transform:translateX(4px)}
+
+  /* ---------- notice bar ---------- */
+  .notice-bar{background:var(--navy);color:#fff;font-size:.84rem;line-height:1.55}
+  .nb-in{display:flex;align-items:center;gap:.7rem;padding-top:.62rem;padding-bottom:.62rem}
+  .nb-tag{flex:none;background:#fff;color:var(--navy);font-weight:800;font-size:.72rem;padding:.14rem .5rem;border-radius:4px;letter-spacing:.02em;line-height:1.4}
+  .notice-bar p{margin:0;color:#fff}
+  @media (max-width:560px){ .nb-in{align-items:flex-start} .nb-tag{margin-top:.12rem} }
+
+  /* ---------- header ---------- */
+  .site-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+  .site-head.scrolled{box-shadow:0 10px 30px -24px rgba(22,44,79,.5)}
+  .head-in{display:flex;align-items:center;gap:clamp(14px,2.6vw,36px);height:var(--head-h)}
+  .brand{display:flex;align-items:center;gap:.65rem;flex:none}
+  .emblem{width:36px;height:36px;flex:none}
+  .brand .wm{font-family:var(--head);font-weight:700;font-size:1.1rem;letter-spacing:-.025em;color:var(--navy);line-height:1.12;white-space:nowrap;display:block}
+  .brand .en{font-size:.56rem;letter-spacing:.11em;color:var(--mut);font-weight:700;display:block;margin-top:.16rem;white-space:nowrap}
+  .nav{display:flex;align-items:center;gap:clamp(0px,.8vw,8px);margin-left:auto}
+  .nav a{position:relative;display:inline-flex;align-items:center;height:44px;padding:0 clamp(8px,1vw,14px);font-size:.93rem;font-weight:600;color:var(--ink-2);white-space:nowrap;border-radius:6px;transition:color .2s,background .2s}
+  .nav a:hover{color:var(--navy);background:var(--tint)}
+  .nav a::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:2px;background:var(--brand);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+  .nav a:hover::after,.nav a:focus-visible::after{transform:scaleX(1)}
+  .head-right{display:flex;align-items:center;gap:.5rem;flex:none}
+  .sample-tag{font-size:.7rem;font-weight:700;letter-spacing:.03em;color:var(--brand-ink);background:var(--tint-2);border:1px solid #B9D6F7;padding:.3rem .55rem;border-radius:4px;white-space:nowrap;line-height:1.4}
+  .head-cta{display:inline-flex;align-items:center;min-height:42px;padding:0 1rem;background:var(--navy);color:#fff;font-size:.86rem;font-weight:700;border-radius:6px;white-space:nowrap}
+  .head-cta:hover{background:var(--navy-2)}
+  .menu-btn{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:8px;align-items:center;justify-content:center;flex-direction:column;gap:5px;flex:none}
+  .menu-btn span{display:block;width:20px;height:2px;background:var(--navy);border-radius:2px;transition:transform .3s,opacity .3s}
+  html.menu-open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  html.menu-open .menu-btn span:nth-child(2){opacity:0}
+  html.menu-open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .scroll-line{position:absolute;left:0;right:0;bottom:-1px;height:2px;overflow:hidden;pointer-events:none}
+  .scroll-line b{display:block;height:100%;width:100%;background:var(--brand);transform:scaleX(0);transform-origin:left}
+  @media (max-width:1140px){ .sample-tag{display:none} }
+  @media (max-width:960px){
+    .nav{display:none}
+    .head-cta{display:none}
+    .menu-btn{display:inline-flex}
+    .head-right{margin-left:auto}
+  }
+  @media (max-width:420px){ .brand .en{display:none} }
+
+  /* ---------- mobile menu ---------- */
+  .m-menu{position:fixed;inset:0;z-index:95;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:calc(var(--head-h) + 22px + env(safe-area-inset-top,0px)) 20px calc(24px + env(safe-area-inset-bottom,0px));opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .3s,transform .3s,visibility .3s;overflow:auto}
+  html.menu-open .m-menu{opacity:1;visibility:visible;transform:none}
+  .m-menu nav{display:grid;gap:0}
+  .m-menu nav a{display:flex;align-items:center;gap:.8rem;min-height:56px;padding:.4rem .2rem;font-family:var(--head);font-weight:700;font-size:1.16rem;color:#fff;border-bottom:1px solid rgba(255,255,255,.16);letter-spacing:-.01em}
+  .m-menu nav a span{font-family:var(--sans);font-size:.74rem;font-weight:700;color:var(--sky);letter-spacing:.06em;min-width:22px}
+  .m-menu-foot{display:grid;gap:.8rem;padding-top:1.2rem}
+  .m-menu-foot .btn{justify-content:center;background:#fff;color:var(--navy);border-color:#fff}
+  .m-menu-foot .btn:hover{background:#E6F1FD}
+  .m-menu-foot p{font-size:.78rem;color:#B4C8E2;line-height:1.7;margin:0}
+  @media (min-width:961px){ .m-menu{display:none} }
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;background:linear-gradient(180deg,#F4F9FF 0%,#FFFFFF 72%);overflow:hidden}
+  .hero::before{content:"";position:absolute;right:-140px;top:-180px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(4,118,224,.11),rgba(4,118,224,0) 70%);pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);gap:clamp(26px,4.6vw,60px);align-items:center;padding-top:clamp(38px,5vw,72px);padding-bottom:clamp(40px,4.6vw,64px);position:relative}
+  .hero-copy .label{margin-bottom:1.05rem}
+  .hero h1{font-size:clamp(1.82rem,3.15vw + 1rem,3.25rem);line-height:1.28;letter-spacing:-.038em;color:var(--ink);margin:0}
+  .hero h1 .hl{color:var(--navy);background:linear-gradient(180deg,transparent 55%,var(--hl) 55%,var(--hl) 93%,transparent 93%);padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .hero-sub{margin-top:1.1rem;font-size:clamp(.98rem,1.1vw,1.08rem);line-height:1.85;color:var(--sub);max-width:33em}
+  .hero-trust{display:flex;align-items:flex-start;gap:.6rem;margin-top:1.2rem;padding:.8rem 1rem;background:var(--tint);border-left:3px solid var(--brand);border-radius:0 8px 8px 0;color:var(--navy);font-weight:600;font-size:.94rem;line-height:1.65;max-width:33em}
+  .hero-trust svg{flex:none;width:20px;height:20px;margin-top:.16rem;color:var(--brand-ink)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.45rem}
+  .hero-meta{list-style:none;display:flex;flex-wrap:wrap;gap:.45rem .5rem;padding:0;margin:1.4rem 0 0}
+  .hero-meta li{display:inline-flex;align-items:center;gap:.35rem;font-size:.8rem;font-weight:600;color:var(--sub);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;line-height:1.4}
+  .hero-meta li b{color:var(--brand-ink);font-weight:700}
+  .hero-fig{position:relative;margin:0;display:flex;flex-direction:column}
+  .hero-frame{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:0 34px 60px -44px rgba(22,44,79,.55)}
+  .hero-frame-bar{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.18rem .35rem .62rem;font-size:.72rem;color:var(--sub);line-height:1.4}
+  .hero-frame-bar b{font-weight:700;color:var(--navy);letter-spacing:-.01em;font-size:.74rem}
+  .hero-frame-bar span{letter-spacing:.08em;font-size:.64rem;font-weight:700;color:var(--mut);white-space:nowrap}
+  .hf-media{border-radius:9px;overflow:hidden;background:var(--tint)}
+  .hf-media img{width:100%;height:auto;aspect-ratio:1344/756;object-fit:cover;display:block}
+  .hero-chip{position:absolute;left:-14px;bottom:46px;display:flex;align-items:center;gap:.65rem;background:var(--navy);color:#fff;padding:.7rem .95rem;border-radius:10px;box-shadow:0 20px 34px -20px rgba(22,44,79,.6)}
+  .hero-chip .hc-num{font-family:var(--head);font-weight:800;font-size:.8rem;letter-spacing:.05em;background:#fff;color:var(--brand-ink);padding:.3rem .5rem;border-radius:6px;line-height:1.15}
+  .hero-chip .hc-txt{font-size:.72rem;color:#DCE8F7;line-height:1.4;display:flex;flex-direction:column}
+  .hero-chip .hc-txt b{color:#fff;font-weight:700;font-size:.9rem;letter-spacing:-.01em}
+  .hero-fig figcaption{margin-top:.7rem;font-size:.78rem;color:var(--mut);line-height:1.65;padding:0 .15rem}
+  .hero-fig figcaption b{color:var(--ink-2);font-weight:700;margin-right:.45rem;font-size:.7rem;letter-spacing:.03em;border:1px solid var(--line);padding:.12rem .4rem;border-radius:4px;background:#fff}
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:30px}
+    .hero-fig{order:2}
+  }
+  @media (max-width:760px){
+    .hf-media img{aspect-ratio:864/1152}
+    .hero-chip{position:static;align-self:flex-start;margin-top:.8rem}
+  }
+
+  /* ---------- quick links ---------- */
+  .quick{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .quick-in{padding:1.1rem 0 1.3rem}
+  .quick-label{font-size:.76rem;font-weight:700;letter-spacing:.1em;color:var(--mut);margin:0 0 .6rem}
+  .quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+  .q-card{display:flex;align-items:center;gap:.75rem;padding:.85rem 1rem;border:1px solid var(--line);border-radius:10px;background:#fff;min-height:72px;transition:border-color .25s,background .25s,transform .25s}
+  .q-card:hover{border-color:#9CC9FF;background:var(--tint);transform:translateY(-2px)}
+  .q-ic{flex:none;width:40px;height:40px;border-radius:9px;background:var(--tint-2);color:var(--brand-ink);display:flex;align-items:center;justify-content:center}
+  .q-ic svg{width:22px;height:22px}
+  .q-tx{display:flex;flex-direction:column;line-height:1.4;min-width:0}
+  .q-tx b{font-family:var(--head);font-weight:700;font-size:.95rem;color:var(--ink);letter-spacing:-.01em}
+  .q-tx span{font-size:.77rem;color:var(--sub)}
+  .q-arr{margin-left:auto;color:var(--brand-ink);font-weight:700;font-size:1rem;flex:none}
+  @media (max-width:900px){ .quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (max-width:560px){ .quick-grid{grid-template-columns:1fr} .q-card{min-height:64px} }
+
+  /* ---------- sections ---------- */
+  .sec{padding:clamp(58px,7.2vw,104px) 0;position:relative}
+  .sec-tint{background:var(--tint)}
+  .sec-white{background:#fff}
+  .sec-head{margin-bottom:clamp(26px,3.4vw,42px)}
+  .sec-head .label{margin-bottom:.85rem}
+  .sec-head-row{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(14px,4vw,54px);align-items:end}
+  @media (max-width:860px){ .sec-head-row{grid-template-columns:1fr;align-items:start;gap:.85rem} }
+
+  /* ---------- 01 programs ---------- */
+  .prog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.2vw,24px)}
+  .prog-card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .3s,border-color .3s,transform .3s}
+  .prog-card:hover{border-color:#A8CDF7;box-shadow:0 28px 50px -38px rgba(22,44,79,.45);transform:translateY(-3px)}
+  .prog-fig{position:relative;margin:0;background:var(--tint)}
+  .prog-fig img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+  .prog-tag{position:absolute;left:14px;top:14px;background:rgba(255,255,255,.97);color:var(--navy);font-size:.74rem;font-weight:700;letter-spacing:.02em;padding:.3rem .6rem;border-radius:6px;line-height:1.3;border:1px solid rgba(31,58,95,.14)}
+  .prog-body{padding:clamp(18px,2.2vw,26px);display:flex;flex-direction:column;flex:1}
+  .prog-body h3{font-size:clamp(1.13rem,1.45vw,1.32rem);letter-spacing:-.025em;color:var(--ink);margin:0 0 .55rem;line-height:1.4}
+  .prog-p{font-size:.92rem;color:var(--sub);line-height:1.8;margin:0}
+  .prog-dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem .8rem;margin:1rem 0 0;padding-top:.9rem;border-top:1px solid var(--line-2);font-size:.85rem}
+  .prog-dl dt{font-weight:700;color:var(--mut);font-size:.78rem;padding-top:.1rem;white-space:nowrap}
+  .prog-dl dd{margin:0;color:var(--ink-2);line-height:1.55}
+  .prog-foot{margin-top:auto;padding-top:1rem}
+  .prog-note{margin-top:1.1rem;font-size:.8rem;color:var(--mut);line-height:1.7}
+  @media (max-width:720px){ .prog-grid{grid-template-columns:1fr} }
+
+  /* ---------- 02 board ---------- */
+  .board-panel{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 50px -44px rgba(22,44,79,.4);padding:clamp(16px,2.2vw,26px)}
+  .board-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem;margin-bottom:.85rem}
+  .filter-group{display:flex;flex-wrap:wrap;gap:.4rem}
+  .filter-btn{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:0 .9rem;border:1px solid #7A8EA6;border-radius:999px;background:#fff;font-size:.85rem;font-weight:600;color:var(--ink-2);transition:background .2s,border-color .2s,color .2s;white-space:nowrap}
+  .filter-btn:hover{border-color:#9CC9FF;background:var(--tint)}
+  .filter-btn[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  .filter-btn .f-n{font-size:.75rem;font-weight:700;background:var(--tint);color:var(--brand-ink);border-radius:999px;padding:.05rem .42rem;line-height:1.35}
+  .filter-btn[aria-pressed="true"] .f-n{background:#fff;color:var(--navy)}
+  .board-search{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+  .board-search input[type="search"]{width:clamp(180px,21vw,250px);height:44px;border:1px solid #7A8EA6;border-radius:8px;padding:0 .85rem;font-size:.87rem;color:var(--ink);background:#fff;line-height:1.4;transition:border-color .2s}
+  .board-search input[type="search"]::placeholder{color:var(--mut);opacity:1}
+  .board-search select{height:44px;border:1px solid #7A8EA6;border-radius:8px;padding:0 2.2rem 0 .8rem;font-size:.87rem;color:var(--ink);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231F3A5F' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right .75rem center;-webkit-appearance:none;appearance:none}
+  .board-search input:focus-visible,.board-search select:focus-visible{border-color:var(--focus)}
+  .bs-submit{min-height:44px;padding:0 1.05rem;border-radius:8px;background:var(--navy);color:#fff;font-weight:700;font-size:.86rem;white-space:nowrap}
+  .bs-submit:hover{background:var(--navy-2)}
+  .bs-reset{min-height:44px;padding:0 .85rem;border-radius:8px;border:1px solid #7A8EA6;background:#fff;color:var(--ink-2);font-weight:600;font-size:.86rem;white-space:nowrap}
+  .bs-reset:hover{background:var(--tint);border-color:#9CC9FF}
+  .board-count{margin:0 0 .65rem;font-size:.82rem;color:var(--mut);line-height:1.5}
+
+  .board-table{width:100%;border-collapse:collapse;text-align:left}
+  .board-table thead th{background:var(--navy);color:#fff;font-size:.8rem;font-weight:700;padding:.8rem .85rem;letter-spacing:.02em;text-align:left;white-space:nowrap}
+  .board-table thead th:first-child{border-radius:8px 0 0 8px}
+  .board-table thead th:last-child{border-radius:0 8px 8px 0}
+  .board-table tbody th{font-weight:600;text-align:left;padding:.92rem .85rem;border-bottom:1px solid var(--line-2);vertical-align:middle}
+  .board-table tbody td{padding:.92rem .85rem;border-bottom:1px solid var(--line-2);color:var(--ink-2);vertical-align:middle;line-height:1.55;font-size:.86rem}
+  .board-table tbody tr:last-child th,.board-table tbody tr:last-child td{border-bottom:0}
+  .board-table tbody tr:hover{background:#FAFCFF}
+  .board-title{text-align:left;font-family:var(--head);font-weight:700;font-size:.96rem;color:var(--ink);letter-spacing:-.015em;line-height:1.45;min-height:44px;display:inline-flex;align-items:center}
+  .board-title:hover{color:var(--brand-ink);text-decoration:underline;text-underline-offset:4px}
+  .field-tag{font-size:.79rem;color:var(--sub);font-weight:600;white-space:nowrap}
+  .period{white-space:nowrap;font-variant-numeric:tabular-nums}
+  .badge{display:inline-flex;align-items:center;gap:.36rem;font-size:.78rem;font-weight:700;padding:.28rem .6rem;border-radius:999px;white-space:nowrap;line-height:1.4;border:1px solid transparent}
+  .badge i{flex:none;width:6px;height:6px;border-radius:50%;background:currentColor}
+  .badge-open{background:var(--open);color:#fff}
+  .badge-soon{background:var(--soon-bg);color:var(--navy);border-color:#9CC9FF}
+  .badge-done{background:var(--done-bg);color:var(--done-ink);border-color:#C9D2DE}
+  .detail-btn{min-height:40px;padding:0 .8rem;border:1px solid #7A8EA6;border-radius:8px;background:#fff;font-size:.82rem;font-weight:700;color:var(--navy);white-space:nowrap;transition:border-color .2s,background .2s}
+  .detail-btn:hover{border-color:var(--brand-ink);background:var(--tint)}
+  .empty-row td{text-align:center;padding:2.4rem 1rem;color:var(--sub);font-size:.9rem;border-bottom:0}
+  @media (max-width:900px){
+    .board-table thead{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+    .board-table,.board-table tbody,.board-table tr,.board-table th,.board-table td{display:block;width:100%}
+    .board-table tr{border:1px solid var(--line);border-radius:10px;padding:14px 14px 10px;margin-bottom:12px;background:#fff}
+    .board-table tbody tr:hover{background:#fff}
+    .board-table tbody th{border-bottom:0;padding:0 0 .5rem;font-size:1rem}
+    .board-title{min-height:0;display:inline;padding:0}
+    .board-table tbody td{display:flex;align-items:flex-start;gap:.75rem;padding:.3rem 0;border-bottom:0;font-size:.86rem}
+    .board-table tbody td::before{content:attr(data-label);flex:0 0 68px;font-size:.76rem;font-weight:700;color:var(--mut);padding-top:.1rem}
+    .board-table tbody td.cell-detail{margin-top:.5rem;padding-top:.7rem;border-top:1px solid var(--line-2);border-bottom:0}
+    .board-table tbody td.cell-detail::before{display:none}
+    .detail-btn{width:100%;min-height:44px}
+    .board-table .empty-row td{display:block;padding:1.4rem .5rem}
+    .board-table .empty-row td::before{display:none}
+  }
+  @media (max-width:520px){
+    .period{white-space:normal}
+    .board-search input[type="search"]{flex:1 1 100%;width:100%}
+    .board-search select{flex:1 1 auto}
+    .bs-submit,.bs-reset{flex:1 1 auto}
+  }
+
+  /* notices */
+  .notice-box{margin-top:1.4rem;border:1px solid var(--line);border-radius:12px;background:#FBFCFF;overflow:hidden}
+  .nb-head{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.85rem 1.1rem;border-bottom:1px solid var(--line-2);background:#fff}
+  .nb-head h3{font-size:.98rem;color:var(--ink);margin:0;letter-spacing:-.015em;display:flex;align-items:center;gap:.5rem}
+  .nb-head h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brand);flex:none}
+  .nb-head span{font-size:.72rem;font-weight:600;color:var(--mut);white-space:nowrap}
+  .notice-list{list-style:none;margin:0;padding:0}
+  .notice-list li + li{border-top:1px solid var(--line-2)}
+  .notice-item{display:flex;align-items:center;gap:.7rem;width:100%;text-align:left;padding:.8rem 1.1rem;min-height:48px;transition:background .2s}
+  .notice-item:hover{background:var(--tint)}
+  .nt-tag{flex:none;font-size:.72rem;font-weight:700;padding:.16rem .5rem;border-radius:4px;background:var(--tint-2);color:var(--brand-ink);border:1px solid #B9D6F7;line-height:1.4}
+  .nt-tag.t-fix{background:#FFF2DB;color:#6E3B00;border-color:#E8C98F}
+  .nt-title{font-size:.88rem;font-weight:600;color:var(--ink);flex:1;min-width:0;line-height:1.5;text-align:left}
+  .nt-date{flex:none;font-size:.78rem;color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+  @media (max-width:640px){
+    .notice-item{flex-wrap:wrap;gap:.35rem .6rem}
+    .nt-title{flex-basis:100%;order:3}
+    .nt-date{margin-left:auto}
+  }
+
+  /* process */
+  .process{margin-top:clamp(28px,3.4vw,42px)}
+  .process-title{font-size:clamp(1.16rem,1.5vw,1.38rem);letter-spacing:-.025em;color:var(--ink);margin:0 0 1rem;display:flex;align-items:center;gap:.6rem}
+  .process-title::before{content:"";width:22px;height:2px;background:var(--brand);flex:none}
+  .process-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,18px)}
+  .process-list li{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.1rem 1.15rem}
+  .p-no{font-family:var(--head);font-weight:800;font-size:1.45rem;line-height:1;color:var(--brand-ink);letter-spacing:-.01em;display:block;margin-bottom:.55rem}
+  .process-list h4{font-size:1rem;color:var(--ink);margin:0 0 .35rem;letter-spacing:-.02em}
+  .process-list p{font-size:.84rem;color:var(--sub);line-height:1.7;margin:0}
+  .process-list li::after{content:"";position:absolute;right:-11px;top:50%;width:7px;height:7px;border-top:2px solid #7FB7F5;border-right:2px solid #7FB7F5;transform:translateY(-50%) rotate(45deg);z-index:1}
+  .process-list li:last-child::after{display:none}
+  @media (max-width:900px){ .process-list{grid-template-columns:1fr 1fr} .process-list li::after{display:none} }
+  @media (max-width:480px){ .process-list{grid-template-columns:1fr} .p-no{font-size:1.25rem} }
+
+  /* ---------- 03 library ---------- */
+  .lib-panel{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 50px -44px rgba(22,44,79,.4);padding:clamp(16px,2.2vw,26px)}
+  .lib-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem;margin-bottom:.8rem}
+  .lib-count{margin:0;font-size:.82rem;color:var(--mut)}
+  .lib-table{width:100%;border-collapse:collapse;text-align:left}
+  .lib-table thead th{background:var(--navy);color:#fff;font-size:.8rem;font-weight:700;padding:.8rem .85rem;white-space:nowrap;text-align:left}
+  .lib-table thead th:first-child{border-radius:8px 0 0 8px}
+  .lib-table thead th:last-child{border-radius:0 8px 8px 0}
+  .lib-table tbody th{font-weight:600;text-align:left;padding:.9rem .85rem;border-bottom:1px solid var(--line-2);font-size:.9rem;color:var(--ink);line-height:1.5}
+  .lib-table tbody td{padding:.75rem .85rem;border-bottom:1px solid var(--line-2);color:var(--ink-2);font-size:.85rem;vertical-align:middle}
+  .lib-table tbody tr:last-child th,.lib-table tbody tr:last-child td{border-bottom:0}
+  .lib-table tbody tr:hover{background:#FAFCFF}
+  .cat-tag{display:inline-flex;font-size:.76rem;font-weight:700;padding:.2rem .55rem;border-radius:6px;background:var(--tint);color:var(--brand-ink);border:1px solid #CFE0F5;white-space:nowrap;line-height:1.4}
+  .dl-btn{display:inline-flex;flex-direction:column;align-items:flex-start;gap:.02rem;min-height:44px;padding:.4rem .9rem;border:1px solid #7A8EA6;border-radius:8px;background:#fff;line-height:1.35;text-align:left;transition:border-color .2s,background .2s}
+  .dl-btn:hover{border-color:var(--brand-ink);background:var(--tint)}
+  .dl-t{font-size:.84rem;font-weight:700;color:var(--navy);display:inline-flex;align-items:center;gap:.35rem}
+  .dl-t svg{width:13px;height:13px;flex:none}
+  .dl-m{font-size:.72rem;color:var(--mut);font-weight:600;white-space:nowrap}
+  .lib-note{margin-top:1rem;font-size:.8rem;color:var(--mut);line-height:1.7}
+  @media (max-width:900px){
+    .lib-table thead{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+    .lib-table,.lib-table tbody,.lib-table tr,.lib-table th,.lib-table td{display:block;width:100%}
+    .lib-table tr{border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px;background:#fff}
+    .lib-table tbody tr:hover{background:#fff}
+    .lib-table tbody th{padding:0 0 .5rem;border-bottom:0;font-size:.94rem}
+    .lib-table tbody td{display:flex;align-items:center;gap:.75rem;padding:.25rem 0;border-bottom:0;font-size:.84rem}
+    .lib-table tbody td::before{content:attr(data-label);flex:0 0 68px;font-size:.76rem;font-weight:700;color:var(--mut)}
+    .lib-table td.cell-dl{padding-top:.65rem;margin-top:.4rem;border-top:1px solid var(--line-2)}
+    .lib-table td.cell-dl::before{display:none}
+    .dl-btn{width:100%;flex-direction:row;align-items:center;justify-content:space-between;min-height:44px;gap:.6rem}
+    .lib-table .empty-row td{display:block;padding:1.4rem .5rem}
+    .lib-table .empty-row td::before{display:none}
+  }
+
+  /* ---------- 04 about ---------- */
+  .about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4.2vw,56px);align-items:start}
+  .about-fig{margin:0;border:1px solid var(--line);border-radius:14px;padding:10px;background:#fff}
+  .about-fig .af-media{border-radius:9px;overflow:hidden}
+  .about-fig img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+  .about-fig figcaption{margin-top:.6rem;font-size:.78rem;color:var(--mut);line-height:1.65;padding:0 .2rem .15rem}
+  .about-fig figcaption b{color:var(--ink-2);font-weight:700;margin-right:.4rem;font-size:.7rem;letter-spacing:.03em;border:1px solid var(--line);padding:.12rem .4rem;border-radius:4px;background:#fff}
+  .about-copy h3,.org-copy h3,.space-head h3{font-size:clamp(1.2rem,1.55vw,1.46rem);letter-spacing:-.028em;color:var(--ink);margin:0 0 .7rem;line-height:1.42}
+  .about-copy p{font-size:.94rem;color:var(--sub);line-height:1.85;margin:0 0 .8rem}
+  .role-list{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:10px}
+  .role-list li{display:flex;gap:.85rem;align-items:flex-start;padding:.9rem 1rem;border:1px solid var(--line);border-radius:10px;background:#FBFCFF}
+  .role-k{flex:none;width:46px;height:46px;border-radius:9px;background:var(--navy);color:#fff;font-family:var(--head);font-weight:700;font-size:.86rem;display:flex;align-items:center;justify-content:center}
+  .role-list h4{font-size:.95rem;color:var(--ink);margin:0 0 .15rem;letter-spacing:-.015em}
+  .role-list p{font-size:.84rem;color:var(--sub);line-height:1.65;margin:0}
+  .org-block{margin-top:clamp(34px,4vw,52px);display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(22px,3.8vw,48px);align-items:start}
+  .org-copy p{font-size:.92rem;color:var(--sub);line-height:1.85;margin:0 0 .7rem}
+  .org-fact{display:flex;flex-wrap:wrap;gap:.45rem .5rem;margin-top:.9rem;padding:0;list-style:none}
+  .org-fact li{font-size:.8rem;font-weight:600;color:var(--sub);background:#FBFCFF;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;line-height:1.4}
+  .org-table-wrap{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+  .org-table{width:100%;border-collapse:collapse;text-align:left}
+  .org-table caption{text-align:left;padding:.8rem 1rem;font-size:.8rem;font-weight:700;color:var(--sub);background:#FBFCFF;border-bottom:1px solid var(--line-2)}
+  .org-table thead th{background:var(--navy);color:#fff;font-size:.8rem;padding:.75rem .9rem;text-align:left;white-space:nowrap}
+  .org-table tbody th{padding:.9rem;font-size:.88rem;color:var(--ink);border-bottom:1px solid var(--line-2);text-align:left;white-space:nowrap}
+  .org-table td{padding:.9rem;font-size:.85rem;color:var(--ink-2);border-bottom:1px solid var(--line-2);line-height:1.6}
+  .org-table tbody tr:last-child th,.org-table tbody tr:last-child td{border-bottom:0}
+  .space-block{margin-top:clamp(34px,4vw,52px);padding-top:clamp(28px,3.2vw,40px);border-top:1px solid var(--line-2)}
+  .space-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,20px);margin-top:1.2rem}
+  .space-fig{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+  .space-fig img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block}
+  .space-cap{padding:.8rem .9rem .9rem}
+  .space-cap b{display:block;font-family:var(--head);font-weight:700;font-size:.94rem;color:var(--ink);margin-bottom:.15rem;letter-spacing:-.015em}
+  .space-cap span{font-size:.8rem;color:var(--sub);line-height:1.6;display:block}
+  @media (max-width:860px){ .about-grid,.org-block{grid-template-columns:1fr} .space-grid{grid-template-columns:1fr} }
+  @media (max-width:640px){
+    .org-table thead{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+    .org-table,.org-table tbody,.org-table tr,.org-table th,.org-table td{display:block;width:100%}
+    .org-table tr{border-bottom:1px solid var(--line-2);padding:10px 14px}
+    .org-table tr:last-child{border-bottom:0}
+    .org-table caption{border-bottom:0}
+    .org-table tbody th{border-bottom:0;padding:.4rem 0 .2rem;font-size:.95rem}
+    .org-table td{padding:.25rem 0;border-bottom:0;display:flex;gap:.75rem;font-size:.85rem}
+    .org-table td::before{content:attr(data-label);flex:0 0 68px;font-size:.76rem;font-weight:700;color:var(--mut);padding-top:.1rem}
+  }
+
+  /* ---------- 05 engage ---------- */
+  .info-block h3,.faq-block h3,.form-head h3{font-size:clamp(1.2rem,1.55vw,1.46rem);letter-spacing:-.028em;color:var(--ink);margin:0 0 .35rem;line-height:1.42}
+  .info-sub{font-size:.88rem;color:var(--sub);line-height:1.75;margin:0 0 1.05rem}
+  .info-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .info-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.05rem 1.05rem .9rem;display:flex;flex-direction:column}
+  .info-ic{width:38px;height:38px;border-radius:9px;background:var(--tint-2);color:var(--brand-ink);display:flex;align-items:center;justify-content:center;margin-bottom:.6rem}
+  .info-ic svg{width:20px;height:20px}
+  .info-card h4{font-size:.97rem;color:var(--ink);margin:0 0 .25rem;letter-spacing:-.015em}
+  .info-card p{font-size:.82rem;color:var(--sub);line-height:1.65;margin:0 0 .45rem}
+  .info-cycle{font-size:.74rem;font-weight:600;color:var(--mut);margin:0 0 .55rem;line-height:1.5}
+  .info-card .link-btn{margin-top:auto;font-size:.84rem}
+  .engage-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(26px,4vw,52px);align-items:start;margin-top:clamp(30px,3.6vw,46px)}
+  .faq-list{border-top:1px solid var(--line);margin-top:1rem}
+  .faq-item{border-bottom:1px solid var(--line)}
+  .faq-item summary{display:flex;align-items:flex-start;gap:.7rem;padding:1rem 0;min-height:56px;cursor:pointer;list-style:none;position:relative}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary .qn{flex:none;font-family:var(--head);font-weight:800;font-size:.8rem;color:var(--brand-ink);padding-top:.22rem;min-width:22px}
+  .faq-item summary .qx{flex:1;font-size:.94rem;font-weight:700;color:var(--ink);line-height:1.55;letter-spacing:-.01em}
+  .faq-ic{flex:none;width:26px;height:26px;border:1px solid #7A8EA6;border-radius:50%;position:relative;margin-top:.08rem;background:#fff;transition:background .3s,border-color .3s}
+  .faq-ic::before,.faq-ic::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1.6px;background:var(--navy);transform:translate(-50%,-50%);transition:transform .3s var(--ease)}
+  .faq-ic::after{transform:translate(-50%,-50%) rotate(90deg)}
+  .faq-item[open] .faq-ic{background:var(--navy);border-color:var(--navy)}
+  .faq-item[open] .faq-ic::before,.faq-item[open] .faq-ic::after{background:#fff}
+  .faq-item[open] .faq-ic::after{transform:translate(-50%,-50%) rotate(0)}
+  .faq-a{padding:0 2.1rem 1.1rem 2.15rem}
+  .faq-a p{font-size:.9rem;color:var(--sub);line-height:1.85;margin:0}
+  .contact-box{margin-top:1.5rem;border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:0 10px 10px 0;background:#fff;padding:1.05rem 1.15rem}
+  .contact-box h4{font-size:.95rem;color:var(--ink);margin:0 0 .65rem;letter-spacing:-.015em}
+  .contact-box dl{margin:0;display:grid;gap:.5rem}
+  .contact-box .cb-row{display:grid;grid-template-columns:74px minmax(0,1fr);gap:.6rem}
+  .contact-box dt{font-size:.78rem;font-weight:700;color:var(--mut);padding-top:.12rem}
+  .contact-box dd{margin:0;font-size:.86rem;color:var(--ink-2);line-height:1.6;overflow-wrap:anywhere}
+  .contact-box .c-note{margin-top:.7rem;font-size:.76rem;color:var(--mut);line-height:1.6}
+
+  .form-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(20px,2.8vw,34px);position:relative;box-shadow:0 24px 50px -44px rgba(22,44,79,.4)}
+  .form-card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--brand);border-radius:14px 14px 0 0}
+  .form-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem .8rem;margin-bottom:.45rem}
+  .form-badge{font-size:.7rem;font-weight:700;letter-spacing:.02em;color:var(--brand-ink);border:1px solid #B9D6F7;background:var(--tint);padding:.28rem .55rem;border-radius:4px;white-space:nowrap}
+  .form-intro{font-size:.86rem;color:var(--sub);line-height:1.75;margin:0 0 1.15rem}
+  .form-alert{display:none;margin-bottom:1rem;padding:.75rem .9rem;border-radius:8px;background:var(--err-bg);color:var(--err);font-size:.84rem;font-weight:600;line-height:1.55;border:1px solid #F0BEB8}
+  .form-alert.show{display:block}
+  .form-grid{display:grid;gap:1.05rem}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1.05rem}
+  .field label{display:flex;align-items:center;gap:.45rem;font-size:.86rem;font-weight:700;color:var(--ink);margin-bottom:.4rem;line-height:1.4}
+  .req,.opt{font-size:.66rem;font-weight:700;letter-spacing:.04em;padding:.12rem .38rem;border-radius:3px;line-height:1.3}
+  .req{background:var(--navy);color:#fff}
+  .opt{background:var(--done-bg);color:var(--done-ink)}
+  .field input[type="text"],.field input[type="tel"],.field input[type="email"],.field select,.field textarea{width:100%;min-height:48px;padding:0 .85rem;background:#fff;border:1px solid #7A8EA6;border-radius:8px;font-size:.94rem;color:var(--ink);line-height:1.4;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+  .field textarea{min-height:104px;padding:.7rem .85rem;resize:vertical}
+  .field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231F3A5F' stroke-width='1.8'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .9rem center;padding-right:2.3rem}
+  .field input::placeholder,.field textarea::placeholder{color:var(--mut);opacity:1}
+  .field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{border-color:var(--focus)}
+  .field .err{display:none;margin-top:.4rem;font-size:.82rem;color:var(--err);line-height:1.5;font-weight:600}
+  .field.invalid .err{display:block}
+  .field.invalid > label{color:var(--err)}
+  .field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--err);background:var(--err-bg)}
+  .field .hint{margin-top:.4rem;font-size:.78rem;color:var(--mut);line-height:1.55}
+  .consent .check-row{display:flex;gap:.6rem;align-items:flex-start}
+  .consent input[type="checkbox"]{flex:none;width:22px;height:22px;margin-top:.14rem;accent-color:var(--navy)}
+  .consent .check-row label{font-weight:600;font-size:.88rem;color:var(--ink);line-height:1.6;margin:0;cursor:pointer;display:inline}
+  .privacy-inline{display:inline-flex;align-items:center;min-height:40px;font-size:.82rem;font-weight:600;color:var(--brand-ink);text-decoration:underline;text-underline-offset:3px;background:none;cursor:pointer;margin-top:.15rem}
+  .consent.invalid .check-row label{color:var(--err)}
+  .form-foot{margin-top:1.15rem;display:grid;gap:.8rem}
+  .submit{width:100%;min-height:54px}
+  .form-note{font-size:.76rem;color:var(--mut);line-height:1.65;margin:0}
+  .form-done{padding:.3rem 0}
+  .done-ic{width:56px;height:56px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;margin-bottom:1rem}
+  .form-done h3{font-size:1.38rem;color:var(--ink);margin:0 0 .5rem;letter-spacing:-.025em;outline:none}
+  .form-done h3:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+  .done-p{font-size:.88rem;color:var(--sub);line-height:1.8;margin:0}
+  .done-dl{margin:1.05rem 0 0;border:1px solid var(--line);border-radius:8px;background:#FBFCFF;padding:.25rem 1rem}
+  .done-dl div{display:grid;grid-template-columns:82px minmax(0,1fr);gap:.8rem;padding:.58rem 0;border-bottom:1px solid var(--line-2)}
+  .done-dl div:last-child{border-bottom:0}
+  .done-dl dt{font-size:.76rem;color:var(--mut);font-weight:700;padding-top:.1rem}
+  .done-dl dd{margin:0;font-size:.88rem;color:var(--ink);overflow-wrap:anywhere;line-height:1.6}
+  .done-actions{margin-top:1.1rem;display:flex;gap:.6rem;flex-wrap:wrap}
+  @media (max-width:1020px){ .engage-grid{grid-template-columns:1fr} }
+  @media (max-width:960px){ .info-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (max-width:560px){ .info-grid{grid-template-columns:1fr} .form-row{grid-template-columns:1fr} .faq-a{padding-left:1.9rem} }
+
+  /* ---------- footer ---------- */
+  .site-foot{background:var(--navy);color:#fff;padding:clamp(48px,6vw,80px) 0 1.8rem;position:relative}
+  .site-foot::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--brand)}
+  .foot-top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(26px,5vw,64px);padding-bottom:clamp(24px,3.4vw,40px);border-bottom:1px solid rgba(255,255,255,.2)}
+  .foot-brand{display:flex;align-items:center;gap:.7rem}
+  .foot-brand .emblem{width:38px;height:38px}
+  .foot-wm{font-family:var(--head);font-weight:700;font-size:clamp(1.45rem,2.1vw,1.85rem);color:#fff;letter-spacing:-.025em;line-height:1.15;margin:0}
+  .foot-en{font-size:.6rem;letter-spacing:.14em;color:#B4C8E2;font-weight:700;margin-top:.22rem}
+  .foot-tag{margin:1rem 0 0;font-size:.88rem;color:#DCE8F7;line-height:1.85;max-width:32em}
+  .foot-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+  .foot-col h3{font-family:var(--head);font-size:.78rem;letter-spacing:.07em;color:var(--sky);font-weight:700;margin:0 0 .55rem}
+  .foot-col ul{list-style:none;margin:0;padding:0;display:grid;gap:.05rem}
+  .foot-col a,.foot-col button{display:inline-flex;align-items:center;min-height:40px;font-size:.86rem;color:#DCE8F7;text-align:left;transition:color .2s}
+  .foot-col a:hover,.foot-col button:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  .foot-legal{margin-top:1.5rem;display:grid;gap:.5rem}
+  .foot-legal .notice{color:#fff;font-size:.88rem;font-weight:700;line-height:1.7;margin:0}
+  .foot-legal p{font-size:.78rem;color:#B4C8E2;line-height:1.75;margin:0}
+  .foot-legal .copy{margin-top:.4rem;font-size:.74rem;color:#B4C8E2;letter-spacing:.02em}
+  @media (max-width:860px){ .foot-top{grid-template-columns:1fr} }
+  @media (max-width:560px){ .foot-cols{grid-template-columns:1fr 1fr} }
+
+  /* ---------- mobile sticky cta ---------- */
+  .m-cta{display:none}
+  @media (max-width:960px){
+    .m-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;align-items:center;gap:.5rem;padding:.55rem 14px calc(.55rem + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.97);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);box-shadow:0 -12px 30px -22px rgba(22,44,79,.5);transform:translateY(110%);visibility:hidden;transition:transform .35s var(--ease),visibility .35s}
+    .m-cta.show{transform:translateY(0);visibility:visible}
+    .m-cta .mc-txt{display:flex;flex-direction:column;line-height:1.35;margin:0;font-size:.7rem;color:var(--sub);min-width:0}
+    .m-cta .mc-txt b{font-family:var(--head);font-size:.92rem;color:var(--ink);font-weight:700}
+    .m-cta .btn{min-height:46px;padding:0 .95rem;font-size:.85rem;flex:1}
+    .m-cta .btn.ghost{flex:0 0 auto;background:#fff}
+    .site-foot{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+  }
+  @media (max-width:400px){ .m-cta .mc-txt{display:none} }
+
+  /* ---------- toast ---------- */
+  .toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,14px);z-index:220;background:var(--navy);color:#fff;font-size:.86rem;line-height:1.5;padding:.9rem 1.2rem;border-radius:8px;box-shadow:0 18px 40px -18px rgba(0,0,0,.5);opacity:0;visibility:hidden;transition:opacity .3s,transform .3s,visibility .3s;max-width:min(92vw,480px);text-align:center}
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+  @media (max-width:960px){ .toast{bottom:86px} }
+
+  /* ---------- dialogs ---------- */
+  .dlg{width:min(92vw,640px);max-height:86vh;overflow:auto;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);padding:clamp(22px,3.2vw,34px);box-shadow:0 30px 80px -30px rgba(16,30,52,.6)}
+  .dlg-wide{width:min(94vw,720px)}
+  .dlg::backdrop{background:rgba(16,30,52,.58)}
+  .dlg-top{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;margin-bottom:.8rem}
+  .dlg-top h2{font-size:1.34rem;color:var(--ink);margin:0;letter-spacing:-.025em;line-height:1.4}
+  .dlg-close{flex:none;width:44px;height:44px;border:1px solid #7A8EA6;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--navy);margin:-8px -8px 0 0;font-size:1rem}
+  .dlg-close:hover{background:var(--tint)}
+  .dlg p{font-size:.9rem;color:var(--sub);line-height:1.8;margin:0 0 .8rem}
+  .dlg dl{margin:.8rem 0;border-top:1px solid var(--line);padding-top:.1rem}
+  .dlg dt{font-size:.78rem;font-weight:700;color:var(--brand-ink);letter-spacing:.02em;margin-top:.7rem}
+  .dlg dd{margin:.15rem 0 0;font-size:.88rem;color:var(--ink-2);line-height:1.7}
+  .dlg .dlg-note{margin-top:1rem;font-size:.76rem;color:var(--mut);line-height:1.7;border-top:1px solid var(--line);padding-top:.85rem}
+  .dlg-foot{margin-top:1.15rem;display:flex;flex-wrap:wrap;gap:.6rem}
+  .dlg-foot .btn{min-height:48px;font-size:.88rem;padding:0 1.1rem}
+  .dlg-meta{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:0 0 .9rem}
+  .dlg-list{margin:.4rem 0 .9rem;padding-left:1.15rem;display:grid;gap:.3rem}
+  .dlg-list li{font-size:.88rem;color:var(--ink-2);line-height:1.7}
+  .dlg-date{font-size:.8rem;font-weight:600;color:var(--mut);margin:0 0 .8rem}
+
+  /* ---------- reveal & no-js ---------- */
+  [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  [data-reveal].in{opacity:1;transform:none}
+  .no-js [data-reveal]{opacity:1;transform:none}
+  .no-js .filter-group{display:none}
+  .no-js .board-search{display:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+    [data-reveal]{opacity:1 !important;transform:none !important}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- ===================== SAMPLE NOTICE BAR ===================== -->
+<div class="notice-bar" role="note" aria-label="샘플 시안 안내">
+  <div class="wrap nb-in">
+    <span class="nb-tag">안내</span>
+    <p>본 페이지는 샘플 시안입니다. 「한울문화재단」은 가상 기관이며 실제 공공기관·정부와 무관합니다.</p>
+  </div>
+</div>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-head" id="siteHead">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="한울문화재단 — 처음으로">
+      <svg class="emblem" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#1F3A5F"/><circle cx="20" cy="16.5" r="6" fill="#FFFFFF"/><path d="M8 25c4-2.6 8-2.6 12 0s8 2.6 12 0" fill="none" stroke="#7FB7F5" stroke-width="2.4" stroke-linecap="round"/><path d="M8 30c4-2.6 8-2.6 12 0s8 2.6 12 0" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".55"/></svg>
+      <span>
+        <span class="wm">한울문화재단</span>
+        <span class="en">HANUL CULTURAL FOUNDATION</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#programs">주요 사업</a>
+      <a href="#board">사업 공고</a>
+      <a href="#library">자료실</a>
+      <a href="#about">기관 안내</a>
+      <a href="#engage">정보공개·참여</a>
+    </nav>
+    <div class="head-right">
+      <span class="sample-tag">샘플 시안</span>
+      <a class="head-cta" href="#board">사업 공고</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <i class="scroll-line" aria-hidden="true"><b id="scrollFill"></b></i>
+</header>
+
+<!-- ===================== MOBILE MENU ===================== -->
+<div class="m-menu" id="mMenu" aria-hidden="true">
+  <nav aria-label="모바일 메뉴">
+    <a href="#programs"><span>01</span>주요 사업</a>
+    <a href="#board"><span>02</span>사업 공고</a>
+    <a href="#library"><span>03</span>자료실</a>
+    <a href="#about"><span>04</span>기관 안내·조직</a>
+    <a href="#engage"><span>05</span>정보공개·고객참여</a>
+  </nav>
+  <div class="m-menu-foot">
+    <a class="btn" href="#board"><span class="t">사업 공고 보기</span><span class="arr" aria-hidden="true">→</span></a>
+    <p>본 페이지는 샘플 시안입니다. 「한울문화재단」은 가상 기관이며 실제 공공기관·정부와 무관합니다.</p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ===================== 01 HERO ===================== -->
+<section class="hero" id="top" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="label">한울문화재단 · 문화사업 공모·지원 안내</p>
+      <h1 id="heroTitle">한울문화재단은 <span class="hl">지역 문화사업 신청</span>을 안내합니다.</h1>
+      <p class="hero-sub">공고 일정, 신청 자격, 제출 서류를 사업별로 모았습니다. 신청 전에 필요한 내용을 먼저 확인하세요.</p>
+      <p class="hero-trust">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.8 10.3l2.7 2.7 5.7-5.8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>공고 일정과 제출 서류를 자료실에서 한 번에 확인할 수 있습니다.</span>
+      </p>
+      <div class="hero-cta">
+        <a class="btn" href="#board"><span class="t">사업 공고 보기</span><span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn ghost" href="#library"><span class="t">자료실 가기</span></a>
+      </div>
+      <ul class="hero-meta">
+        <li>전국 문화사업</li>
+        <li>접수 중 <b id="heroOpenCount">3</b>건</li>
+        <li>샘플 시안</li>
+      </ul>
+    </div>
+    <figure class="hero-fig">
+      <div class="hero-frame">
+        <div class="hero-frame-bar"><b>한울문화재단 · 문화예술센터 로비</b><span>SAMPLE FIG. 01</span></div>
+        <div class="hf-media">
+          <picture>
+            <source media="(max-width: 760px)" srcset="../assets/hanul/hero-mobile.jpg">
+            <img src="../assets/hanul/hero-main.jpg" alt="천장까지 트인 유리창과 밝은 원목 마감이 돋보이는 문화예술센터 로비. 방문객들이 전시 안내대와 배너 주변을 오간다. 샘플 시안용 예시 이미지" width="1344" height="756" fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+      </div>
+      <div class="hero-chip" aria-hidden="true">
+        <span class="hc-num">OPEN</span>
+        <span class="hc-txt"><b>접수 중 3건</b>사업 공고 바로가기</span>
+      </div>
+      <figcaption><b>예시 이미지</b>한울문화재단 문화예술센터 로비 — 샘플 시안용 예시 이미지</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== QUICK LINKS ===================== -->
+<nav class="quick" aria-label="주요 바로가기">
+  <div class="wrap quick-in">
+    <p class="quick-label">주요 바로가기</p>
+    <div class="quick-grid">
+      <a class="q-card" href="#board">
+        <span class="q-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+        <span class="q-tx"><b>사업 공고</b><span>접수 중인 사업 확인</span></span>
+        <span class="q-arr" aria-hidden="true">→</span>
+      </a>
+      <a class="q-card" href="#library">
+        <span class="q-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12 11v5M9.5 13.5L12 16l2.5-2.5"/></svg></span>
+        <span class="q-tx"><b>자료실</b><span>신청 서식·작성 안내서</span></span>
+        <span class="q-arr" aria-hidden="true">→</span>
+      </a>
+      <a class="q-card" href="#process">
+        <span class="q-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h14M5 12h14M5 18h14"/><circle cx="8" cy="6" r="2" fill="#fff"/><circle cx="12" cy="12" r="2" fill="#fff"/><circle cx="16" cy="18" r="2" fill="#fff"/></svg></span>
+        <span class="q-tx"><b>신청 절차</b><span>공고 확인부터 결과 안내까지</span></span>
+        <span class="q-arr" aria-hidden="true">→</span>
+      </a>
+      <a class="q-card" href="#faq">
+        <span class="q-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v11H9l-4 3z"/><path d="M9.5 9.2a2.4 2.4 0 0 1 4.5 1c0 1.6-2.2 1.9-2.2 3.1M11.8 15.3h.01"/></svg></span>
+        <span class="q-tx"><b>자주 묻는 질문</b><span>자격·제출·일정 확인</span></span>
+        <span class="q-arr" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== 01 주요 사업 ===================== -->
+<section class="sec sec-tint" id="programs" aria-labelledby="programsTitle">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="label"><span class="num">01</span>주요 사업</p>
+      <div class="sec-head-row">
+        <h2 class="h2" id="programsTitle">지역의 문화예술이 꾸준히 이어지도록 돕습니다.</h2>
+        <p class="lede">창작 지원부터 생활문화, 문화예술교육, 지역 축제까지 네 분야의 사업을 운영합니다. 관심 있는 사업의 관련 공고를 바로 모아 볼 수 있습니다.</p>
+      </div>
+    </header>
+
+    <div class="prog-grid">
+      <article class="prog-card" data-reveal>
+        <figure class="prog-fig">
+          <img src="../assets/hanul/program-1.jpg" alt="밝은 흰 벽 전시장에 걸린 그림과 작품을 방문객들이 둘러보고 있다. 샘플 시안용 예시 이미지" width="1344" height="756" loading="lazy" decoding="async">
+          <span class="prog-tag">창작지원</span>
+        </figure>
+        <div class="prog-body">
+          <h3>지역 문화예술 창작 지원사업</h3>
+          <p class="prog-p">지역 예술인과 예술단체의 창작·발표 활동을 지원합니다. 전시, 공연, 출판 등 발표를 준비하는 개인과 단체가 대상입니다.</p>
+          <dl class="prog-dl">
+            <dt>지원 대상</dt><dd>지역 예술인·예술단체</dd>
+            <dt>지원 내용</dt><dd>창작 활동비, 발표·전시 공간 일부 지원 (샘플)</dd>
+          </dl>
+          <div class="prog-foot">
+            <button class="link-btn prog-link" type="button" data-field="창작지원" aria-label="창작지원 분야 공고 보기">관련 공고 보기 <span class="arr" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="prog-card" data-reveal>
+        <figure class="prog-fig">
+          <img src="../assets/hanul/program-2.jpg" alt="큰 창이 있는 공방에서 어르신과 주민들이 긴 나무 탁자에 둘러앉아 공예 활동을 하고 있다. 샘플 시안용 예시 이미지" width="1344" height="756" loading="lazy" decoding="async">
+          <span class="prog-tag">생활문화</span>
+        </figure>
+        <div class="prog-body">
+          <h3>생활문화 동아리 공간 지원</h3>
+          <p class="prog-p">주민 동아리와 소모임이 꾸준히 활동할 수 있도록 연습·모임 공간과 운영에 필요한 부분을 돕습니다.</p>
+          <dl class="prog-dl">
+            <dt>지원 대상</dt><dd>주민 동아리·소모임</dd>
+            <dt>지원 내용</dt><dd>활동 공간 이용, 강사·운영 일부 지원 (샘플)</dd>
+          </dl>
+          <div class="prog-foot">
+            <button class="link-btn prog-link" type="button" data-field="생활문화" aria-label="생활문화 분야 공고 보기">관련 공고 보기 <span class="arr" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="prog-card" data-reveal>
+        <figure class="prog-fig">
+          <img src="../assets/hanul/program-3.jpg" alt="밝은 교실에서 강사가 아이들과 함께 탁자에 앉아 그림 그리기 활동을 지도하고 있다. 샘플 시안용 예시 이미지" width="1344" height="756" loading="lazy" decoding="async">
+          <span class="prog-tag">문화예술교육</span>
+        </figure>
+        <div class="prog-body">
+          <h3>문화예술교육 강사·프로그램 지원</h3>
+          <p class="prog-p">학교와 지역 커뮤니티에서 운영하는 문화예술교육 프로그램과 강사 활동을 연결합니다.</p>
+          <dl class="prog-dl">
+            <dt>지원 대상</dt><dd>문화예술교육사·예술 강사</dd>
+            <dt>지원 내용</dt><dd>프로그램 운영비, 강사 매칭 지원 (샘플)</dd>
+          </dl>
+          <div class="prog-foot">
+            <button class="link-btn prog-link" type="button" data-field="문화예술교육" aria-label="문화예술교육 분야 공고 보기">관련 공고 보기 <span class="arr" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="prog-card" data-reveal>
+        <figure class="prog-fig">
+          <img src="../assets/hanul/program-4.jpg" alt="야외 광장에 설치된 작은 무대와 천막 주변에 주민들이 모여 공연을 관람하고 있다. 샘플 시안용 예시 이미지" width="1344" height="756" loading="lazy" decoding="async">
+          <span class="prog-tag">지역축제</span>
+        </figure>
+        <div class="prog-body">
+          <h3>지역 축제·문화행사 지원사업</h3>
+          <p class="prog-p">지역 곳곳에서 열리는 축제와 문화행사의 기획·운영을 지원합니다. 마을 단위의 작은 행사도 환영합니다.</p>
+          <dl class="prog-dl">
+            <dt>지원 대상</dt><dd>지역 축제·문화행사 주최 단체</dd>
+            <dt>지원 내용</dt><dd>행사 운영비, 홍보·안전 운영 일부 지원 (샘플)</dd>
+          </dl>
+          <div class="prog-foot">
+            <button class="link-btn prog-link" type="button" data-field="지역축제" aria-label="지역축제 분야 공고 보기">관련 공고 보기 <span class="arr" aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="prog-note">사업 소개와 지원 내용은 샘플 시안용 예시입니다. 실제 사업의 자격 요건과 지원 범위는 해당 공고문을 기준으로 확인해 주세요.</p>
+  </div>
+</section>
+
+<!-- ===================== 02 사업 공고 ===================== -->
+<section class="sec sec-white" id="board" aria-labelledby="boardTitle">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="label"><span class="num">02</span>사업 공고</p>
+      <div class="sec-head-row">
+        <h2 class="h2" id="boardTitle" tabindex="-1">접수 중인 사업을 먼저 보여 드립니다.</h2>
+        <p class="lede">상태와 분야로 공고를 찾아보고, 사업명을 눌러 접수 기간과 제출 서류를 확인하세요. 상태는 색과 함께 글자로도 표시합니다.</p>
+      </div>
+    </header>
+
+    <div class="board-panel" data-reveal>
+      <div class="board-top">
+        <div class="filter-group js-only" id="boardFilters" role="group" aria-label="공고 상태 필터">
+          <button class="filter-btn" type="button" data-status="all" aria-pressed="true">전체 <span class="f-n">9</span></button>
+          <button class="filter-btn" type="button" data-status="open" aria-pressed="false">접수 중 <span class="f-n">3</span></button>
+          <button class="filter-btn" type="button" data-status="soon" aria-pressed="false">접수 예정 <span class="f-n">2</span></button>
+          <button class="filter-btn" type="button" data-status="done" aria-pressed="false">마감 <span class="f-n">4</span></button>
+        </div>
+        <form class="board-search js-only" id="boardSearch" role="search" aria-label="사업 공고 검색">
+          <label class="sr-only" for="boardQ">사업명 검색</label>
+          <input type="search" id="boardQ" name="q" placeholder="사업명을 입력하세요 (예: 창작, 교육)" autocomplete="off">
+          <label class="sr-only" for="boardField">분야 선택</label>
+          <select id="boardField" name="field">
+            <option value="all">전체 분야</option>
+            <option value="창작지원">창작지원</option>
+            <option value="생활문화">생활문화</option>
+            <option value="문화예술교육">문화예술교육</option>
+            <option value="지역축제">지역축제</option>
+          </select>
+          <button class="bs-submit" type="submit">검색</button>
+          <button class="bs-reset" type="button" id="boardReset">초기화</button>
+        </form>
+      </div>
+
+      <p class="board-count" id="boardCount" role="status" aria-live="polite">총 9건의 공고 중 9건을 보여 드립니다.</p>
+
+      <table class="board-table" id="boardTable">
+        <caption class="sr-only">사업 공고 목록 — 사업명, 분야, 접수 기간, 지원 대상, 상태, 상세 보기</caption>
+        <thead>
+          <tr>
+            <th scope="col">사업명</th>
+            <th scope="col">분야</th>
+            <th scope="col">접수 기간</th>
+            <th scope="col">지원 대상</th>
+            <th scope="col">상태</th>
+            <th scope="col">상세</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-status="open" data-field="창작지원" data-id="b1">
+            <th scope="row"><button type="button" class="board-title" data-id="b1">2027 지역 문화예술 창작 지원사업</button></th>
+            <td data-label="분야"><span class="field-tag">창작지원</span></td>
+            <td data-label="접수 기간"><span class="period">2026.12.15 ~ 2027.01.15</span></td>
+            <td data-label="지원 대상">지역 예술인·예술단체</td>
+            <td data-label="상태"><span class="badge badge-open"><i aria-hidden="true"></i>접수 중</span></td>
+            <td data-label="상세" class="cell-detail"><button type="button" class="detail-btn" data-id="b1" aria-label="2027 지역 문화예술 창작 지원사업 상세 보기">상세 보기</button></td>
+          </tr>
+          <tr data-status="open" data-field="생활문화" data-id="b2">
+            <th scope="row"><button type="button" class="board-title" data-id="b2">2027 생활문화 동아리 공간 지원</button></th>
+            <td data-label="분야"><span class="field-tag">생활문화</span></td>
+            <td data-label="접수 기간"><span class="period">2026.12.08 ~ 2027.01.08</span></td>
+            <td data-label="지원 대상">주민 동아리·소모임</td>
+            <td data-label="상태"><span class="badge badge-open"><i aria-hidden="true"></i>접수 중</span></td>
+            <td data-label="상세" class="cell-detail"><button type="button" class="detail-btn" data-id="b2" aria-label="2027 생활문화 동아리 공간 지원 상세 보기">상세 보기</button></td>
+          </tr>
+          <tr data-status="open" data-field="지역축제" data-id="b9">
+            <th scope="row"><button type="button" class="board-title" data-id="b9">2027 지역 축제·문화행사 지원사업</button></th>
+            <td data-label="분야"><span class="field-tag">지역축제</span></td>
+            <td data-label="접수 기간"><span class="period">2026.12.15 ~ 2027.01.20</span></td>
+            <td data-label="지원 대상">지역 축제·문화행사 주최 단체</td>
+            <td data-label="상태"><span class="badge badge-open"><i aria-hidden="true"></i>접수 중</span></td>
+            <td data-label="상세" class="cell-detail"><button type="button" class="detail-btn" data-id="b9" aria-label="2027 지역 축제·문화행사 지원사업 상세 보기">상세 보기</button></td>
+          </tr>
+          <tr data-status="soon" data-field="문화예술교육" data-id="b3">
+            <th scope="row"><button type="button" class="board-title" data-id="b3">2027 문화예술교육 강사 풀 모집</button></th>
+            <td data-label="분야"><span class="field-tag">문화예술교육</span></td>
+            <td data-label="접수 기간"><span class="period">2027.01.05 ~ 2027.01.26</span></td>
+            <td data-label="지원 대상">문화예술교육사·예술 강사</td>
+            <td data-label="상태"><span class="badge badge-soon"><i aria-hidden="true"></i>접수 예정</span></td>
+            <td data-label="상세" class="cell-detail"><button type="button" class="detail-btn" data-id="b3" aria-label="2027 문화예술교육 강사 풀 모집 상세 보기">상세 보기</button></td>
+          </tr>
+          <tr data-status="soon" data-field="창작지원" data-id="b4">
+            <th scope="row"><button type="button" class="board-title" data-id="b4">2027 청년 예술인 창작 공간 지원</button></th>
+            <td data-label="분야"><span class="field-tag">창작지원</span></td>
+            <td data-label="접수 기간"><span class="period">2027.01.12 ~ 2027.02.06</span></td>
+            <td data-label="지원 대상">만 39세 이하 청년 예술인</td>
+            <td data-label="상태"><span class="badge badge-soon"><i aria-hidden="true"></i>접수 예정</span></td>
+            <td data-label="상세" class="cell-detail"><button type="button" class="detail-btn" data-id="b4" aria-label="2027 청년 예술인 창작 공간 지원 상세 보기">상세 보기</button></td>
+          </tr>
+          <tr data-status="done" data-field="생활문화" data-id="b5">
+            <th scope="row"><button type="button" class="board-title" data-id="b5">2026 하반기 생활문화 동아리 활동 지원</button></th>
+            <td data-label="분야"><span class="field-tag">생활문화</span></td>
+            <td data-label="접수 기간"><span class="period">2026.09.01 ~ 2026.09.30</span></td>
+            <td data-label="지원 대상">주민 동아리·소모임</td>
+            <td data-label="상태"><span class="badge badge-done"><i aria-hidden="true"></i>마감</span></td>
+            <td data-label="상세" class="cell-detail"><button type="button" class="detail-btn" data-id="b5" aria-label="2026 하반기 생활문화 동아리 활동 지원 상세 보기">상세 보기</button></td>
+          </tr>
+          <tr data-status="done" data-field="지역축제" data-id="b6">
+            <th scope="row"><button type="button" class="board-title" data-id="b6">2026 지역 축제·문화행사 지원사업</button></th>
+            <td data-label="분야"><span class="field-tag">지역축제</span></td>
+            <td data-label="접수 기간"><span class="period">2026.10.01 ~ 2026.10.31</span></td>
+            <td data-label="지원 대상">지역 축제·문화행사 주최 단체</td>
+            <td data-label="상태"><span class="badge badge-done"><i aria-hidden="true"></i>마감</span></td>
+            <td data-label="상세" class="cell-detail"><button type="button" class="detail-btn" data-id="b6" aria-label="2026 지역 축제·문화행사 지원사업 상세 보기">상세 보기</button></td>
+          </tr>
+          <tr data-status="done" data-field="문화예술교육" data-id="b7">
+            <th scope="row"><button type="button" class="board-title" data-id="b7">2026 문화예술교육 프로그램 공모</button></th>
+            <td data-label="분야"><span class="field-tag">문화예술교육</span></td>
+            <td data-label="접수 기간"><span class="period">2026.08.10 ~ 2026.09.04</span></td>
+            <td data-label="지원 대상">문화예술교육 운영 단체·강사</td>
+            <td data-label="상태"><span class="badge badge-done"><i aria-hidden="true"></i>마감</span></td>
+            <td data-label="상세" class="cell-detail"><button type="button" class="detail-btn" data-id="b7" aria-label="2026 문화예술교육 프로그램 공모 상세 보기">상세 보기</button></td>
+          </tr>
+          <tr data-status="done" data-field="창작지원" data-id="b8">
+            <th scope="row"><button type="button" class="board-title" data-id="b8">2026 청년 예술인 창작 공간 지원</button></th>
+            <td data-label="분야"><span class="field-tag">창작지원</span></td>
+            <td data-label="접수 기간"><span class="period">2026.06.01 ~ 2026.06.30</span></td>
+            <td data-label="지원 대상">만 39세 이하 청년 예술인</td>
+            <td data-label="상태"><span class="badge badge-done"><i aria-hidden="true"></i>마감</span></td>
+            <td data-label="상세" class="cell-detail"><button type="button" class="detail-btn" data-id="b8" aria-label="2026 청년 예술인 창작 공간 지원 상세 보기">상세 보기</button></td>
+          </tr>
+          <tr class="empty-row" id="boardEmpty" hidden><td colspan="6">조건에 맞는 공고가 없습니다. 검색어나 필터를 바꿔 보세요.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- notices -->
+    <div class="notice-box" data-reveal>
+      <div class="nb-head">
+        <h3>공지사항 · 변경 안내</h3>
+        <span>샘플 공지</span>
+      </div>
+      <ul class="notice-list">
+        <li><button class="notice-item" type="button" data-notice="n1"><span class="nt-tag t-fix">정정</span><span class="nt-title">[정정] 2027 지역 문화예술 창작 지원사업 — 제출 서류 목록 오탈자 정정</span><span class="nt-date">2026.12.18</span></button></li>
+        <li><button class="notice-item" type="button" data-notice="n2"><span class="nt-tag">안내</span><span class="nt-title">[안내] 2026 하반기 생활문화 동아리 활동 지원 — 결과 발표 일정 변경</span><span class="nt-date">2026.12.10</span></button></li>
+        <li><button class="notice-item" type="button" data-notice="n3"><span class="nt-tag">점검</span><span class="nt-title">[안내] 홈페이지 시스템 점검 — 12월 24일 00:00~02:00</span><span class="nt-date">2026.12.16</span></button></li>
+      </ul>
+    </div>
+
+    <!-- process -->
+    <div class="process" id="process">
+      <h3 class="process-title">신청 절차</h3>
+      <ol class="process-list">
+        <li>
+          <span class="p-no" aria-hidden="true">01</span>
+          <h4>공고 확인</h4>
+          <p>사업 공고 게시판에서 접수 중인 사업과 자격 요건을 확인합니다.</p>
+        </li>
+        <li>
+          <span class="p-no" aria-hidden="true">02</span>
+          <h4>서식 내려받기</h4>
+          <p>자료실에서 신청서와 작성 안내서를 내려받습니다.</p>
+        </li>
+        <li>
+          <span class="p-no" aria-hidden="true">03</span>
+          <h4>신청서 작성·제출</h4>
+          <p>공고문에 적힌 방법으로 기한 안에 제출합니다.</p>
+        </li>
+        <li>
+          <span class="p-no" aria-hidden="true">04</span>
+          <h4>심사·결과 안내</h4>
+          <p>공고문에 적힌 일정에 따라 결과를 게시판과 개별 연락으로 안내합니다.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 03 자료실 ===================== -->
+<section class="sec sec-tint" id="library" aria-labelledby="libraryTitle">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="label"><span class="num">03</span>자료실</p>
+      <div class="sec-head-row">
+        <h2 class="h2" id="libraryTitle">신청 서류는 자료실에 있습니다.</h2>
+        <p class="lede">신청서 서식, 작성 안내서, 공고문, 결과 보고서를 사업별로 모았습니다. 내려받기 버튼에는 파일 형식과 용량을 함께 적었습니다.</p>
+      </div>
+    </header>
+
+    <div class="lib-panel" data-reveal>
+      <div class="lib-top">
+        <div class="filter-group js-only" id="libFilters" role="group" aria-label="자료 분류 필터">
+          <button class="filter-btn" type="button" data-cat="all" aria-pressed="true">전체 <span class="f-n">10</span></button>
+          <button class="filter-btn" type="button" data-cat="form" aria-pressed="false">신청 서식 <span class="f-n">3</span></button>
+          <button class="filter-btn" type="button" data-cat="guide" aria-pressed="false">작성 안내서 <span class="f-n">2</span></button>
+          <button class="filter-btn" type="button" data-cat="pub" aria-pressed="false">공고문 <span class="f-n">3</span></button>
+          <button class="filter-btn" type="button" data-cat="report" aria-pressed="false">결과 보고 <span class="f-n">2</span></button>
+        </div>
+        <p class="lib-count" id="libCount" role="status" aria-live="polite">총 10건 중 10건을 보여 드립니다.</p>
+      </div>
+
+      <table class="lib-table" id="libTable">
+        <caption class="sr-only">자료실 문서 목록 — 자료명, 분류, 등록일, 내려받기(파일 형식·용량)</caption>
+        <thead>
+          <tr>
+            <th scope="col">자료명</th>
+            <th scope="col">분류</th>
+            <th scope="col">등록일</th>
+            <th scope="col">내려받기</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-cat="form">
+            <th scope="row">2027 지역 문화예술 창작 지원사업 신청서</th>
+            <td data-label="분류"><span class="cat-tag">신청 서식</span></td>
+            <td data-label="등록일">2026.12.15</td>
+            <td data-label="내려받기" class="cell-dl"><button class="dl-btn" type="button" data-file="2027 지역 문화예술 창작 지원사업 신청서"><span class="dl-t"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2L8 10.4l3.2-3.2M3 13.5h10"/></svg>내려받기</span><span class="dl-m">한글(HWP) · 1.2MB</span></button></td>
+          </tr>
+          <tr data-cat="form">
+            <th scope="row">2027 생활문화 동아리 공간 지원 신청서</th>
+            <td data-label="분류"><span class="cat-tag">신청 서식</span></td>
+            <td data-label="등록일">2026.12.08</td>
+            <td data-label="내려받기" class="cell-dl"><button class="dl-btn" type="button" data-file="2027 생활문화 동아리 공간 지원 신청서"><span class="dl-t"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2L8 10.4l3.2-3.2M3 13.5h10"/></svg>내려받기</span><span class="dl-m">한글(HWP) · 860KB</span></button></td>
+          </tr>
+          <tr data-cat="form">
+            <th scope="row">사업비 지출 증빙 서식 모음</th>
+            <td data-label="분류"><span class="cat-tag">신청 서식</span></td>
+            <td data-label="등록일">2026.12.01</td>
+            <td data-label="내려받기" class="cell-dl"><button class="dl-btn" type="button" data-file="사업비 지출 증빙 서식 모음"><span class="dl-t"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2L8 10.4l3.2-3.2M3 13.5h10"/></svg>내려받기</span><span class="dl-m">엑셀(XLSX) · 96KB</span></button></td>
+          </tr>
+          <tr data-cat="guide">
+            <th scope="row">2027 지역 문화예술 창작 지원사업 작성 안내서</th>
+            <td data-label="분류"><span class="cat-tag">작성 안내서</span></td>
+            <td data-label="등록일">2026.12.15</td>
+            <td data-label="내려받기" class="cell-dl"><button class="dl-btn" type="button" data-file="2027 지역 문화예술 창작 지원사업 작성 안내서"><span class="dl-t"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2L8 10.4l3.2-3.2M3 13.5h10"/></svg>내려받기</span><span class="dl-m">PDF · 2.4MB</span></button></td>
+          </tr>
+          <tr data-cat="guide">
+            <th scope="row">사업계획서·예산서 작성 예시</th>
+            <td data-label="분류"><span class="cat-tag">작성 안내서</span></td>
+            <td data-label="등록일">2026.12.08</td>
+            <td data-label="내려받기" class="cell-dl"><button class="dl-btn" type="button" data-file="사업계획서·예산서 작성 예시"><span class="dl-t"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2L8 10.4l3.2-3.2M3 13.5h10"/></svg>내려받기</span><span class="dl-m">PDF · 1.8MB</span></button></td>
+          </tr>
+          <tr data-cat="pub">
+            <th scope="row">2027 지역 문화예술 창작 지원사업 공고문</th>
+            <td data-label="분류"><span class="cat-tag">공고문</span></td>
+            <td data-label="등록일">2026.12.15</td>
+            <td data-label="내려받기" class="cell-dl"><button class="dl-btn" type="button" data-file="2027 지역 문화예술 창작 지원사업 공고문"><span class="dl-t"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2L8 10.4l3.2-3.2M3 13.5h10"/></svg>내려받기</span><span class="dl-m">PDF · 540KB</span></button></td>
+          </tr>
+          <tr data-cat="pub">
+            <th scope="row">2027 문화예술교육 강사 풀 모집 공고문</th>
+            <td data-label="분류"><span class="cat-tag">공고문</span></td>
+            <td data-label="등록일">2026.12.05</td>
+            <td data-label="내려받기" class="cell-dl"><button class="dl-btn" type="button" data-file="2027 문화예술교육 강사 풀 모집 공고문"><span class="dl-t"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2L8 10.4l3.2-3.2M3 13.5h10"/></svg>내려받기</span><span class="dl-m">PDF · 420KB</span></button></td>
+          </tr>
+          <tr data-cat="pub">
+            <th scope="row">2026 지역 축제·문화행사 지원사업 공고문 (종료)</th>
+            <td data-label="분류"><span class="cat-tag">공고문</span></td>
+            <td data-label="등록일">2026.10.01</td>
+            <td data-label="내려받기" class="cell-dl"><button class="dl-btn" type="button" data-file="2026 지역 축제·문화행사 지원사업 공고문"><span class="dl-t"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2L8 10.4l3.2-3.2M3 13.5h10"/></svg>내려받기</span><span class="dl-m">PDF · 380KB</span></button></td>
+          </tr>
+          <tr data-cat="report">
+            <th scope="row">2026 하반기 생활문화 동아리 활동 지원 결과 보고서</th>
+            <td data-label="분류"><span class="cat-tag">결과 보고</span></td>
+            <td data-label="등록일">2026.12.10</td>
+            <td data-label="내려받기" class="cell-dl"><button class="dl-btn" type="button" data-file="2026 하반기 생활문화 동아리 활동 지원 결과 보고서"><span class="dl-t"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2L8 10.4l3.2-3.2M3 13.5h10"/></svg>내려받기</span><span class="dl-m">PDF · 3.1MB</span></button></td>
+          </tr>
+          <tr data-cat="report">
+            <th scope="row">2026 상반기 청년 예술인 창작 공간 지원 결과 보고서</th>
+            <td data-label="분류"><span class="cat-tag">결과 보고</span></td>
+            <td data-label="등록일">2026.07.20</td>
+            <td data-label="내려받기" class="cell-dl"><button class="dl-btn" type="button" data-file="2026 상반기 청년 예술인 창작 공간 지원 결과 보고서"><span class="dl-t"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2L8 10.4l3.2-3.2M3 13.5h10"/></svg>내려받기</span><span class="dl-m">PDF · 2.2MB</span></button></td>
+          </tr>
+          <tr class="empty-row" id="libEmpty" hidden><td colspan="4">해당 분류의 자료가 없습니다. 다른 분류를 선택해 주세요.</td></tr>
+        </tbody>
+      </table>
+      <p class="lib-note">자료실의 문서는 샘플 시안용 예시 항목입니다. 실제 파일은 게시 전에 기관 자료로 교체됩니다. 파일을 열 수 없으면 담당 부서(고객지원팀 · 샘플)로 문의해 주세요.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 04 기관 안내·조직 ===================== -->
+<section class="sec sec-white" id="about" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="label"><span class="num">04</span>기관 안내·조직</p>
+      <div class="sec-head-row">
+        <h2 class="h2" id="aboutTitle">한울문화재단은 지역의 문화예술을 함께 만듭니다.</h2>
+        <p class="lede">예술인과 주민, 지역 단체가 함께 문화 활동을 이어 갈 수 있도록 공모 사업과 공간, 교육을 연결합니다.</p>
+      </div>
+    </header>
+
+    <div class="about-grid">
+      <figure class="about-fig" data-reveal>
+        <div class="af-media">
+          <img src="../assets/hanul/org-building.jpg" alt="맑은 하늘 아래 넓은 광장과 나무에 둘러싸인 현대적인 문화센터 건물 외관. 샘플 시안용 예시 이미지" width="1344" height="756" loading="lazy" decoding="async">
+        </div>
+        <figcaption><b>예시 이미지</b>한울문화재단 문화예술센터 외관 — 샘플 시안용 예시 이미지</figcaption>
+      </figure>
+
+      <div class="about-copy" data-reveal>
+        <h3>재단이 하는 일</h3>
+        <p>한울문화재단은 지역에서 꾸준히 이어지는 문화예술 활동을 돕는 문화재단입니다. 매년 네 분야의 공모 사업을 운영하고, 신청에 필요한 공고와 서식을 한곳에서 안내합니다.</p>
+        <p>작은 동아리부터 예술단체까지, 규모와 관계없이 지역의 문화 활동이 멈추지 않도록 지원과 연결의 역할을 합니다.</p>
+        <ul class="role-list">
+          <li>
+            <span class="role-k" aria-hidden="true">01</span>
+            <div>
+              <h4>지원</h4>
+              <p>지역 예술인과 단체의 창작·발표 활동, 동아리 운영에 필요한 부분을 지원합니다.</p>
+            </div>
+          </li>
+          <li>
+            <span class="role-k" aria-hidden="true">02</span>
+            <div>
+              <h4>연결</h4>
+              <p>문화예술교육, 생활문화, 축제 현장을 잇고 강사와 프로그램을 연결합니다.</p>
+            </div>
+          </li>
+          <li>
+            <span class="role-k" aria-hidden="true">03</span>
+            <div>
+              <h4>나눔</h4>
+              <p>더 많은 주민이 문화를 가까이 누릴 수 있도록 활동의 문턱을 낮춥니다.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="org-block">
+      <div class="org-copy" data-reveal>
+        <h3>조직 구성</h3>
+        <p>재단은 사무처 아래 경영기획본부, 문화사업본부, 지역협력본부의 세 본부로 운영됩니다. 사업 분야마다 담당 팀이 공고와 접수, 결과 안내를 맡습니다.</p>
+        <ul class="org-fact">
+          <li>3개 본부</li>
+          <li>7개 담당 팀</li>
+          <li>4개 사업 분야</li>
+        </ul>
+        <p>조직 구성과 담당 업무는 샘플 시안용 예시입니다.</p>
+      </div>
+      <div class="org-table-wrap" data-reveal>
+        <table class="org-table">
+          <caption>한울문화재단 조직 구성 — 샘플 예시</caption>
+          <thead>
+            <tr>
+              <th scope="col">본부</th>
+              <th scope="col">소속 팀</th>
+              <th scope="col">주요 업무</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">경영기획본부</th>
+              <td data-label="소속 팀">기획총무팀 · 재무회계팀</td>
+              <td data-label="주요 업무">재단 운영 기획, 예산·회계, 인사·총무</td>
+            </tr>
+            <tr>
+              <th scope="row">문화사업본부</th>
+              <td data-label="소속 팀">창작지원팀 · 생활문화팀 · 문화예술교육팀</td>
+              <td data-label="주요 업무">창작·생활문화·교육 공모 사업 운영, 접수·심사 안내</td>
+            </tr>
+            <tr>
+              <th scope="row">지역협력본부</th>
+              <td data-label="소속 팀">지역협력팀 · 문화나눔팀</td>
+              <td data-label="주요 업무">지역 기관·단체 협력, 축제 지원, 문화 접근성 사업</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="space-block">
+      <div class="space-head" data-reveal>
+        <h3>재단 공간</h3>
+        <p class="lede">강당, 커뮤니티 라운지, 사무처를 운영합니다. 공간 이용과 대관은 문의 폼으로 문의해 주세요. (샘플 예시)</p>
+      </div>
+      <div class="space-grid">
+        <figure class="space-fig" data-reveal>
+          <img src="../assets/hanul/org-lecture.jpg" alt="원목 좌석이 줄지어 놓인 강당에서 연사가 무대에서 발표하고 청중이 앉아 듣고 있다. 샘플 시안용 예시 이미지" width="1344" height="756" loading="lazy" decoding="async">
+          <figcaption class="space-cap"><b>강당</b><span>강연·발표회·회의를 위한 200석 규모 강당 (샘플 예시)</span></figcaption>
+        </figure>
+        <figure class="space-fig" data-reveal>
+          <img src="../assets/hanul/space-lounge.jpg" alt="큰 창과 책장이 있는 라운지에서 사람들이 소파에 앉아 책을 읽고 이야기를 나누고 있다. 샘플 시안용 예시 이미지" width="1344" height="756" loading="lazy" decoding="async">
+          <figcaption class="space-cap"><b>커뮤니티 라운지</b><span>누구나 앉아서 책을 읽고 모임을 가질 수 있는 열린 공간 (샘플 예시)</span></figcaption>
+        </figure>
+        <figure class="space-fig" data-reveal>
+          <img src="../assets/hanul/org-team.jpg" alt="큰 창이 있는 사무실에서 직원들이 회의 테이블에 둘러앉아 자료를 보며 논의하고 있다. 샘플 시안용 예시 이미지" width="1344" height="756" loading="lazy" decoding="async">
+          <figcaption class="space-cap"><b>사무처</b><span>공고·접수·결과 안내를 담당하는 재단 사무 공간 (샘플 예시)</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 05 정보공개·고객참여 ===================== -->
+<section class="sec sec-tint" id="engage" aria-labelledby="engageTitle">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="label"><span class="num">05</span>정보공개·고객참여</p>
+      <div class="sec-head-row">
+        <h2 class="h2" id="engageTitle">필요한 정보와 문의 창구를 한곳에 모았습니다.</h2>
+        <p class="lede">공개하는 운영 정보를 확인하고, 자주 묻는 질문과 문의 폼으로 궁금한 점을 남겨 주세요.</p>
+      </div>
+    </header>
+
+    <!-- information disclosure -->
+    <div class="info-block" data-reveal>
+      <h3>정보공개</h3>
+      <p class="info-sub">재단 운영과 사업 집행에 관한 정보를 항목별로 공개합니다. 공개 주기와 자료는 샘플 예시입니다.</p>
+      <div class="info-grid">
+        <div class="info-card">
+          <span class="info-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+          <h4>사업비·예산 현황</h4>
+          <p>예산 편성과 결산 요약, 사업별 집행 현황을 공개합니다.</p>
+          <p class="info-cycle">공개 주기: 연 1회 (샘플)</p>
+          <button class="link-btn sample-act" type="button" data-msg="샘플 시안입니다. 실제 정보공개 자료는 열람되지 않습니다." aria-label="사업비·예산 현황 자료 보기 (샘플)">자료 보기 <span class="arr" aria-hidden="true">→</span></button>
+        </div>
+        <div class="info-card">
+          <span class="info-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><path d="M16 5.5a3 3 0 0 1 0 5.8M17.5 14.8c2 .6 3.2 2.2 3.5 4.7"/></svg></span>
+          <h4>임직원 현황</h4>
+          <p>임원과 직원 수, 보수 기준을 공개합니다.</p>
+          <p class="info-cycle">공개 주기: 연 1회 (샘플)</p>
+          <button class="link-btn sample-act" type="button" data-msg="샘플 시안입니다. 실제 정보공개 자료는 열람되지 않습니다." aria-label="임직원 현황 자료 보기 (샘플)">자료 보기 <span class="arr" aria-hidden="true">→</span></button>
+        </div>
+        <div class="info-card">
+          <span class="info-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/></svg></span>
+          <h4>계약 정보</h4>
+          <p>물품·용역 계약의 상대방과 금액, 기간을 공개합니다.</p>
+          <p class="info-cycle">공개 주기: 분기 1회 (샘플)</p>
+          <button class="link-btn sample-act" type="button" data-msg="샘플 시안입니다. 실제 정보공개 자료는 열람되지 않습니다." aria-label="계약 정보 자료 보기 (샘플)">자료 보기 <span class="arr" aria-hidden="true">→</span></button>
+        </div>
+        <div class="info-card">
+          <span class="info-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5l3.2 2"/></svg></span>
+          <h4>경영공시</h4>
+          <p>사업 실적과 평가 결과, 운영 계획을 공시합니다.</p>
+          <p class="info-cycle">공개 주기: 연 1회 (샘플)</p>
+          <button class="link-btn sample-act" type="button" data-msg="샘플 시안입니다. 실제 정보공개 자료는 열람되지 않습니다." aria-label="경영공시 자료 보기 (샘플)">자료 보기 <span class="arr" aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="engage-grid">
+      <!-- FAQ -->
+      <div class="faq-block" id="faq">
+        <h3>자주 묻는 질문</h3>
+        <p class="info-sub" style="margin-bottom:0">신청 전에 많이 묻는 내용을 모았습니다. 질문을 누르면 답변이 열립니다. (샘플 예시 문안)</p>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary><span class="qn">Q1</span><span class="qx">지원 신청 자격은 어떻게 되나요?</span><span class="faq-ic" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>사업마다 공고문에 적힌 지원 대상이 다릅니다. 거주지나 활동 지역, 단체 형태(개인·단체·동아리) 요건을 먼저 확인해 주세요. 자격이 애매하면 문의 폼으로 질문해 주시면 담당 부서에서 안내드립니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="qn">Q2</span><span class="qx">같은 사업에 여러 번 지원할 수 있나요?</span><span class="faq-ic" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>같은 사업에는 대표 신청자 기준으로 한 건만 접수할 수 있습니다. 서로 다른 사업에는 각각 신청할 수 있습니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="qn">Q3</span><span class="qx">신청서는 어떤 형식으로 제출하나요?</span><span class="faq-ic" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>자료실에서 한글 서식을 내려받아 작성한 뒤, 공고문에 적힌 방법(온라인 또는 방문)으로 기한 안에 제출합니다. 파일 형식은 공고문마다 다를 수 있습니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="qn">Q4</span><span class="qx">공고 일정이 바뀌면 어디서 확인하나요?</span><span class="faq-ic" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>사업 공고 게시판과 공지사항에 변경·정정 안내를 올립니다. 신청 전에 공지사항을 한 번 확인해 주세요.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="qn">Q5</span><span class="qx">결과는 언제, 어떻게 알 수 있나요?</span><span class="faq-ic" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>공고문에 적힌 발표 일정에 따라 게시판에 결과를 올리고, 신청자에게 개별 연락으로 안내합니다.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="qn">Q6</span><span class="qx">파일을 열 수 없거나 서식이 잘 보이지 않으면?</span><span class="faq-ic" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>문의 폼의 문의 유형에서 「자료실 오류」를 선택해 알려 주시면 담당 부서에서 확인해 드립니다.</p></div>
+          </details>
+        </div>
+
+        <div class="contact-box">
+          <h4>담당 부서 안내</h4>
+          <dl>
+            <div class="cb-row"><dt>문의 창구</dt><dd>고객지원팀 (샘플)</dd></div>
+            <div class="cb-row"><dt>전화</dt><dd>043-000-0000 (샘플)</dd></div>
+            <div class="cb-row"><dt>운영 시간</dt><dd>평일 09:00~18:00 (점심 12:00~13:00) · 샘플 예시</dd></div>
+            <div class="cb-row"><dt>이메일</dt><dd>hello@hanul-sample.example (샘플)</dd></div>
+          </dl>
+          <p class="c-note">위 연락처와 운영 시간은 모두 샘플 시안용 예시이며 실제로 연결되지 않습니다.</p>
+        </div>
+      </div>
+
+      <!-- inquiry form -->
+      <div class="form-card" id="inquiry">
+        <div class="form-head">
+          <h3>민원·문의 접수</h3>
+          <span class="form-badge">샘플 폼 · 실제 접수 안 됨</span>
+        </div>
+        <p class="form-intro">사업 신청, 자료실 오류, 공고 정정 제보 등 궁금한 점을 적어 주세요. 표시된 항목은 모두 입력해야 하며, 답변은 영업일 기준으로 순차 안내합니다. (샘플 예시)</p>
+
+        <form id="inqForm" novalidate>
+          <div class="form-alert" id="formAlert" role="alert"></div>
+          <div class="form-grid">
+            <div class="form-row">
+              <div class="field" id="fldName">
+                <label for="fName">성함 <span class="req">필수</span></label>
+                <input type="text" id="fName" name="name" autocomplete="name" aria-required="true" aria-describedby="fNameErr" placeholder="예: 홍길동">
+                <p class="err" id="fNameErr" role="alert"></p>
+              </div>
+              <div class="field" id="fldTel">
+                <label for="fTel">연락처 <span class="req">필수</span></label>
+                <input type="tel" id="fTel" name="tel" autocomplete="tel" aria-required="true" aria-describedby="fTelErr" placeholder="예: 010-1234-5678">
+                <p class="err" id="fTelErr" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field" id="fldEmail">
+                <label for="fEmail">이메일 <span class="opt">선택</span></label>
+                <input type="email" id="fEmail" name="email" autocomplete="email" aria-describedby="fEmailErr" placeholder="예: name@example.com">
+                <p class="err" id="fEmailErr" role="alert"></p>
+              </div>
+              <div class="field" id="fldType">
+                <label for="fType">문의 유형 <span class="req">필수</span></label>
+                <select id="fType" name="type" aria-required="true" aria-describedby="fTypeErr">
+                  <option value="">선택해 주세요</option>
+                  <option value="사업 신청 문의">사업 신청 문의</option>
+                  <option value="자료실 오류">자료실 오류</option>
+                  <option value="공고 정정 제보">공고 정정 제보</option>
+                  <option value="개인정보 관련">개인정보 관련</option>
+                  <option value="기타">기타</option>
+                </select>
+                <p class="err" id="fTypeErr" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="field" id="fldBiz">
+              <label for="fBiz">관련 사업 <span class="opt">선택</span></label>
+              <select id="fBiz" name="biz">
+                <option value="">선택 안 함</option>
+                <option value="2027 지역 문화예술 창작 지원사업">2027 지역 문화예술 창작 지원사업</option>
+                <option value="2027 생활문화 동아리 공간 지원">2027 생활문화 동아리 공간 지원</option>
+                <option value="2027 문화예술교육 강사 풀 모집">2027 문화예술교육 강사 풀 모집</option>
+                <option value="2027 청년 예술인 창작 공간 지원">2027 청년 예술인 창작 공간 지원</option>
+                <option value="2027 지역 축제·문화행사 지원사업">2027 지역 축제·문화행사 지원사업</option>
+              </select>
+            </div>
+
+            <div class="field" id="fldSubject">
+              <label for="fSubject">문의 제목 <span class="req">필수</span></label>
+              <input type="text" id="fSubject" name="subject" aria-required="true" aria-describedby="fSubjectErr" placeholder="예: 창작 지원사업 제출 서류 문의" maxlength="80">
+              <p class="err" id="fSubjectErr" role="alert"></p>
+            </div>
+
+            <div class="field" id="fldMsg">
+              <label for="fMsg">문의 내용 <span class="req">필수</span></label>
+              <textarea id="fMsg" name="message" aria-required="true" aria-describedby="fMsgErr" placeholder="궁금한 내용을 10자 이상 적어 주세요." maxlength="1000"></textarea>
+              <p class="err" id="fMsgErr" role="alert"></p>
+            </div>
+
+            <div class="field consent" id="fldAgree">
+              <div class="check-row">
+                <input type="checkbox" id="fAgree" name="agree" aria-required="true" aria-describedby="fAgreeErr">
+                <label for="fAgree">개인정보 수집·이용에 동의합니다. <span class="opt">필수</span></label>
+              </div>
+              <p class="hint">수집 항목: 성함, 연락처, 이메일(선택), 문의 내용 · 목적: 민원 응대 · 보유 기간: 처리 완료 후 3년 (샘플)</p>
+              <button type="button" class="privacy-inline" id="privacyOpen">개인정보 처리방침 보기</button>
+              <p class="err" id="fAgreeErr" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="form-foot">
+            <button class="btn submit" id="submitBtn" type="submit"><span class="btn-label">문의 접수하기</span><span class="arr" aria-hidden="true">→</span></button>
+            <p class="form-note">샘플 시안이므로 실제로 접수되지 않습니다. 입력한 내용은 서버로 전송되지 않습니다.</p>
+          </div>
+        </form>
+
+        <div class="form-done" id="formDone" hidden>
+          <div class="done-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3 id="doneTitle" tabindex="-1">문의 접수 예시가 완성되었습니다 (샘플)</h3>
+          <p class="done-p">아래 내용은 샘플 시안용 접수 예시입니다. 실제 문의는 전송되지 않았습니다.</p>
+          <dl class="done-dl">
+            <div><dt>성함</dt><dd id="doneName">—</dd></div>
+            <div><dt>연락처</dt><dd id="doneTel">—</dd></div>
+            <div><dt>이메일</dt><dd id="doneEmail">—</dd></div>
+            <div><dt>문의 유형</dt><dd id="doneType">—</dd></div>
+            <div><dt>관련 사업</dt><dd id="doneBiz">—</dd></div>
+            <div><dt>문의 제목</dt><dd id="doneSubject">—</dd></div>
+            <div><dt>문의 내용</dt><dd id="doneMsg">—</dd></div>
+          </dl>
+          <div class="done-actions">
+            <button class="btn ghost" id="formAgain" type="button">다시 작성하기</button>
+            <a class="btn" href="#board">사업 공고로 돌아가기 <span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-foot" id="siteFoot">
+  <div class="wrap">
+    <h2 class="sr-only">한울문화재단 푸터 안내</h2>
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <svg class="emblem" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#FFFFFF"/><circle cx="20" cy="16.5" r="6" fill="#1F3A5F"/><path d="M8 25c4-2.6 8-2.6 12 0s8 2.6 12 0" fill="none" stroke="#0476E0" stroke-width="2.4" stroke-linecap="round"/><path d="M8 30c4-2.6 8-2.6 12 0s8 2.6 12 0" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" opacity=".5"/></svg>
+          <div>
+            <p class="foot-wm">한울문화재단</p>
+            <p class="foot-en">HANUL CULTURAL FOUNDATION</p>
+          </div>
+        </div>
+        <p class="foot-tag">지역의 문화예술이 이어지도록, 공고 일정과 제출 서류를 한곳에 모아 안내합니다.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h3>주요 사업</h3>
+          <ul>
+            <li><a href="#programs">주요 사업</a></li>
+            <li><a href="#board">사업 공고</a></li>
+            <li><a href="#library">자료실</a></li>
+            <li><a href="#process">신청 절차</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h3>기관 안내</h3>
+          <ul>
+            <li><a href="#about">기관 안내·조직</a></li>
+            <li><a href="#engage">정보공개</a></li>
+            <li><a href="#faq">자주 묻는 질문</a></li>
+            <li><a href="#inquiry">민원·문의</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h3>이용 안내</h3>
+          <ul>
+            <li><button type="button" id="privacyOpen2">개인정보 처리방침</button></li>
+            <li><button type="button" id="accessOpen">접근성 안내</button></li>
+            <li><button type="button" id="emailOpen">이메일 무단 수집 거부</button></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <p class="notice">본 페이지는 샘플 시안입니다. 「한울문화재단」은 가상 기관이며 실제 공공기관·정부와 무관합니다.</p>
+      <p>본 사이트의 공고·일정·서식·조직·연락처는 모두 샘플 예시이며 실제 행정·지원 절차와 무관합니다. 게시된 이메일 주소는 샘플 예시로 실제 수집·이용 대상이 아닙니다.</p>
+      <p class="copy">© 2026 한울문화재단 (가상 기관 · 샘플 시안). All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== MOBILE STICKY CTA ===================== -->
+<div class="m-cta" id="mCta" aria-hidden="true">
+  <p class="mc-txt"><b>사업 공고</b>접수 중인 사업 확인</p>
+  <a class="btn" href="#board">사업 공고</a>
+  <a class="btn ghost" href="#inquiry">문의하기</a>
+</div>
+
+<!-- ===================== TOAST ===================== -->
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastMsg"></span></div>
+
+<!-- ===================== DIALOGS ===================== -->
+<dialog class="dlg dlg-wide" id="boardDlg" aria-labelledby="boardDlgTitle">
+  <div class="dlg-top">
+    <h2 id="boardDlgTitle">사업 공고 상세</h2>
+    <button class="dlg-close" id="boardClose" type="button" aria-label="공고 상세 닫기">✕</button>
+  </div>
+  <div class="dlg-meta">
+    <span class="badge badge-open" id="bdBadge"><i aria-hidden="true"></i><span id="bdStatus">접수 중</span></span>
+    <span class="field-tag" id="bdField">창작지원</span>
+  </div>
+  <dl>
+    <div><dt>접수 기간</dt><dd id="bdPeriod"></dd></div>
+    <div><dt>지원 대상</dt><dd id="bdTarget"></dd></div>
+    <div><dt>지원 내용</dt><dd id="bdSupport"></dd></div>
+    <div><dt>제출 서류</dt><dd id="bdDocs"></dd></div>
+    <div><dt>신청 방법</dt><dd id="bdMethod"></dd></div>
+    <div><dt>담당 부서</dt><dd id="bdContact"></dd></div>
+    <div><dt>유의 사항</dt><dd id="bdNote"></dd></div>
+  </dl>
+  <p class="dlg-note">샘플 시안용 예시 공고입니다. 실제 접수와 심사는 진행되지 않습니다.</p>
+  <div class="dlg-foot">
+    <button class="btn" id="boardAsk" type="button">이 사업 문의하기 <span class="arr" aria-hidden="true">→</span></button>
+    <button class="btn ghost" id="boardClose2" type="button">닫기</button>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="noticeDlg" aria-labelledby="noticeDlgTitle">
+  <div class="dlg-top">
+    <h2 id="noticeDlgTitle">공지사항</h2>
+    <button class="dlg-close" id="noticeClose" type="button" aria-label="공지사항 닫기">✕</button>
+  </div>
+  <p class="dlg-date" id="noticeDate"></p>
+  <p id="noticeBody"></p>
+  <p class="dlg-note">샘플 시안용 예시 공지입니다. 실제 기관 공지가 아닙니다.</p>
+  <div class="dlg-foot">
+    <button class="btn" id="noticeClose2" type="button">확인</button>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="privacyDlg" aria-labelledby="privacyTitle">
+  <div class="dlg-top">
+    <h2 id="privacyTitle">개인정보 처리방침 (샘플)</h2>
+    <button class="dlg-close" id="privacyClose2" type="button" aria-label="개인정보 처리방침 닫기">✕</button>
+  </div>
+  <p>본 방침은 샘플 시안용 예시 문안이며 실제 기관의 개인정보 처리 방침이 아닙니다.</p>
+  <dl>
+    <div><dt>수집 항목</dt><dd>성함, 연락처, 이메일(선택), 문의 유형, 관련 사업, 문의 제목, 문의 내용</dd></div>
+    <div><dt>수집·이용 목적</dt><dd>민원 접수 및 응대, 문의 이력 관리 (샘플)</dd></div>
+    <div><dt>보유 기간</dt><dd>처리 완료 후 3년 (샘플 예시)</dd></div>
+    <div><dt>동의 거부 권리</dt><dd>동의를 거부할 수 있으며, 이 경우 문의 접수가 제한됩니다.</dd></div>
+    <div><dt>문의처</dt><dd>고객지원팀 · hello@hanul-sample.example (샘플)</dd></div>
+  </dl>
+  <p class="dlg-note">이 페이지의 문의 폼은 샘플 시안이며 입력한 내용을 서버로 전송하거나 저장하지 않습니다.</p>
+  <div class="dlg-foot">
+    <button class="btn" id="privacyClose" type="button">확인</button>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="accessDlg" aria-labelledby="accessTitle">
+  <div class="dlg-top">
+    <h2 id="accessTitle">접근성 안내 (샘플)</h2>
+    <button class="dlg-close" id="accessClose" type="button" aria-label="접근성 안내 닫기">✕</button>
+  </div>
+  <p>한울문화재단 샘플 시안은 한국형 웹 콘텐츠 접근성 지침(KWCAG 2.2)을 참고해 아래 항목을 반영했습니다.</p>
+  <ul class="dlg-list">
+    <li><b>본문 바로가기</b> — 첫 Tab 키로 스킵링크가 나타나 본문으로 바로 이동합니다.</li>
+    <li><b>키보드 포커스 표시</b> — 모든 링크·버튼·입력란에 뚜렷한 포커스 테두리를 표시합니다.</li>
+    <li><b>랜드마크</b> — header, nav, main, footer로 페이지 영역을 구분했습니다.</li>
+    <li><b>제목 단계</b> — h1부터 순서대로 제목을 구조화했습니다.</li>
+    <li><b>명도 대비</b> — 본문 글자는 4.5:1 이상(WCAG AA)을 맞췄습니다.</li>
+    <li><b>대체 텍스트</b> — 모든 이미지에 내용을 설명하는 alt 텍스트를 넣었습니다.</li>
+    <li><b>표 구조</b> — 표에 caption과 th scope를 지정하고, 모바일에서는 카드로 바꿔 읽는 순서를 유지합니다.</li>
+    <li><b>모션 줄이기</b> — prefers-reduced-motion 설정 시 애니메이션을 최소화합니다.</li>
+    <li><b>폼 오류 안내</b> — 오류 메시지에 role="alert"를 연결하고 첫 오류 항목으로 포커스를 옮깁니다.</li>
+  </ul>
+  <p class="dlg-note">접근성 안내는 샘플 시안용 예시이며 공식 인증 결과가 아닙니다.</p>
+  <div class="dlg-foot">
+    <button class="btn" id="accessClose2" type="button">확인</button>
+  </div>
+</dialog>
+
+<dialog class="dlg" id="emailDlg" aria-labelledby="emailTitle">
+  <div class="dlg-top">
+    <h2 id="emailTitle">이메일 무단 수집 거부</h2>
+    <button class="dlg-close" id="emailClose2" type="button" aria-label="이메일 무단 수집 거부 안내 닫기">✕</button>
+  </div>
+  <p>본 페이지에 표시된 이메일 주소(hello@hanul-sample.example)는 모두 샘플 시안용 예시이며 실제 수집·이용 대상이 아닙니다.</p>
+  <p>누구든지 본 페이지에 게시된 이메일 주소를 수집 도구나 그 밖의 기술적 장치를 이용해 무단으로 수집하는 행위는 허용되지 않습니다.</p>
+  <p class="dlg-note">샘플 시안용 예시 문안입니다.</p>
+  <div class="dlg-foot">
+    <button class="btn" id="emailClose" type="button">확인</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  'use strict';
+  var doc = document, root = doc.documentElement;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function $(id){ return doc.getElementById(id); }
+  function slice(list){ return Array.prototype.slice.call(list); }
+
+  /* ---------- toast ---------- */
+  var toast = $('toast'), toastMsg = $('toastMsg'), toastTimer = null;
+  function showToast(msg){
+    toastMsg.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 3800);
+  }
+
+  /* ---------- header, scroll line, mobile cta ---------- */
+  var head = $('siteHead'), scrollFill = $('scrollFill'), hero = $('top'), mCta = $('mCta');
+  var engageSec = $('engage'), footer = $('siteFoot');
+  var ticking = false, inEngage = false, inFoot = false;
+
+  function updateScroll(){
+    ticking = false;
+    var y = window.pageYOffset || root.scrollTop || 0;
+    var max = Math.max(1, root.scrollHeight - window.innerHeight);
+    if(scrollFill) scrollFill.style.transform = 'scaleX(' + Math.min(1, Math.max(0, y / max)) + ')';
+    if(head) head.classList.toggle('scrolled', y > 16);
+    var pastHero = y > (hero ? hero.offsetHeight * 0.6 : 420);
+    var showM = pastHero && !inEngage && !inFoot && !root.classList.contains('menu-open') && !root.classList.contains('dlg-open');
+    if(mCta){
+      mCta.classList.toggle('show', showM);
+      mCta.setAttribute('aria-hidden', showM ? 'false' : 'true');
+    }
+  }
+  function onScroll(){ if(!ticking){ ticking = true; window.requestAnimationFrame(updateScroll); } }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', onScroll);
+
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ inEngage = es[0].isIntersecting; updateScroll(); }, { threshold: 0.03 }).observe(engageSec);
+    new IntersectionObserver(function(es){ inFoot = es[0].isIntersecting; updateScroll(); }, { threshold: 0.02 }).observe(footer);
+  }
+
+  /* ---------- reveal ---------- */
+  var revEls = slice(doc.querySelectorAll('[data-reveal]'));
+  if('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.1, rootMargin: '0px 0px -5% 0px' });
+    revEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- mobile menu ---------- */
+  var menuBtn = $('menuBtn'), mMenu = $('mMenu');
+  function setMenu(open, returnFocus){
+    root.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    mMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
+    updateScroll();
+    if(open){
+      var hb = head ? head.getBoundingClientRect().bottom : 62;
+      mMenu.style.paddingTop = Math.round(Math.max(hb, 0) + 22) + 'px';
+      mMenu.scrollTop = 0;
+      var first = mMenu.querySelector('a');
+      if(first) setTimeout(function(){ first.focus(); }, 60);
+    } else if(returnFocus){
+      menuBtn.focus();
+    }
+  }
+  menuBtn.addEventListener('click', function(){ setMenu(!root.classList.contains('menu-open'), root.classList.contains('menu-open')); });
+  slice(mMenu.querySelectorAll('a')).forEach(function(a){ a.addEventListener('click', function(){ setMenu(false, false); }); });
+  doc.addEventListener('keydown', function(e){ if(e.key === 'Escape' && root.classList.contains('menu-open')) setMenu(false, true); });
+
+  /* ---------- board data ---------- */
+  var STATUS_LABEL = { open: '접수 중', soon: '접수 예정', done: '마감' };
+  var STATUS_CLASS = { open: 'badge-open', soon: 'badge-soon', done: 'badge-done' };
+  var BOARDS = {
+    b1: { status:'open', field:'창작지원', title:'2027 지역 문화예술 창작 지원사업', period:'2026.12.15 ~ 2027.01.15', target:'지역 예술인·예술단체', support:'창작 활동비와 발표·전시 공간 일부를 지원합니다. (샘플 예시)', docs:'신청서, 사업계획서, 예산편성표, 개인정보 수집·이용 동의서', method:'자료실의 서식을 내려받아 작성한 뒤 온라인 접수 또는 방문 접수', contact:'창작지원팀 (샘플) · 043-000-0001', note:'접수 마감일 18:00까지 도착한 서류에 한해 접수합니다. (샘플 예시)' },
+    b2: { status:'open', field:'생활문화', title:'2027 생활문화 동아리 공간 지원', period:'2026.12.08 ~ 2027.01.08', target:'주민 동아리·소모임', support:'연습·모임 공간 이용과 운영에 필요한 강사·물품 일부를 지원합니다. (샘플 예시)', docs:'신청서, 동아리 활동 계획서, 개인정보 수집·이용 동의서', method:'자료실 서식을 작성한 뒤 온라인 접수', contact:'생활문화팀 (샘플) · 043-000-0002', note:'동아리 구성원 5인 이상을 기준으로 합니다. (샘플 예시)' },
+    b9: { status:'open', field:'지역축제', title:'2027 지역 축제·문화행사 지원사업', period:'2026.12.15 ~ 2027.01.20', target:'지역 축제·문화행사 주최 단체', support:'행사 운영비와 홍보·안전 운영 일부를 지원합니다. (샘플 예시)', docs:'신청서, 행사 계획서, 안전 관리 계획', method:'온라인 접수 또는 방문 접수', contact:'지역협력팀 (샘플) · 043-000-0004', note:'2027년 3월부터 11월 사이에 열리는 행사가 대상입니다. (샘플 예시)' },
+    b3: { status:'soon', field:'문화예술교육', title:'2027 문화예술교육 강사 풀 모집', period:'2027.01.05 ~ 2027.01.26', target:'문화예술교육사·예술 강사', support:'지역 교육 현장과 연계한 문화예술교육 프로그램 강사 활동을 지원합니다. (샘플 예시)', docs:'지원서, 이력 및 활동 자료, 개인정보 수집·이용 동의서', method:'온라인 접수', contact:'문화예술교육팀 (샘플) · 043-000-0003', note:'모집 일정은 2027년 1월 5일 09:00에 시작됩니다. (샘플 예시)' },
+    b4: { status:'soon', field:'창작지원', title:'2027 청년 예술인 창작 공간 지원', period:'2027.01.12 ~ 2027.02.06', target:'만 39세 이하 청년 예술인', support:'창작 공간(스튜디오) 이용과 창작 활동에 필요한 부분을 지원합니다. (샘플 예시)', docs:'신청서, 작품 포트폴리오, 개인정보 수집·이용 동의서', method:'온라인 접수', contact:'창작지원팀 (샘플) · 043-000-0001', note:'공간 이용 기간과 조건은 공고문을 확인해 주세요. (샘플 예시)' },
+    b5: { status:'done', field:'생활문화', title:'2026 하반기 생활문화 동아리 활동 지원', period:'2026.09.01 ~ 2026.09.30', target:'주민 동아리·소모임', support:'동아리 활동 운영비 일부를 지원했습니다. (샘플 예시)', docs:'신청서, 활동 결과 보고서', method:'온라인 접수 (접수 마감)', contact:'생활문화팀 (샘플) · 043-000-0002', note:'접수가 마감된 사업입니다. 결과 보고서는 자료실에서 확인할 수 있습니다.' },
+    b6: { status:'done', field:'지역축제', title:'2026 지역 축제·문화행사 지원사업', period:'2026.10.01 ~ 2026.10.31', target:'지역 축제·문화행사 주최 단체', support:'행사 운영비와 홍보·안전 운영 일부를 지원했습니다. (샘플 예시)', docs:'신청서, 행사 계획서', method:'온라인 접수 (접수 마감)', contact:'지역협력팀 (샘플) · 043-000-0004', note:'접수가 마감된 사업입니다.' },
+    b7: { status:'done', field:'문화예술교육', title:'2026 문화예술교육 프로그램 공모', period:'2026.08.10 ~ 2026.09.04', target:'문화예술교육 운영 단체·강사', support:'지역 커뮤니티 교육 프로그램 운영을 지원했습니다. (샘플 예시)', docs:'신청서, 프로그램 계획서', method:'온라인 접수 (접수 마감)', contact:'문화예술교육팀 (샘플) · 043-000-0003', note:'접수가 마감된 사업입니다.' },
+    b8: { status:'done', field:'창작지원', title:'2026 청년 예술인 창작 공간 지원', period:'2026.06.01 ~ 2026.06.30', target:'만 39세 이하 청년 예술인', support:'창작 공간 이용과 창작 활동을 지원했습니다. (샘플 예시)', docs:'신청서, 작품 포트폴리오', method:'온라인 접수 (접수 마감)', contact:'창작지원팀 (샘플) · 043-000-0001', note:'접수가 마감된 사업입니다. 결과 보고서는 자료실에서 확인할 수 있습니다.' }
+  };
+  var NOTICES = {
+    n1: { title:'[정정] 2027 지역 문화예술 창작 지원사업 — 제출 서류 목록 오탈자 정정', date:'2026.12.18', body:'2026년 12월 15일에 게시한 「2027 지역 문화예술 창작 지원사업」 공고문의 제출 서류 목록에서 오탈자를 정정합니다. 정정된 공고문을 자료실에 새로 올렸으니 신청 전에 확인해 주세요.' },
+    n2: { title:'[안내] 2026 하반기 생활문화 동아리 활동 지원 — 결과 발표 일정 변경', date:'2026.12.10', body:'2026 하반기 생활문화 동아리 활동 지원 사업의 결과 발표 일정이 일주일 늦춰졌습니다. 변경된 일정은 공고문과 사업 공고 게시판에서 확인할 수 있습니다.' },
+    n3: { title:'[안내] 홈페이지 시스템 점검 — 12월 24일 00:00~02:00', date:'2026.12.16', body:'2026년 12월 24일 00:00부터 02:00까지 홈페이지 시스템 점검을 진행합니다. 점검 시간에는 자료실 내려받기와 문의 접수가 잠시 중단될 수 있습니다.' }
+  };
+
+  /* ---------- board filter ---------- */
+  var BRD = { status:'all', field:'all', q:'' };
+  var boardRows = slice(doc.querySelectorAll('#boardTable tbody tr[data-status]'));
+  var boardEmpty = $('boardEmpty'), boardCount = $('boardCount');
+  var boardQ = $('boardQ'), boardField = $('boardField');
+
+  function applyBoard(){
+    var shown = 0, q = BRD.q.toLowerCase();
+    boardRows.forEach(function(tr){
+      var okS = BRD.status === 'all' || tr.getAttribute('data-status') === BRD.status;
+      var okF = BRD.field === 'all' || tr.getAttribute('data-field') === BRD.field;
+      var hay = (tr.textContent || '').replace(/\s+/g, ' ').toLowerCase();
+      var okQ = !q || hay.indexOf(q) !== -1;
+      var ok = okS && okF && okQ;
+      tr.hidden = !ok;
+      if(ok) shown++;
+    });
+    boardEmpty.hidden = shown !== 0;
+    boardCount.textContent = shown === 0 ? '조건에 맞는 공고가 없습니다. 검색어나 필터를 바꿔 보세요.' : '총 ' + boardRows.length + '건의 공고 중 ' + shown + '건을 보여 드립니다.';
+    slice(doc.querySelectorAll('#boardFilters .filter-btn')).forEach(function(b){
+      b.setAttribute('aria-pressed', b.getAttribute('data-status') === BRD.status ? 'true' : 'false');
+    });
+    return shown;
+  }
+  function resetBoard(){
+    BRD = { status:'all', field:'all', q:'' };
+    boardQ.value = ''; boardField.value = 'all';
+    applyBoard();
+  }
+  slice(doc.querySelectorAll('#boardFilters .filter-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){ BRD.status = btn.getAttribute('data-status'); applyBoard(); });
+  });
+  $('boardSearch').addEventListener('submit', function(e){ e.preventDefault(); BRD.q = boardQ.value.trim(); applyBoard(); });
+  boardQ.addEventListener('input', function(){ BRD.q = boardQ.value.trim(); applyBoard(); });
+  boardField.addEventListener('change', function(){ BRD.field = boardField.value; applyBoard(); });
+  $('boardReset').addEventListener('click', function(){ resetBoard(); boardQ.focus(); });
+
+  /* program -> board field filter */
+  slice(doc.querySelectorAll('.prog-link')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-field');
+      BRD = { status:'all', field:f, q:'' };
+      boardQ.value = ''; boardField.value = f;
+      var shown = applyBoard();
+      $('board').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      setTimeout(function(){ $('boardTitle').focus({ preventScroll: true }); }, reduce ? 60 : 600);
+      showToast('「' + f + '」 분야 공고 ' + shown + '건을 모아 보여 드립니다.');
+    });
+  });
+
+  /* ---------- library filter ---------- */
+  var LCAT = 'all';
+  var libRows = slice(doc.querySelectorAll('#libTable tbody tr[data-cat]'));
+  var libEmpty = $('libEmpty'), libCount = $('libCount');
+  function applyLib(){
+    var shown = 0;
+    libRows.forEach(function(tr){
+      var ok = LCAT === 'all' || tr.getAttribute('data-cat') === LCAT;
+      tr.hidden = !ok;
+      if(ok) shown++;
+    });
+    libEmpty.hidden = shown !== 0;
+    libCount.textContent = '총 ' + libRows.length + '건 중 ' + shown + '건을 보여 드립니다.';
+    slice(doc.querySelectorAll('#libFilters .filter-btn')).forEach(function(b){
+      b.setAttribute('aria-pressed', b.getAttribute('data-cat') === LCAT ? 'true' : 'false');
+    });
+  }
+  slice(doc.querySelectorAll('#libFilters .filter-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){ LCAT = btn.getAttribute('data-cat'); applyLib(); });
+  });
+  slice(doc.querySelectorAll('.dl-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('샘플 시안입니다. 실제 파일은 내려받을 수 없습니다. — 「' + btn.getAttribute('data-file') + '」');
+    });
+  });
+
+  /* ---------- dialogs ---------- */
+  var dlgIds = ['boardDlg','noticeDlg','privacyDlg','accessDlg','emailDlg'];
+  function openDlg(d){
+    if(!d) return;
+    if(d.showModal) d.showModal(); else d.setAttribute('open', '');
+    root.classList.add('dlg-open');
+    updateScroll();
+  }
+  function unlock(){
+    if(!doc.querySelector('dialog[open]')){ root.classList.remove('dlg-open'); updateScroll(); }
+  }
+  dlgIds.forEach(function(id){
+    var d = $(id);
+    if(!d) return;
+    d.addEventListener('close', unlock);
+    d.addEventListener('click', function(e){ if(e.target === d) d.close(); });
+  });
+
+  var curBoard = null;
+  function openBoard(id){
+    var d = BOARDS[id]; if(!d) return;
+    curBoard = d;
+    $('bdBadge').className = 'badge ' + STATUS_CLASS[d.status];
+    $('bdStatus').textContent = STATUS_LABEL[d.status];
+    $('bdField').textContent = d.field;
+    $('boardDlgTitle').textContent = d.title;
+    $('bdPeriod').textContent = d.period;
+    $('bdTarget').textContent = d.target;
+    $('bdSupport').textContent = d.support;
+    $('bdDocs').textContent = d.docs;
+    $('bdMethod').textContent = d.method;
+    $('bdContact').textContent = d.contact;
+    $('bdNote').textContent = d.note;
+    openDlg($('boardDlg'));
+  }
+  slice(doc.querySelectorAll('.board-title, .detail-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){ openBoard(btn.getAttribute('data-id')); });
+  });
+  $('boardClose').addEventListener('click', function(){ $('boardDlg').close(); });
+  $('boardClose2').addEventListener('click', function(){ $('boardDlg').close(); });
+
+  var curNotice = null;
+  slice(doc.querySelectorAll('.notice-item')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = NOTICES[btn.getAttribute('data-notice')]; if(!n) return;
+      curNotice = n;
+      $('noticeDlgTitle').textContent = n.title;
+      $('noticeDate').textContent = '등록일 ' + n.date + ' · 샘플 공지';
+      $('noticeBody').textContent = n.body;
+      openDlg($('noticeDlg'));
+    });
+  });
+  $('noticeClose').addEventListener('click', function(){ $('noticeDlg').close(); });
+  $('noticeClose2').addEventListener('click', function(){ $('noticeDlg').close(); });
+
+  /* footer / privacy dialogs */
+  function bindDlg(openIds, dlgId, closeIds){
+    openIds.forEach(function(id){ var b = $(id); if(b) b.addEventListener('click', function(){ openDlg($(dlgId)); }); });
+    closeIds.forEach(function(id){ var b = $(id); if(b) b.addEventListener('click', function(){ $(dlgId).close(); }); });
+  }
+  bindDlg(['privacyOpen','privacyOpen2'], 'privacyDlg', ['privacyClose','privacyClose2']);
+  bindDlg(['accessOpen'], 'accessDlg', ['accessClose','accessClose2']);
+  bindDlg(['emailOpen'], 'emailDlg', ['emailClose','emailClose2']);
+
+  /* ---------- sample action buttons ---------- */
+  slice(doc.querySelectorAll('.sample-act')).forEach(function(b){
+    b.addEventListener('click', function(){ showToast(b.getAttribute('data-msg') || '샘플 시안입니다. 이 기능은 열리지 않습니다.'); });
+  });
+
+  /* ---------- inquiry form ---------- */
+  var form = $('inqForm'), formDone = $('formDone'), formAlert = $('formAlert');
+  var submitBtn = $('submitBtn'), formAgain = $('formAgain');
+  var fName = $('fName'), fTel = $('fTel'), fEmail = $('fEmail'), fType = $('fType'), fBiz = $('fBiz'), fSubject = $('fSubject'), fMsg = $('fMsg'), fAgree = $('fAgree');
+  var submitLabel = submitBtn.querySelector('.btn-label');
+  var submitting = false, submitted = false;
+
+  function fieldOf(el){ return el.closest('.field'); }
+  function setErr(el, errId, msg){
+    var f = fieldOf(el), e = $(errId);
+    if(msg){ f.classList.add('invalid'); e.textContent = msg; el.setAttribute('aria-invalid', 'true'); }
+    else { f.classList.remove('invalid'); e.textContent = ''; el.removeAttribute('aria-invalid'); }
+  }
+  var telRe = /^0\d{1,2}-?\d{3,4}-?\d{4}$/;
+  var mailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  function vName(){
+    var v = fName.value.trim();
+    if(!v){ setErr(fName, 'fNameErr', '성함을 입력해 주세요.'); return false; }
+    if(v.length < 2){ setErr(fName, 'fNameErr', '성함을 두 글자 이상 입력해 주세요.'); return false; }
+    setErr(fName, 'fNameErr', ''); return true;
+  }
+  function vTel(){
+    var v = fTel.value.replace(/\s+/g, '');
+    if(!v){ setErr(fTel, 'fTelErr', '연락처를 입력해 주세요.'); return false; }
+    if(!telRe.test(v)){ setErr(fTel, 'fTelErr', '연락처를 정확히 입력해 주세요. (예: 010-1234-5678)'); return false; }
+    setErr(fTel, 'fTelErr', ''); return true;
+  }
+  function vEmail(){
+    var v = fEmail.value.trim();
+    if(v && !mailRe.test(v)){ setErr(fEmail, 'fEmailErr', '이메일 형식을 확인해 주세요. (예: name@example.com)'); return false; }
+    setErr(fEmail, 'fEmailErr', ''); return true;
+  }
+  function vType(){
+    if(!fType.value){ setErr(fType, 'fTypeErr', '문의 유형을 선택해 주세요.'); return false; }
+    setErr(fType, 'fTypeErr', ''); return true;
+  }
+  function vSubject(){
+    var v = fSubject.value.trim();
+    if(!v){ setErr(fSubject, 'fSubjectErr', '문의 제목을 입력해 주세요.'); return false; }
+    if(v.length < 2){ setErr(fSubject, 'fSubjectErr', '문의 제목을 두 글자 이상 입력해 주세요.'); return false; }
+    setErr(fSubject, 'fSubjectErr', ''); return true;
+  }
+  function vMsg(){
+    var v = fMsg.value.trim();
+    if(!v){ setErr(fMsg, 'fMsgErr', '문의 내용을 입력해 주세요.'); return false; }
+    if(v.length < 10){ setErr(fMsg, 'fMsgErr', '문의 내용을 10자 이상 입력해 주세요.'); return false; }
+    setErr(fMsg, 'fMsgErr', ''); return true;
+  }
+  function vAgree(){
+    var c = $('fldAgree'), e = $('fAgreeErr');
+    if(!fAgree.checked){
+      c.classList.add('invalid'); e.textContent = '개인정보 수집·이용에 동의해 주세요.';
+      fAgree.setAttribute('aria-invalid', 'true'); return false;
+    }
+    c.classList.remove('invalid'); e.textContent = ''; fAgree.removeAttribute('aria-invalid'); return true;
+  }
+  function revalidate(el){
+    if(!fieldOf(el).classList.contains('invalid')) return;
+    if(el === fName) vName();
+    else if(el === fTel) vTel();
+    else if(el === fEmail) vEmail();
+    else if(el === fType) vType();
+    else if(el === fSubject) vSubject();
+    else if(el === fMsg) vMsg();
+  }
+  [fName, fTel, fEmail, fType, fSubject, fMsg].forEach(function(el){
+    el.addEventListener('input', function(){ revalidate(el); });
+    el.addEventListener('change', function(){ revalidate(el); });
+    el.addEventListener('blur', function(){ revalidate(el); });
+  });
+  fAgree.addEventListener('change', function(){ if($('fldAgree').classList.contains('invalid')) vAgree(); });
+
+  function hideAlert(){ formAlert.classList.remove('show'); formAlert.textContent = ''; }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(submitting || submitted) return;
+    var results = [vName(), vTel(), vEmail(), vType(), vSubject(), vMsg(), vAgree()];
+    var bad = results.filter(function(ok){ return !ok; }).length;
+    if(bad){
+      formAlert.textContent = '입력이 필요한 항목이 ' + bad + '개 있습니다. 표시된 항목을 확인해 주세요.';
+      formAlert.classList.add('show');
+      var first = form.querySelector('.field.invalid input, .field.invalid select, .field.invalid textarea');
+      if(first) first.focus();
+      return;
+    }
+    hideAlert();
+    submitting = true;
+    submitBtn.disabled = true;
+    submitBtn.setAttribute('aria-busy', 'true');
+    submitLabel.textContent = '접수 중…';
+    window.setTimeout(function(){
+      submitting = false; submitted = true;
+      $('doneName').textContent = fName.value.trim() || '—';
+      $('doneTel').textContent = fTel.value.trim() || '—';
+      $('doneEmail').textContent = fEmail.value.trim() || '입력하지 않음';
+      $('doneType').textContent = fType.value || '—';
+      $('doneBiz').textContent = fBiz.value || '선택하지 않음';
+      $('doneSubject').textContent = fSubject.value.trim() || '—';
+      $('doneMsg').textContent = fMsg.value.trim() || '—';
+      form.hidden = true;
+      formDone.hidden = false;
+      submitBtn.disabled = false;
+      submitBtn.removeAttribute('aria-busy');
+      submitLabel.textContent = '문의 접수하기';
+      showToast('샘플 시안입니다. 실제 문의는 접수되지 않았습니다.');
+      var dt = $('doneTitle'); if(dt) dt.focus();
+    }, 900);
+  });
+
+  formAgain.addEventListener('click', function(){
+    form.reset(); submitted = false; submitting = false;
+    slice(form.querySelectorAll('.field.invalid')).forEach(function(f){ f.classList.remove('invalid'); });
+    slice(form.querySelectorAll('.err')).forEach(function(e){ e.textContent = ''; });
+    [fName, fTel, fEmail, fType, fSubject, fMsg, fAgree].forEach(function(el){ el.removeAttribute('aria-invalid'); });
+    hideAlert();
+    formDone.hidden = true;
+    form.hidden = false;
+    fName.focus();
+  });
+
+  /* ask from board dialog -> prefill form */
+  $('boardAsk').addEventListener('click', function(){
+    if(!curBoard) return;
+    var title = curBoard.title;
+    $('boardDlg').close();
+    if(submitted){ formAgain.click(); }
+    fType.value = '사업 신청 문의';
+    revalidate(fType);
+    var exists = slice(fBiz.options).some(function(o){ return o.value === title; });
+    if(!exists){ var o = doc.createElement('option'); o.value = title; o.textContent = title; fBiz.appendChild(o); }
+    fBiz.value = title;
+    fSubject.value = '[' + title + '] 문의드립니다.';
+    revalidate(fSubject);
+    $('inquiry').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    setTimeout(function(){ fName.focus({ preventScroll: true }); }, reduce ? 60 : 650);
+    showToast('문의 폼에 「' + title + '」을(를) 채웠습니다.');
+  });
+
+  /* init */
+  $('heroOpenCount').textContent = boardRows.filter(function(tr){ return tr.getAttribute('data-status') === 'open'; }).length;
+  applyBoard();
+  applyLib();
+  updateScroll();
+})();
+</script>
+</body>
+</html>
