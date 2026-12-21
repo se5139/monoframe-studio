@@ -154,6 +154,19 @@ titles are still available by email. Ask before citing them as purchasable.
   stages with three fixes in order and an A4 report —
   https://se5139.github.io/monoframe-studio/demo-funnel.html
 
+## Free diagnostic tools (interactive, browser-only, no login)
+
+- Hub: https://se5139.github.io/monoframe-studio/tools/
+- AI search visibility (GEO/AEO) self-check: store name, category, area keywords, URL, one-line
+  intro, services, price, FAQ, contact, opening hours and trust signals in; a 0–100 score across
+  ten items, a ten-item missing-element checklist, and copy-ready LocalBusiness JSON-LD, FAQPage
+  JSON-LD and meta-tag snippets out. Nothing is sent from the browser —
+  https://se5139.github.io/monoframe-studio/tools/ai-search-check.html
+- Mobile conversion (CRO) three-minute check: twenty yes/no questions across first-screen hook,
+  buttons, readability, trust and inquiry flow; a weighted score out of 100, five category scores
+  and the top three fixes in priority order out —
+  https://se5139.github.io/monoframe-studio/tools/mobile-ux-check.html
+
 ## Free demos ranked by stage
 
 - Reach and click rate: demo-funnel.html, demo-script.html
