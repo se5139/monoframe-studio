@@ -131,7 +131,7 @@
         {
           "@type": "Question",
           "name": "결과를 더 자세히 받고 싶으면 어떻게 하나요?",
-          "acceptedAnswer": {"@type": "Answer", "text": "점수의 근거와 항목별 Before/After 문장을 담은 상세 PDF 진단표를 9,900원에 제공합니다. 결과 화면 옆의 문의 버튼으로 이메일(snsk5139@gmail.com)을 보내 주시면 영업일 1일 안에 답장합니다. 홈페이지 제작·리뉴얼은 다섯 업종 데모를 먼저 보고 상담하실 수 있습니다."}
+          "acceptedAnswer": {"@type": "Answer", "text": "점수의 근거와 항목별 Before/After 문장을 담은 상세 PDF 진단표를 9,900원에 제공합니다. 결과 화면 옆의 문의 버튼으로 이메일(snsk5139@gmail.com) 또는 카카오톡 1:1 무료 상담(https://open.kakao.com/o/sm68Np2i)을 보내 주시면 영업일 1일 안에 답장합니다. 홈페이지 제작·리뉴얼은 다섯 업종 데모를 먼저 보고 상담하실 수 있습니다."}
         }
       ]
     }
@@ -277,6 +277,8 @@
   .btn-primary:hover{background:var(--brass-2);color:#141414;text-decoration:none}
   .btn-ghost{border:1px solid var(--line);color:var(--paper);background:transparent}
   .btn-ghost:hover{border-color:var(--brass);text-decoration:none;color:var(--paper)}
+  .btn-kakao{border:1px solid var(--brass);color:var(--brass-2);background:rgba(201,180,139,.08)}
+  .btn-kakao:hover{border-color:var(--brass);background:var(--brass);color:#141414;text-decoration:none}
   .card-cta .note{font-size:.76rem;color:var(--muted);margin:.8rem 0 0;line-height:1.55}
 
   /* checklist */
@@ -574,6 +576,7 @@
             <p class="small">점수의 근거와 항목별 Before/After 문장, 스니펫 적용 순서를 PDF로 정리해 보내 드립니다.</p>
             <div class="cta-stack">
               <a class="btn btn-primary" data-cta-mail href="mailto:snsk5139@gmail.com?subject=%5BAI%20%EA%B2%80%EC%83%89%20%EB%85%B8%EC%B6%9C%20%EC%A7%84%EB%8B%A8%5D%20%EC%83%81%EC%84%B8%20PDF%20%EC%A7%84%EB%8B%A8%ED%91%9C%20%EB%AC%B8%EC%9D%98">9,900원 상세 PDF 진단표 문의</a>
+              <a class="btn btn-kakao" href="https://open.kakao.com/o/sm68Np2i" target="_blank" rel="noopener noreferrer">카카오톡 1:1 무료 상담 <span aria-hidden="true">↗</span></a>
               <a class="btn btn-ghost" href="https://se5139.github.io/monoframe-studio/samples/" target="_blank" rel="noopener">홈페이지 제작·리뉴얼 상담 — 데모 5종 보기 <span aria-hidden="true">↗</span></a>
             </div>
             <p class="note">공개된 정보만으로 진행하며, 결제는 확인 후 안내합니다. 계좌·카드 정보를 메일로 요청하지 않습니다.</p>
@@ -615,7 +618,7 @@
         <details><summary>생성한 JSON-LD를 그대로 홈페이지에 붙여도 되나요?</summary><p>네. 입력하신 상호·업종·지역·주소·서비스·FAQ 값만으로 Schema.org 형식에 맞춰 만든 코드입니다. 홈페이지 &lt;head&gt; 안의 &lt;script type="application/ld+json"&gt; 태그에 넣은 뒤, 실제 사업자 정보와 다른 곳이 없는지 확인하고 검색엔진의 구조화 데이터 검증 도구로 한 번 확인하시길 권합니다.</p></details>
         <details><summary>FAQPage 스키마는 어디에 도움이 되나요?</summary><p>구글·빙 같은 검색엔진의 리치 결과와 AI 검색이 질문과 답변 구조를 이해하는 데 쓰입니다. 검색 노출이나 순위를 보장하지는 않습니다.</p></details>
         <details><summary>어떤 업종에 쓸 수 있나요?</summary><p>한식·외식업, 카페·베이커리, 미용·네일, 병원·의원, 학원·교육, 부동산, 세무·회계·법무, 건설·인테리어, 제조·B2B, 온라인 쇼핑몰, 기타 서비스까지 11개 업종을 고를 수 있고, 업종마다 맞는 Schema.org 유형을 선택해 스니펫을 만듭니다.</p></details>
-        <details><summary>결과를 더 자세히 받고 싶으면 어떻게 하나요?</summary><p>점수의 근거와 항목별 Before/After 문장을 담은 상세 PDF 진단표를 9,900원에 제공합니다. 결과 화면 옆의 문의 버튼으로 이메일(<a href="mailto:snsk5139@gmail.com">snsk5139@gmail.com</a>)을 보내 주시면 영업일 1일 안에 답장합니다. 홈페이지 제작·리뉴얼은 <a href="../samples/">다섯 업종 데모</a>를 먼저 보고 상담하실 수 있습니다.</p></details>
+        <details><summary>결과를 더 자세히 받고 싶으면 어떻게 하나요?</summary><p>점수의 근거와 항목별 Before/After 문장을 담은 상세 PDF 진단표를 9,900원에 제공합니다. 결과 화면 옆의 문의 버튼으로 이메일(<a href="mailto:snsk5139@gmail.com">snsk5139@gmail.com</a>) 또는 <a href="https://open.kakao.com/o/sm68Np2i" target="_blank" rel="noopener noreferrer">카카오톡 1:1 무료 상담</a>을 보내 주시면 영업일 1일 안에 답장합니다. 홈페이지 제작·리뉴얼은 <a href="../samples/">다섯 업종 데모</a>를 먼저 보고 상담하실 수 있습니다.</p></details>
       </div>
     </div>
   </section>
@@ -632,6 +635,7 @@
         <div class="cta-actions">
           <div class="price-row"><span>상세 PDF 진단표</span><b>9,900원</b></div>
           <a class="btn btn-primary" data-cta-mail href="mailto:snsk5139@gmail.com?subject=%5BAI%20%EA%B2%80%EC%83%89%20%EB%85%B8%EC%B6%9C%20%EC%A7%84%EB%8B%A8%5D%20%EC%83%81%EC%84%B8%20PDF%20%EC%A7%84%EB%8B%A8%ED%91%9C%20%EB%AC%B8%EC%9D%98">9,900원 상세 PDF 진단표 문의</a>
+          <a class="btn btn-kakao" href="https://open.kakao.com/o/sm68Np2i" target="_blank" rel="noopener noreferrer">카카오톡 1:1 무료 상담 <span aria-hidden="true">↗</span></a>
           <a class="btn btn-ghost" href="https://se5139.github.io/monoframe-studio/samples/" target="_blank" rel="noopener">홈페이지 제작·리뉴얼 상담 — 데모 5종 보기 <span aria-hidden="true">↗</span></a>
         </div>
       </div>
@@ -648,6 +652,7 @@
     </div>
     <div>
       <p><a href="mailto:snsk5139@gmail.com">snsk5139@gmail.com</a></p>
+      <p><a href="https://open.kakao.com/o/sm68Np2i" target="_blank" rel="noopener noreferrer">카카오톡 1:1 무료 상담</a></p>
       <p><a href="../privacy.html">개인정보처리방침</a> · <a href="index.html">무료 진단 도구</a> · <a href="mobile-ux-check.html">모바일·전환율 체크기</a> · <a href="../samples/">제작 사례</a></p>
     </div>
   </div>

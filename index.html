@@ -100,6 +100,8 @@
   .btn:hover{background:var(--paper);color:#111}
   .btn.ghost{border-color:var(--line);color:var(--muted)}
   .btn.ghost:hover{background:transparent;color:var(--paper);border-color:var(--paper)}
+  .btn.kakao{border-color:var(--brass);color:var(--brass)}
+  .btn.kakao:hover{background:var(--brass);color:#111;border-color:var(--brass)}
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(36px,5vw,56px);
     border-top:1px solid var(--line-soft)}
   .stats div{padding:18px 18px 22px;border-right:1px solid var(--line-soft)}
@@ -1120,6 +1122,7 @@
             <dt data-i18n="hero.m2">누구에게</dt><dd data-i18n="hero.m2v">1인 사업자 · 프리랜서 · 소규모 스튜디오</dd>
             <dt data-i18n="hero.m3">언어</dt><dd data-i18n="hero.m3v">한국어 · English · 日本語</dd>
             <dt data-i18n="hero.m4">연락</dt><dd><a href="mailto:snsk5139@gmail.com">snsk5139@gmail.com</a></dd>
+            <dt data-i18n="hero.kakaoLabel">카카오 상담</dt><dd><a href="https://open.kakao.com/o/sm68Np2i" target="_blank" rel="noopener noreferrer"><span data-i18n="hero.kakao">카카오톡 1:1 무료 상담</span></a></dd>
           </dl>
         </div>
       </div>
@@ -1314,6 +1317,10 @@
         <h2 id="h-contact" data-i18n="con.title">필요한 것 한 줄로 보내 주세요</h2>
         <p class="lead" style="margin-top:1rem" data-i18n="con.lead">진단을 원하시면 사이트 주소와 상품 하나, 구매를 원하시면 상품명과 원하는 언어를 적어 주세요. 영업일 1일 안에 답장합니다.</p>
         <a class="mail" href="mailto:snsk5139@gmail.com">snsk5139@gmail.com</a>
+        <div class="cta-row" style="margin:0 0 1.2rem">
+          <a class="btn kakao" href="https://open.kakao.com/o/sm68Np2i" target="_blank" rel="noopener noreferrer"><span data-i18n="con.kakao">카카오톡 1:1 무료 상담</span> <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="small" data-i18n="con.kakaoNote">카카오톡 오픈채팅으로 바로 1:1 상담하실 수 있습니다.</p>
         <p class="small" data-i18n="con.note">결제는 확인 후 링크로 안내합니다. 계좌·카드 정보는 메일로 요청하지 않습니다.</p>
       </div>
     </div>
@@ -1331,6 +1338,7 @@
       <p style="margin:.3rem 0 0" data-i18n="foot.rights">© 2027 Monoframe Studio. 모든 상품은 자체 제작물입니다.</p>
       <p style="margin:.3rem 0 0"><a href="privacy.html">개인정보처리방침 · Privacy Policy</a></p>
       <p style="margin:.3rem 0 0"><a href="tools/" data-i18n="foot.tools">무료 진단 도구 — AI 검색 노출 · 모바일 전환율 체크</a></p>
+      <p style="margin:.3rem 0 0"><a href="https://open.kakao.com/o/sm68Np2i" target="_blank" rel="noopener noreferrer" data-i18n="foot.kakao">카카오톡 1:1 무료 상담</a></p>
       <p class="lb-badge" style="margin:.5rem 0 0"><a href="https://www.launchboard.dev/" target="_blank" rel="noopener"><img src="https://launchboard.dev/launchboard-badge.png" alt="Featured on LaunchBoard" width="150" height="61" style="width:150px;height:auto;border:0;border-radius:6px"></a></p>
     </div>
   </div>
@@ -1350,7 +1358,7 @@
       "hero.m1":"무엇을","hero.m1v":"오프라인 HTML 도구 · 전환율 진단",
       "hero.m2":"누구에게","hero.m2v":"1인 사업자 · 프리랜서 · 소규모 스튜디오",
       "hero.m3":"언어","hero.m3v":"한국어 · English · 日本語",
-      "hero.m4":"연락",
+      "hero.m4":"연락","hero.kakaoLabel":"카카오 상담","hero.kakao":"카카오톡 1:1 무료 상담",
       "stat.1":"번들 내장 앱","stat.2":"판매 중·준비 중 상품","stat.3":"외부 요청 · 구독료","stat.4":"브라우저 안에서만 저장",
       "bundle.kicker":"Flagship · Monoframe Business OS Bundle 2027","bundle.title":"일곱 개의 앱, 파일 하나",
       "bundle.aside":"런처 911KB · 내장 앱 7개 · 외부 요청 0건 · 상업용 라이선스 포함",
@@ -1391,7 +1399,9 @@
       "faq.q6":"파일을 다시 팔 수 있나요?","faq.a6":"아니요. 라이선스는 내 사업에서의 사용과 고객에게 단독 파일을 전달하는 것까지입니다. 재판매·재라이선스·SaaS 호스팅은 제외됩니다.",
       "con.kicker":"Contact","con.title":"필요한 것 한 줄로 보내 주세요",
       "con.lead":"진단을 원하시면 사이트 주소와 상품 하나, 구매를 원하시면 상품명과 원하는 언어를 적어 주세요. 영업일 1일 안에 답장합니다.",
+      "con.kakao":"카카오톡 1:1 무료 상담","con.kakaoNote":"카카오톡 오픈채팅으로 바로 1:1 상담하실 수 있습니다.",
       "con.note":"결제는 확인 후 링크로 안내합니다. 계좌·카드 정보는 메일로 요청하지 않습니다.",
+      "foot.kakao":"카카오톡 1:1 무료 상담",
       "foot.line":"1인 스튜디오 · 오프라인 도구와 진단 · 한국어/English/日本語",
       "foot.rights":"© 2027 Monoframe Studio. 모든 상품은 자체 제작물입니다.",
       "foot.tools":"무료 진단 도구 — AI 검색 노출 · 모바일 전환율 체크"
@@ -1406,7 +1416,7 @@
       "hero.m1":"What","hero.m1v":"Offline HTML tools · conversion audits",
       "hero.m2":"For whom","hero.m2v":"Solo business owners, freelancers, small studios",
       "hero.m3":"Languages","hero.m3v":"Korean · English · 日本語",
-      "hero.m4":"Contact",
+      "hero.m4":"Contact","hero.kakaoLabel":"KakaoTalk","hero.kakao":"Free 1:1 KakaoTalk chat",
       "stat.1":"apps in the bundle","stat.2":"titles on sale or in review","stat.3":"external requests · subscriptions","stat.4":"stays in your browser",
       "bundle.kicker":"Flagship · Monoframe Business OS Bundle 2027","bundle.title":"Seven apps, one file",
       "bundle.aside":"911 KB launcher · 7 embedded apps · 0 external requests · commercial licence included",
@@ -1447,7 +1457,9 @@
       "faq.q6":"Can I resell the files?","faq.a6":"No. The licence covers use in your own business and single-file delivery to your clients. Resale, sublicensing and SaaS hosting are excluded.",
       "con.kicker":"Contact","con.title":"Send one line about what you need",
       "con.lead":"For an audit, include your site and one product. To buy, include the title and the language you want. You get an answer within one business day.",
+      "con.kakao":"Chat 1:1 on KakaoTalk — free","con.kakaoNote":"Message us directly through KakaoTalk 1:1 open chat.",
       "con.note":"Payment is arranged by link after we confirm. I will never ask for card or bank details by email.",
+      "foot.kakao":"Free 1:1 KakaoTalk chat",
       "foot.line":"One-person studio · offline tools and audits · KO / EN / JA",
       "foot.rights":"© 2027 Monoframe Studio. Everything here is made in-house.",
       "foot.tools":"Free diagnostic tools — AI-search visibility & mobile conversion check"
@@ -1462,7 +1474,7 @@
       "hero.m1":"内容","hero.m1v":"オフラインHTMLツール・コンバージョン診断",
       "hero.m2":"対象","hero.m2v":"ひとり事業者・フリーランス・小規模スタジオ",
       "hero.m3":"言語","hero.m3v":"韓国語・English・日本語",
-      "hero.m4":"連絡先",
+      "hero.m4":"連絡先","hero.kakaoLabel":"カカオ相談","hero.kakao":"カカオトーク1:1無料相談",
       "stat.1":"バンドル内蔵アプリ","stat.2":"販売中・準備中の商品","stat.3":"外部リクエスト・月額費","stat.4":"ブラウザ内だけに保存",
       "bundle.kicker":"Flagship · Monoframe Business OS Bundle 2027","bundle.title":"7つのアプリ、1つのファイル",
       "bundle.aside":"ランチャー911KB・内蔵アプリ7個・外部リクエスト0件・商用ライセンス込み",
@@ -1503,7 +1515,9 @@
       "faq.q6":"ファイルを再販できますか？","faq.a6":"いいえ。ライセンスは自社での利用と、顧客への単体ファイル納品までです。再販・再ライセンス・SaaSホスティングは除きます。",
       "con.kicker":"Contact","con.title":"必要なことを一行でお送りください",
       "con.lead":"診断はサイトURLと商品1つ、購入は商品名と希望言語をお書きください。1営業日以内に返信します。",
+      "con.kakao":"カカオトーク1:1無料相談","con.kakaoNote":"カカオトークの1:1オープンチャットから直接ご相談いただけます。",
       "con.note":"お支払いは確認後にリンクでご案内します。カード・口座情報をメールで求めることはありません。",
+      "foot.kakao":"カカオトーク1:1無料相談",
       "foot.line":"ひとりスタジオ・オフライン道具と診断・韓国語/English/日本語",
       "foot.rights":"© 2027 Monoframe Studio. すべて自社制作物です。",
       "foot.tools":"無料診断ツール — AI検索露出・モバイル転換率チェック"
